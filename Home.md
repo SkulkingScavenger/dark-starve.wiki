@@ -1,4 +1,5 @@
-![Gatekeeper](https://skulkingscavenger.github.io/dark-starve/gate-guardian.png)
+![Gatekeeper2](https://skulkingscavenger.github.io/dark-starve/gate-guardian.png)
+
 Welcome. welcome. WELCOME...
 
 TO DARK STARVE WIKI
