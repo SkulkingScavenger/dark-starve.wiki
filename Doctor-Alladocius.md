@@ -1,0 +1,11 @@
+Age: 62
+Profession: <s>Witch</s> Doctor
+Other Aliases: Hazirak Khurikashi, Trustworthy Trikarak the Redoubtable
+
+Dr. Xavier Phineas Alladocius is the wisest doctor who ever lived. Don’t believe me? Just ask him!
+Secretly a zakasi witchdoctor named Hazirak (yes, _that_ hazirak), cleverly disguised (by glasses and fake moustache) as the illustrious totally human medical doctor Xavier P. Alladocius.
+
+### Life on the Surface
+Prior to the fall of yahazeer, Hazirak was the Grand _Zahukiki_ of the Khurikash Clan, in which capacity he served on the council of chieftains. 
+
+Prior to the Second Battle of Yahazeer, Witchdoctor Hazirak had treacherously arranged with Dumasha's agents to be granted sanctuary in exchange for tactical information regarding the fortress' defenses. However, vital correspondence containing the requested information was intercepted after hungry khurikash soldiers shot down Hazirak's courier vulture. Although the message in question was accidentally eaten without being noticed, Hazirak panicked and attempted to escape into the lower tunnels. 
