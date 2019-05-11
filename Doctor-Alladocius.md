@@ -1,5 +1,5 @@
-Age: 62
-Profession: <s>Witch</s> Doctor
+Age: 62<br>
+Profession: <s>Witch</s> Doctor<br>
 Other Aliases: Hazirak Khurikashi, Trustworthy Trikarak the Redoubtable
 
 Dr. Xavier Phineas Alladocius is the wisest doctor who ever lived. Don’t believe me? Just ask him!
