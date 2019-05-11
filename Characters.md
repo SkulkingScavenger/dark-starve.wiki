@@ -12,6 +12,7 @@
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack-(character)">Ragshack</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Skagi">Skagi</a></dt>
+<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Doctor-Alladocius"><s>Hazrak</s> Dr. Alladocius</a></dt>
 </dl>
 
 <h3>Monsters</h3>
