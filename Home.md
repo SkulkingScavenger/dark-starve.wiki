@@ -1,4 +1,4 @@
-![Gatekeeper2](https://skulkingscavenger.github.io/dark-starve/gate-guardian.png)
+<img src="https://skulkingscavenger.github.io/dark-starve/gate-guardian.png">
 
 Welcome. welcome. WELCOME...
 
