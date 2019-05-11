@@ -1,6 +1,6 @@
 **Major Physical Locations in the Oubliette**<br>
 
-<dl>
+
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Labyrinth-of-Roots"><b>Labyrinth of Roots</b></a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ravensburg-Village">Ravensburg Village</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Sun-Below">The Sun Below</a></dt>
@@ -25,4 +25,3 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Hive-Hollows"><b>The Hive Hollows</b></a></dt>
 
   <dt><b>Miscellaneous</b></dt>
-</dl>
