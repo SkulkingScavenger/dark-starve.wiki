@@ -26,13 +26,17 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Chlora-and-Phyllip">Chlora and Phyllip</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Gimbley">Gimbley</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frajalis">Frajalis</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Obligatory Carrot Monster">Obligatory Carrot Monster</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Rabbiton">Rabbiton</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Filbert-the-Guard">Filbert the Guard</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Borog-the-Indistinct-Mound">Borog, the indistinct mound</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters">List of Minor Monsters</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster Council">Monster Council Members</a></dt>
 <dl>
 
 <h3>Bosses</h3>
 <dl>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Rakoyle">Rakoyle</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Rakwyle">Rakwyle</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ghoul-King-Akat">Ghoul King Akat</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Bloodqueen-Azadera">Bloodqueen Azadera</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Puppet-King-Seeta">Puppet King Seeta</a></dt>
