@@ -21,7 +21,7 @@
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Compost-Lands">The Compost-Lands</a></dt>
 <br>
 
-<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Citadel-of-Candles"><b>Citadel of Candles</b>
+<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Citadel-of-Candles"><b>Citadel of Candles</b></dt>
 <br>
 
 <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Giants-Courtyard"><b>Giants Courtyard</b></a></dt>
