@@ -1,0 +1,3 @@
+Lady Frenelda von Frieberg is a knight of Frieberg. She's really popular because of her ancient shiny blue sword. She has a strong sense of justice but is unfortunately gullible.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
