@@ -1,0 +1,3 @@
+A vast rabbit horror trapped deep within the oubliette. It burrowed too deep and became trapped within the dark sphere, yet it lived by gnawing the walls of the labyrinth of roots. In doing so, it became corrupted by the noxious sap of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Graybark-Treelich">Graybark Treelich</a>.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
