@@ -1,0 +1,3 @@
+One of the Five Wizards of the Oubliette, Wintergrass protects the inhabitants of the hollow woods. He is disliked by the monster council especially <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Megakirrik">The Megakirrik</a> who he helped to imprison. A former friend of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Athraniel">Sadamon Surface-Seeker</a>.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
