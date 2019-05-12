@@ -18,4 +18,4 @@ Azathariel infused the megakirrik's soul into the husk of Athraniel left over by
 
 Gigakirrik later betrayed Azathariel and the other principalities and joined forces with the dark Skirriashi Saragashirrak to create a secret research facility deep in wormspace. Gigakirrik was in turn betrayed by Saragashirrak after the failure of the facility, killing him by rerouting a wormhole directly through his demon-core.
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster-Council-Members">Back to Monster Council Members</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster%20Council">Back to Monster Council Members</a>
