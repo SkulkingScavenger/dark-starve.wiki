@@ -1,0 +1,3 @@
+A Survivor of fallen yahazeer, Skagi was only a whelp at the time, and scarcely remembers the world of moon and sun. Contrary and argumentative, she argues for its own sake without any preference for her own opinions.  She is enlightened by her own intellect and enjoys exposing the ignorance of inferior minds. Although she rarely convinces, she only acknowledges one defeat, incurred in childhood, from a mysterious traveller who disappeared after the fall. She has spent the time since preparing for the rematch
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
