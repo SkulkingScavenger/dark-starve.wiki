@@ -1,0 +1,3 @@
+Hidden within the bottomless holes of the slag pits lies the pulsing, rotting heart of the oubliette. A vast, decomposing heap, spidery tendrils of living darkness reaching outward through the wormholes, feeding on the death and despair without. And at its heart, the fallen archon, <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Athraniel">Athraniel</a> lies within a prison of living putrefaction, slowly devoured by the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mathranoath">Arathor</a> he sought to slay. 
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Locations">Back to Locations Home</a>
