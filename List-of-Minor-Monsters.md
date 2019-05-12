@@ -1,95 +1,95 @@
 ## Raishabar Ruins Monsters
 ### Upper Ruins
 
-<b><a id="the_snikt">The Noktgeist</a></b><br>
+<b><a id="the_noktgeist">The Noktgeist</a></b><br>
 a dangerous squidlike dreg creature. He guards the gap between the stairs-over-abyss.
 
 
 ### Lower Ruins
-<b><a id="the_snikt">The Voot</a></b><br>
+<b><a id="the_voot">The Voot</a></b><br>
 a carrion bird monster. Who hunts faded lost in the raishabar sewers.
 
-<b><a id="the_snikt">The Krong and the Drang</a></b><br>
+<b><a id="the_krong_and_the_drang">The Krong and the Drang</a></b><br>
 a pair of monsters guarding one of the entrances to the catacombs, locked in an eternal game of chess. The krong is a slender crustacean-like creature. The Drang is a beefy guy
 
-<b><a id="the_snikt">The Gabalus</a></b><br>
+<b><a id="the_gabalus">The Gabalus</a></b><br>
 hanging strangler monster. Grasps the ceiling with its three stubby legs and dangles its long prehensile nose down to catch prey. After strangling prey, it burrows its nose into the flesh and slurps nutrients like a straw. 
 
-<b><a id="the_snikt">The Weestil</a></b><br>
+<b><a id="the_weestil">The Weestil</a></b><br>
 A sluglike guardian worm who lairs at the entrance to the old ruins
 
-<b><a id="the_snikt">The Gestha</a></b><br>
+<b><a id="the_gestha">The Gestha</a></b><br>
 a cruel monster with a friendly mask
 
-<b><a id="the_snikt">The Megramora</a></b><br>
+<b><a id="the_megramora">The Megramora</a></b><br>
 a dull and gluttonous monster
 
-<b><a id="the_snikt">The Guula</a></b><br>
+<b><a id="the_guula">The Guula</a></b><br>
 a monster who lurks in the lower ruins. 
 
-<b><a id="the_snikt">The Mollt</a></b><br>
+<b><a id="the_mollt">The Mollt</a></b><br>
 a three-mouthed ambush monster. He doesn’t talk much, but when he does its about food.
 
-<b><a id="the_snikt">The Broggin, The Snakkarak, The Frombat**<br>
- three monsters who flat in the same crypt.
-    The broggin is good-natured for a monster, but has a weakness for beer
-    The snakkarak is sarcastic and persnickety
-    The Frombat is lazy and dull-witted but loud and boisterous
+<b><a id="the_monstrous_trio">The Broggin, The Snakkarak, The Frombat**<br>
+three monsters who flat in the same crypt.<br>
+The broggin is good-natured for a monster, but has a weakness for beer<br>
+The snakkarak is sarcastic and persnickety<br>
+The Frombat is lazy and dull-witted but loud and boisterous<br>
 
 ### Sewers
-<b><a id="the_snikt">The Wretch (Timmy)</a></b><br>
+<b><a id="timmy">The Wretch (Timmy)</a></b><br>
 an amalgamation of limbs with a cheerful outlook.
 
-<b><a id="the_snikt">The Babakkat</a></b><br>
+<b><a id="the_babakkat">The Babakkat</a></b><br>
 a maggotlike witch monster. It believes that it once was human and seeks a means of restoring its humanity. In reality, it was a fade-eating worm who devoured the essence of the three witches of the deep and absorbed their memories. 
 
-<b><a id="the_snikt">The Shammath</a></b><br>
+<b><a id="the_shammath">The Shammath</a></b><br>
 a shuffling hairy ruglike monster. 
 
-<b><a id="the_snikt">Bonestitch</a></b><br>
+<b><a id="bonestitch">Bonestitch</a></b><br>
 a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It possesses unnatural healing powers, but these come at a price. Restoration of previous functionality is not guaranteed or even probable. 
 
 ### Catacombs
-<b><a id="the_snikt">The Muwlger</a></b><br>
+<b><a id="the_muwlger">The Muwlger</a></b><br>
 Cleans the floors under the raishabar crypts. He keeps a pile of moldy trinkets in his lair.
 
-<b><a id="the_snikt">The Wispell</a></b><br>
+<b><a id="the_wispell">The Wispell</a></b><br>
 A minor dreg creature. a mischievous trickster who lurks in the upper catacombs. Distrusted by monsters but can be easily manipulated into spreading chaos.
 
-<b><a id="the_snikt">CryptCrawler</a></b><br>
+<b><a id="cryptcrawler">CryptCrawler</a></b><br>
 Prowls the catacombs in search of living prey
 
-<b><a id="the_snikt">The Bonekeeper</a></b><br>
+<b><a id="the_bonekeeper">The Bonekeeper</a></b><br>
 The Bonekeeper is an old dreg creature formed from the lost souls of catacombs ghosts. He seeks to preserve the bodies interred within its hallowed grounds and protects the ghosts trapped within from those who would consume their essence. The arch-nemesis of marrowmuncher.
 
-<b><a id="the_snikt">The Marrowmuncher</a></b><br>
+<b><a id="the_marrowmuncher">The Marrowmuncher</a></b><br>
 A greedy Bone-eating monster who prowls the catacombs in search of delicious bones. The bonekeeper usually chases him off, but every now and again, marrowmuncher gets the better of the fight and snags a bone or two. 
 
-<b><a id="the_snikt">Actually Scary Monster</a></b><br>
+<b><a id="actually_scary">Actually Scary Monster</a></b><br>
 This monster has inhabited the depths of the catacombs since before the fall of Raishabar. Not even the bonekeeper knows where it came from. It hides among the corpses and slips between the bones like a fish through water. 
 
-<b><a id="the_snikt">The Oldest Ghost</a></b><br>
+<b><a id="the_eldest">The Oldest Ghost</a></b><br>
 Ghosts trapped in the oubliette are not immune to the darkness. Their memories, the last anchor to their former humanity, is slowly leached away until all that are left are the dregs of the soul that pool at the lowest levels of the oubliette. A few stave off the inevitable by clinging to the light and warmth of their fellow humans, while others find succor in the light of the bonekeeper’s lantern. A rare few survive by the pure strength of their malice and will. Such a creature is the Eldest, a creature of the catacombs so ancient and twisted as to be unrecognizable. It has forgotten its name, its family, its life. Everything except its hatred for its murderers, even though the reason for this hatred is long lost to it. Lost to a feral madness and the pain of the fading, the Eldest has become little more than a relentless and uncontrollable force, poisoning the catacombs with its malign influence. To sustain its existence, it has begun to cannibalize other ghosts, staving off the final decay and strengthening its own power of manifestation. Its ancient crypt is shunned by the other denizens of the catacombs, for the Eldest’s power increases with proximity, so that the very senses betray their owners. Outside his domain, the Eldest is restricted to the realm of dreams, visiting horrific nightmares upon those foolish enough to seek rest in the catacombs.
 
-<b><a id="the_snikt">The Second Oldest Ghost</a></b><br>
+<b><a id="the_second_eldest">The Second Oldest Ghost</a></b><br>
 Among the ghosts who have lived long in the oubliette, the Eldest is most feared, but the second Eldest, a being whose cantankerous and curmudgeony ways were outrageous even in life, is also kind of feared, because it’s really annoying to be trying to get a little sleep and have the old bugger show up in your dreams trying to heckle you and stuff. But what can you do? Everyone keeps hoping the Eldest will devour the second eldest, but unfortunately they seem to be friends or something and work together to make everyone else miserable. It is believed that the second oldest feeds upon the vexation of youngsters, and pretty much everyone is a youngster compared to him now. The center of his power is an old rocking chair down in the catacombs, which legend has it, he was sitting in when he died (he yelled at a kid so long he suffocated, because he wouldn’t get off his lawn. Thats why he wants revenge on disrespectful youngsters).
 
-<b><a id="the_snikt">The Bonegrinders (Spooky Ghosts)</a></b><br>
+<b><a id="the_bonegrinders">The Bonegrinders (Spooky Ghosts)</a></b><br>
 A skeleton and a ghost just trying to make a living. They dwell on the corners of catacomb halls. The skeleton grinds on his accordian and the ghost does a spooky dance. Be sure to leave a tip, because they’re saving up for a vacation to the forest of lights
 
-<b><a id="the_snikt">The Crypt Guardians (Scary Ghosts)</a></b><br>
+<b><a id="crypt_guardians">The Crypt Guardians (Scary Ghosts)</a></b><br>
 Long ago in ancient Raishabar, there was a legendary king. So great was the loyalty of his knights, that many vowed to guard his tomb, in life, and beyond. Though the king and his city have long been forgotten, the knights still carry on their eternal vigil. They are really scary now, so you better not desecrate that guys tomb or else they’ll get you.
 
-<b><a id="the_snikt">Decapitator, Fingerbiter and Pennypincher</a></b><br>
+<b><a id="bug_trio">Decapitator, Fingerbiter and Pennypincher</a></b><br>
 A trio of bugs, hard on their luck. Lost in a deep underground vault with no leaves or berries or any other organic matter really, they worked hard to make ends meet. Finally, they came up with a strategy of adaptive evolution to help them survive in a landscape with nothing but gold and jewels. By cleverly looking just like valuable stuff, they wait for greedy grave robbers to come pick them up, and then they get them.
 
-<b><a id="the_snikt">Barry, the Very Scary (dead) Baby</a></b><br>
+<b><a id="barry">Barry, the Very Scary (dead) Baby</a></b><br>
 Barry is a creature of pure malice. It crawls through the bone-strewn tunnels and vents of the catacombs seeking human prey. No one can kill it because what kind of monster kills a baby. His favored tactic is to drop from the ceiling and gnaw out the heart of its prey with its one, razor-sharp tooth. Legend has it that barry was abandoned by his parents when they discovered that he was hideously deformed and left to die in the catacombs. He did die, just as planned, but not as thoroughly as the parents had hoped. As the darkness consumed his baby flesh, it transformed and twisted it into a very scary thing: An Evil Baby. While barry appears to be a normal, disfigured baby on the outside, on the inside is a churning, seething, glob of human dregs merely using the dead baby’s skin as a macabre puppet. His approach can be detected by his trademark noise: the Soft Whimper of a Suffering Baby™
 
-<b><a id="the_snikt">Scary Dolls</a></b><br>
+<b><a id="scary_dolls">Scary Dolls</a></b><br>
 Nothing is scarier than baby dolls. They’re so creepy, why do babies like them? These dolls are even scarier, because not only do they look like disfigured human effigies, but they want to kill you. The Raishabar People traditionally gave blessed dolls to children, believing that they would serve as homes for benevolent spirits. After the children’s plague, many of these dolls were buried with their owners in the catacombs, in the hopes that the spirits would guide them in the afterlife. However, in the centuries that passed, most of the children’s ghosts have long faded away, and the guardian spirits have become corrupted by proximity to the corrosive darkness. Mobilizing their shells of straw and porcelain they haunt the corridors of the catacombs, casualties of the relentless madness of this dark realm.
 
-<b><a id="the_snikt">Tobacconator</a></b><br>
+<b><a id="tobacconator">Tobacconator</a></b><br>
 Even monsters need a break sometimes. It gets real noisy up in the ruins sometimes, especially towards the end of the week. Fortunately, more sophisticated persons can find refuge in the Old Catacomb Smoking House, run by the notorious Tobacconator. The suspicious number of murders committed in the billiard room with a lead pipe were never conclusively connected with him, but everyone knows that there’s only one monster in the catacombs that uses a pipe as a weapon. Just don’t try to steal his tobacco, because thats a crime.
 
 ### Other
@@ -97,27 +97,27 @@ Even monsters need a break sometimes. It gets real noisy up in the ruins sometim
 <b><a id="the_snikt">The Snikt</a></b><br>
 a slinking, creeping dreg creature who spreads despair and melancholy. Used as a spy and messenger by more powerful creatures of the deep. A rival of the Snoot
 
-<b><a id="the_snikt">The skroach</a></b><br>
+<b><a id="the_skroach">The Skroach</a></b><br>
 A speedy, wall-crawling monster. Serves as a messenger for the monster council. 
 
-<b><a id="the_snikt">The Krorkt</a></b><br>
+<b><a id="the_krorkt">The Krorkt</a></b><br>
 A fishlike creature who crawls along the walls
 
-<b><a id="the_snikt">The Frangor</a></b><br>
+<b><a id="the_frangor">The Frangor</a></b><br>
 a smallish but dangerous and foul-tempered monster
 
-<b><a id="the_snikt">The Snoot</a></b><br>
+<b><a id="the_snoot">The Snoot</a></b><br>
 a snooping, weaselly monster. Whiny and mean-spirited but easily bullied by stronger monsters into serving as a scout or messenger. A rival of the snikt
 
 ### The Stalactites
 
-<b><a id="the_snikt">The Wusil</a></b><br>
+<b><a id="the_wusil">The Wusil</a></b><br>
 a scholarly monster who lives in a hollowed out stalactite
 
 
 ## The Bog of Dregs
-<b><a id="the_snikt">Gloomlookerfor Shkaf</a></b><br>
+<b><a id="shkaf">Gloomlookerfor Shkaf</a></b><br>
 A big black worm, Sits around a campfire with a banjo and a can o beans. 
 
-<b><a id="the_snikt">The Blort</a></b><br>
+<b><a id="the_blort">The Blort</a></b><br>
 A friendly, sentient skin platform. He doesn’t do much, but he is friendly.
