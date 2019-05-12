@@ -1,11 +1,11 @@
-### Raishabar Ruins Monsters
-#### Upper Ruins
+## Raishabar Ruins Monsters
+### Upper Ruins
 
 **The Noktgeist**<br>
 a dangerous squidlike dreg creature. He guards the gap between the stairs-over-abyss.
 
 
-#### Lower Ruins
+### Lower Ruins
 **The Voot**<br>
 a carrion bird monster. Who hunts faded lost in the raishabar sewers.
 
@@ -36,7 +36,7 @@ a three-mouthed ambush monster. He doesn’t talk much, but when he does its abo
     The snakkarak is sarcastic and persnickety
     The Frombat is lazy and dull-witted but loud and boisterous
 
-#### Sewers
+### Sewers
 **The Wretch (Timmy)**<br>
 an amalgamation of limbs with a cheerful outlook.
 
@@ -49,7 +49,7 @@ a shuffling hairy ruglike monster.
 **Bonestitch**<br>
 a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It possesses unnatural healing powers, but these come at a price. Restoration of previous functionality is not guaranteed or even probable. 
 
-#### Catacombs
+### Catacombs
 **The Muwlger**<br>
 Cleans the floors under the raishabar crypts. He keeps a pile of moldy trinkets in his lair.
 
@@ -64,7 +64,6 @@ The Bonekeeper is an old dreg creature formed from the lost souls of catacombs g
 
 **The Marrowmuncher**<br>
 A greedy Bone-eating monster who prowls the catacombs in search of delicious bones. The bonekeeper usually chases him off, but every now and again, marrowmuncher gets the better of the fight and snags a bone or two. 
-
 
 **Actually Scary Monster**<br>
 This monster has inhabited the depths of the catacombs since before the fall of Raishabar. Not even the bonekeeper knows where it came from. It hides among the corpses and slips between the bones like a fish through water. 
@@ -93,7 +92,7 @@ Nothing is scarier than baby dolls. They’re so creepy, why do babies like them
 **Tobacconator**<br>
 Even monsters need a break sometimes. It gets real noisy up in the ruins sometimes, especially towards the end of the week. Fortunately, more sophisticated persons can find refuge in the Old Catacomb Smoking House, run by the notorious Tobacconator. The suspicious number of murders committed in the billiard room with a lead pipe were never conclusively connected with him, but everyone knows that there’s only one monster in the catacombs that uses a pipe as a weapon. Just don’t try to steal his tobacco, because thats a crime.
 
-#### Other
+### Other
 
 **The Snikt**<br>
 a slinking, creeping dreg creature who spreads despair and melancholy. Used as a spy and messenger by more powerful creatures of the deep. A rival of the Snoot
@@ -110,13 +109,13 @@ a smallish but dangerous and foul-tempered monster
 **The Snoot**<br>
 a snooping, weaselly monster. Whiny and mean-spirited but easily bullied by stronger monsters into serving as a scout or messenger. A rival of the snikt
 
-#### The Stalactites
+### The Stalactites
 
 **The Wusil**<br>
 a scholarly monster who lives in a hollowed out stalactite
 
 
-### The Bog of Dregs
+## The Bog of Dregs
 **Gloomlookerfor Shkaf**<br>
 A big black worm, Sits around a campfire with a banjo and a can o beans. 
 
