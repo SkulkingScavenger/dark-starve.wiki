@@ -94,7 +94,7 @@ Even monsters need a break sometimes. It gets real noisy up in the ruins sometim
 
 ### Other
 
-<b id="the_snikt">The Snikt</b><br>
+<a id="the_snikt">The Snikt</a><br>
 a slinking, creeping dreg creature who spreads despair and melancholy. Used as a spy and messenger by more powerful creatures of the deep. A rival of the Snoot
 
 **The skroach**<br>
