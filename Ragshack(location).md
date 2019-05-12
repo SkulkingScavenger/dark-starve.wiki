@@ -1,0 +1,1 @@
+where do they get their beer? Is it named after the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack-(character)">owner</a>?!
