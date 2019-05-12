@@ -1,0 +1,3 @@
+the remains of surface plants are prized throughout the oubliette for the heat and light of their flames, but when wood is scarce, the flesh of living things can be made to burn. the men of the citadel render down the fat of living creatures to make their candles. Inside, the great halls of the citadel are kept alight at all times. In the dungeons lies a vast, bloated, miserable monstrosity, kept alive on offal and rendered corpses. Its caretakers regularly shave the excess fat from its immobile form, and from its head is drained the precious oil used to light lanterns on long forays into the dark.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Locations">Back to Locations Home</a>
