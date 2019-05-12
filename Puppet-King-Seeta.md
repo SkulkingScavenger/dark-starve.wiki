@@ -1,0 +1,3 @@
+One of the most powerful of all dreg creatures, Seeta was spawned from a thousand fading souls in the Bog of Dregs. No one knows why he finally crawled out of the bog, but he  carved out a house of shadows for himself. A gangling mass of spidery limbs, he crafts images from the darkness of the oubliette, which he refers to as his faces.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
