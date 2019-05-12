@@ -1,0 +1,3 @@
+The men of Ravensburg have lived since ancient times in the labyrinth of roots, nourished by the sap of the great tree as he siphons nutrients from the depths of the oubliette. They serve the tree not only in exchange for this sustenance, but in order to realize his promised utopia once he breaches the walls of the oubliette and escapes into the surface. And so they toil relentlessly, gathering material from across the oubliette to feed the Sun Below.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Locations">Back to Locations Home</a>
