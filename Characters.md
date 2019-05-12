@@ -30,10 +30,23 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Rabbiton">Rabbiton</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Filbert-the-Guard">Filbert the Guard</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Borog-the-Indistinct-Mound">Borog, the indistinct mound</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Living-Cavern">The Living Cavern</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Gluttonous-Bog">The Gluttonous Bog</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters">List of Minor Monsters</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">The Seven Knights</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster Council">Monster Council Members</a></dt>
+</dl>
+
+<h3>Oubliette Species</h3>
 <dl>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Lantern-Beasts">Lantern Beasts</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Underfolk">Underfolk</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The Faded">The Faded</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Bloodsuckers">Bloodsuckers</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Gremlins">Gremlins</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ghrasstfiends">Ghrasstfiends</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Candlemakers">Candlemakers</a></dt>
+</dl>
 
 <h3>Bosses</h3>
 <dl>
