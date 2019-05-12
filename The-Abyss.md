@@ -1,0 +1,3 @@
+Deep below the dark sea is a sea still darker. It is one of the four exits out of the oubliette, but it does not lead to the surface or to the greater Arkah. The gateway to this realm lies in the abyss. The power of the Arathor touches here briefly and dissipates. Many of the worst inhabitants of the dark sea came first from here.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Locations">Back to Locations Home</a>
