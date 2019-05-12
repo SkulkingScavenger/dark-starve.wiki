@@ -1,0 +1,5 @@
+deep below the oubliette lie the slag pits, where refuse from the upper levels eventually makes its way. here, the valueless ash and sediment comes to be slowly stripped of its last crumbs of sunlight by eyeless scavengers, which in turn are hunted by the most desperate and feeble and brought back up to have even this last drops of energy burned. at the heart of the slag pits is the abyss, where at last the very ash is unmade.
+
+Mathranoath feeds on the mental and emotional decay of those trapped within the darkness of the oubliette, as well as the physical matter that has lost its latent energy. Those who have nothing left to lose invariably find their way here, the realm of utter hopelessness. 
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Locations">Back to Locations Home</a>
