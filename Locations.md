@@ -6,7 +6,7 @@
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Deadwood-Forest">Deadwood Forest</a></dt>
 <br>
 
-<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Raishabaar-Ruins"><b>Raishabaar Ruins</b></a></dt>
+<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Raishabar-Ruins"><b>Raishabar Ruins</b></a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster-Neighborhood">Monster Neighborhood (Lower Ruins)</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Maze-of-Stairs">The Maze of Stairs</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack(location)">Ragshack Tavern</a></dt>
