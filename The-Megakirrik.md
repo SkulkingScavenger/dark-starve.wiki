@@ -1,6 +1,6 @@
 A secretive, creeping, and cunning monster who feeds on guilt, despair, and deception. The weakest of the council, an Accuser and a Deceiver rather than a destroyer. 
 
-He is friends with The Shigarga and The Vaskalisk. He is the creator of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_snikt">the snikt and <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Puppet-King-Seeta">Puppet King Seeta</a>
+He is friends with The Shigarga and The Vaskalisk. He is the creator of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_snikt">the snikt</a> and <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Puppet-King-Seeta">Puppet King Seeta</a>
 
 ### Biography
 The Megakirrik was born from the deceit and hypocrisy of the men of the first city. When the Old City fell, The Megakirrik fed greedily on their intrigues until <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Wizard-Wintergrass">Wizard Wintergrass</a> Imprisoned him within a magical gateway. He was released when the urn was accidentally smashed nearly a hundred years later
