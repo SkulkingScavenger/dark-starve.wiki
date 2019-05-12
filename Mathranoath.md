@@ -1,0 +1,3 @@
+Mathranoath, Lord of the oubliette, Sire of shadows, Feeder on Dregs. For three-thousand years he has fattened on the warmth and life of those trapped within his sphere, and it is his power that drives the shifting ways and <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Black-Wind">foul winds</a> of the oubliette by which the captives are held. 
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
