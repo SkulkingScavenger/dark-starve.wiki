@@ -1,0 +1,3 @@
+A mighty but lazy warrior charged with guarding the entrance to the citadel of candles, Borog sometimes waylays travelers and demands proper documentation. Other times he is sleeping but please don’t tell the candlemakers. No one knows exactly what he is. Some kind of mound. He dreams of getting a cushy desk job at a legal firm where he can take lots of naps and have a soft chair, but no one will hire him until he learns to read.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
