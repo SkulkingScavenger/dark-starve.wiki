@@ -1,0 +1,5 @@
+Nothing escapes the oubliette. Spent souls cannot be reabsorbed into the aether. Most simply wander the winds of the oubliette until they are stripped of humanity and absorbed by the darkness, the dregs. 
+
+The shambling Faded were created by the Wizard <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ghoul-King-Akat">Akat</a> during his attempts to forestall the transition of sentient ghosts into dregs. His experiments were never quite successful, and the faded created during the experiments are little better than corporeal dregs.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
