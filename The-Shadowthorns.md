@@ -1,0 +1,3 @@
+long ago a kingdom of men sought to break free of the oubliette, and were nearly successful. an army of miners delved upwards towards the surface, but the shadows twisted and collapsed their tunnel again and again. great arches they built, and great bonfires lit, and the darkness was held at bay. yet just as they neared the roof of the oubliette, the darkness made a final assault, and sought to draw them back. great spikes and tendrils of darkness given substance rose up about them. many died fighting the shadow. this, the most violent manifestations of the corruption, still remains as a forest of dark, twisted spires.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Locations">Back to Locations Home</a>
