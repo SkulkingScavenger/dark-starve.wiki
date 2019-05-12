@@ -5,6 +5,10 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Fellowmac-Longlost">Fellowmac Longlost</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frenelda-von-Frieburg">Frenelda von Frieburg</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Essie">Essie</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Nessie">Nessie (Nega-Essie)</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Cali-Braun">Cali Braun</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Wizard-Wintergrass">Wizard Wintergrass</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Minor-Human-Characters">Minor Human Characters</a></dt>
 </dl>
 
 
@@ -12,12 +16,14 @@
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack-(character)">Ragshack</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Skagi">Skagi</a></dt>
-<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Doctor-Alladocius"><s>Hazrak</s> Dr. Alladocius</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ishazar">Ishazar the Sometimes Accurate</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Doctor-Alladocius"><s>Hazrak</s> Dr. Alladocius</a></dt>
 </dl>
 
 <h3>Monsters</h3>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Chlora-and-Phyllip">Chlora and Phyllip</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Gimbley">Gimbley</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frajalis">Frajalis</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters">List of Minor Monsters</a></dt>
