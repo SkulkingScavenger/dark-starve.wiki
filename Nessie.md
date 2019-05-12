@@ -1,0 +1,3 @@
+Essie’s evil twin sister. Murdered essie out of jealousy and committed suicide in remorse. Her soul was claimed by The Megakirrik and sent to hunt down the soul of her sister Essie (he needs to pay back The Shigarga for her part in the plan). She has faded almost into a pure dreg, only her guilt and envy sustain her as a ghost. She blames everything on essie, even in death.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
