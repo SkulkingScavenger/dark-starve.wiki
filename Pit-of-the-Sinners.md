@@ -1,1 +1,3 @@
 Home of the shrivers, a cult devoted to adaptation to the darkness. Consciousness breeds attachment to mortality and fear of death. The shrivers are humanoid troglobytes intent on shedding their intellect. In the oubliette, the darkness feeds on mind and memory. Fear and hope alike are weaknesses that arise from foresight. Here, the mindless hunger of the worm reigns over all else, and so the shrivers have come to view all else as impure.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Locations">Back to Locations Home</a>
