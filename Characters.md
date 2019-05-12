@@ -31,6 +31,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Filbert-the-Guard">Filbert the Guard</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Borog-the-Indistinct-Mound">Borog, the indistinct mound</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters">List of Minor Monsters</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">The Seven Knights</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster Council">Monster Council Members</a></dt>
 <dl>
 
@@ -43,7 +44,6 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Graybark-Treelich">Graybark Treelich</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Phaeda">Phaeda</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Oracle-of-Ice">Oracle of Ice</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Kirith">Kirith, Knight of the Deep</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Shiabora">Shiabora, the Pale Kraken</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Athraniel">Athraniel</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mathranoath">Mathranoath</a></dt>
