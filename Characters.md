@@ -20,6 +20,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Gimbley">Gimbley</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frajalis">Frajalis</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Graybark-Treelich">Graybark Treelich</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters">List of Minor Monsters</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster Council">Monster Council Members</a></dt>
 <dl>
