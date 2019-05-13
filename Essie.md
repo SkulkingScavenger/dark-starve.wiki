@@ -1,3 +1,5 @@
+<img src="https://skulkingscavenger.github.io/dark-starve/content/essie.png" alt="essie">
+
 Essie is a purple ghost who really loves bunnies and bunnies love her. They love her so much that even in death their lost souls follow her and protect her from carrots. She’s really sweet.
 
 ### Biography
