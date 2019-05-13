@@ -22,7 +22,7 @@
 
 <h3>Monsters</h3>
 <dl>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#monstrous-trio">Monstrous Trio</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Chlora-and-Phyllip">Chlora and Phyllip</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Gimbley">Gimbley</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frajalis">Frajalis</a></dt>
