@@ -16,12 +16,12 @@ a carrion bird monster who hunts faded lost in the raishabar sewers.
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-krong.png" align="right" height="200" alt="the krong">
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-drang.png" align="right" height="200" alt="the drang">
 a pair of monsters guarding one of the entrances to the catacombs, locked in an eternal game of chess. The krong is a slender crustacean-like creature. The Drang is a beefy guy
-<br><br><br><br><br><br><hr>
+<br><br><br><br><br><hr>
 
 <b><a id="the_gabalus">The Gabalus</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gabalus.png" align="right" height="200" alt="the gabalus">
 hanging strangler monster. Grasps the ceiling with its three stubby legs and dangles its long prehensile nose down to catch prey. After strangling prey, it burrows its nose into the flesh and slurps nutrients like a straw. 
-<br><br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_weestil">The Weestil</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-weestil.png" align="right" height="200" alt="the weestil">
