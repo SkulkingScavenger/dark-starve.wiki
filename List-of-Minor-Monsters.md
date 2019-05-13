@@ -4,7 +4,7 @@
 <b><a id="the_noktgeist">The Noktgeist</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-noktgeist.png" height="200" align="right" alt="the noktgeist">
 a dangerous squidlike dreg creature. He guards the gap between the stairs-over-abyss.
-<br><br><hr>
+<br><br><br><br><hr>
 
 ### Lower Ruins
 <b><a id="the_voot">The Voot</a></b><br>
