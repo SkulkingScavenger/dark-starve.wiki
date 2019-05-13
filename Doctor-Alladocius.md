@@ -1,3 +1,4 @@
+<img src="https://skulkingscavenger.github.io/dark-starve/content/doctor-alladocius-0.png" align="right" width="200" alt="hazirak with glasses">
 Age: 62<br>
 Profession: <s>Witch</s> Doctor<br>
 Other Aliases: Hazirak Khurikashi, Trustworthy Trikarak the Redoubtable
