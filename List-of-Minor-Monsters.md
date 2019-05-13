@@ -21,7 +21,7 @@ a pair of monsters guarding one of the entrances to the catacombs, locked in an 
 <b><a id="the_gabalus">The Gabalus</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gabalus.png" align="right" height="200" alt="the gabalus">
 hanging strangler monster. Grasps the ceiling with its three stubby legs and dangles its long prehensile nose down to catch prey. After strangling prey, it burrows its nose into the flesh and slurps nutrients like a straw. 
-<br><br><br><br><br><br><hr>
+<br><br><br><br><br><hr>
 
 <b><a id="the_weestil">The Weestil</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-weestil.png" align="right" height="200" alt="the weestil">
@@ -39,7 +39,7 @@ a dull and gluttonous monster
 <br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_skrelka">The Skrelka</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-megramora.png" align="right" height="200" alt="the megramora">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-skrelka.png" align="right" height="200" alt="">
 a cunning and spiteful monster
 <br><br><br><br><br><br><br><br><hr>
 
