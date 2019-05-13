@@ -2,8 +2,9 @@
 ### Upper Ruins
 
 <b><a id="the_noktgeist">The Noktgeist</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-noktgeist.png" width="200" alt="the noktgeist">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-noktgeist.png" width="200" align="right" alt="the noktgeist">
 a dangerous squidlike dreg creature. He guards the gap between the stairs-over-abyss.
+<br><br><br><br><br><br><br><br><br>
 
 ### Lower Ruins
 <b><a id="the_voot">The Voot</a></b><br>
