@@ -51,17 +51,17 @@ a three-mouthed ambush monster. He doesn’t talk much, but when he does its abo
 <b><a id="the_snakkarak">The Snakkarak</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snakkarak.png" align="right" height="200" alt="the Snakkarak">
 The first member of the infamous <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a>, the snakkarak is grumpy, sarcastic and persnickety. His job is to dangle the luminous node at the tip of his tail in order to lure passers-by.
-<br><br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_frombat">The Frombat</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-frombat.png" align="right" height="200" alt="the frombat">
 The second member of the odious <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a>, the Frombat is lazy and dull-witted but loud and boisterous. His task is to hold up the end of The Snakkarak's tail and bob it up and down now and again to make it look more interesting to potential tail-grabbers. 
-<br><br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_broggin">The Broggin</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-broggin.png" align="right" height="200" alt="the broggin">
 The third member of the notorious <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a>, The broggin is good-natured for a monster, but has a weakness for beer, or at least he thinks he does. He is never without his trusty beer-mug. The broggin is secretly immune to alcohol, but doesn't know this because he's never actually had it. He just loves the old mushroom juice <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack-(character)">Ragshack</a> sells him, which is marketed as beer to customers who lack tastebuds. His role in the trio is to pull the snakkarak back after prey latches onto his luminous tail.
-<br><br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><hr>
 
 
 ### Sewers
