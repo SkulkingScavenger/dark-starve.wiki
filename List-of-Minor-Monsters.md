@@ -10,13 +10,13 @@
 <b><a id="the_voot">The Voot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-voot.png" align="right" height="200" alt="the voot">
 a carrion bird monster who hunts faded lost in the raishabar sewers.
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_krong_and_the_drang">The Krong and the Drang</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-krong.png" align="right" height="200" alt="the krong">
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-drang.png" align="right" height="200" alt="the drang">
 a pair of monsters guarding one of the entrances to the catacombs, locked in an eternal game of chess. The krong is a slender crustacean-like creature. The Drang is a beefy guy
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_gabalus">The Gabalus</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gabalus.png" align="right" height="200" alt="the gabalus">
