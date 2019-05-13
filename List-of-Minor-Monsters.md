@@ -61,24 +61,24 @@ The second member of the odious <a href="https://github.com/SkulkingScavenger/da
 <b><a id="the_broggin">The Broggin</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-broggin.png" align="right" height="200" alt="the broggin">
 The third member of the notorious <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a>, The broggin is good-natured for a monster, but has a weakness for beer, or at least he thinks he does. He is never without his trusty beer-mug. The broggin is secretly immune to alcohol, but doesn't know this because he's never actually had it. He just loves the old mushroom juice <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack-(character)">Ragshack</a> sells him, which is marketed as beer to customers who lack tastebuds. His role in the trio is to pull the snakkarak back after prey latches onto his luminous tail.
-<br><br><br><br><br><hr>
+<br><br><br><hr>
 
 
 ### Sewers
 <b><a id="timmy">The Wretch (Timmy)</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/timmy.png" align="right" height="200" alt="tiny tim">
 an amalgamation of limbs with a cheerful outlook.
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_babakkat">The Babakkat</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-babakkat.png" align="right" height="200" alt="the babakkat">
 a maggotlike witch monster. It believes that it once was human and seeks a means of restoring its humanity. In reality, it was a fade-eating worm who devoured the essence of the three witches of the deep and absorbed their memories. 
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_shammath">The Shammath</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-shammath.png" align="right" height="200" alt="the shammath">
 a shuffling hairy ruglike monster. 
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="bonestitch">Bonestitch</a></b><br>
 a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It possesses unnatural healing powers, but these come at a price. Restoration of previous functionality is not guaranteed or even probable. 
