@@ -3,7 +3,7 @@
 <h3>People</h3>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Fellowmac-Longlost">Fellowmac Longlost</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frenelda-von-Frieburg">Frenelda von Frieburg</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frenelda-von-Frieberg">Frenelda von Frieberg</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Essie">Essie</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Nessie">Nessie (Nega-Essie)</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Cali-Braun">Cali Braun</a></dt>
