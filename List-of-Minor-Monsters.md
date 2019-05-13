@@ -6,40 +6,47 @@
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-noktgeist.png" height="200" align="right" alt="the noktgeist">a dangerous squidlike dreg creature. He guards the gap between the stairs-over-abyss.
 <br><br><br><br><br><br><br><hr>
 
-
 ### Lower Ruins
 <b><a id="the_voot">The Voot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-voot.png" align="right" height="200" alt="the voot">
 a carrion bird monster who hunts faded lost in the raishabar sewers.
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_krong_and_the_drang">The Krong and the Drang</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-krong.png" align="right" height="200" alt="the krong">
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-drang.png" align="right" height="200" alt="the drang">
 a pair of monsters guarding one of the entrances to the catacombs, locked in an eternal game of chess. The krong is a slender crustacean-like creature. The Drang is a beefy guy
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_gabalus">The Gabalus</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gabalus.png" align="right" height="200" alt="the gabalus">
 hanging strangler monster. Grasps the ceiling with its three stubby legs and dangles its long prehensile nose down to catch prey. After strangling prey, it burrows its nose into the flesh and slurps nutrients like a straw. 
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_weestil">The Weestil</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-weestil.png" align="right" height="200" alt="the weestil">
 A sluglike guardian worm who lairs at the entrance to the old ruins
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_gestha">The Gestha</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gestha.png" align="right" height="200" alt="the gestha">
 a cruel monster with a friendly mask
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_megramora">The Megramora</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-megramora.png" align="right" height="200" alt="the megramora">
 a dull and gluttonous monster
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_guula">The Guula</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-guula.png" align="right" height="200" alt="the guula">
 a monster who lurks in the lower ruins. 
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_mollt">The Mollt</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-mollt.png" align="right" height="200" alt="the mollt">
 a three-mouthed ambush monster. He doesn’t talk much, but when he does its about food.
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_monstrous_trio">The Broggin, The Snakkarak, The Frombat</a></b><br>
 three monsters who flat in the same crypt.<br>
@@ -51,32 +58,38 @@ The snakkarak is sarcastic and persnickety
 <br>
 The Frombat is lazy and dull-witted but loud and boisterous
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-frombat.png" align="right" height="200" alt="the frombat">
-<br>
+<br><br><br><br><br><br><br><hr>
 
 ### Sewers
 <b><a id="timmy">The Wretch (Timmy)</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/timmy.png" align="right" height="200" alt="tiny tim">
 an amalgamation of limbs with a cheerful outlook.
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_babakkat">The Babakkat</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-babakkat.png" align="right" height="200" alt="the babakkat">
 a maggotlike witch monster. It believes that it once was human and seeks a means of restoring its humanity. In reality, it was a fade-eating worm who devoured the essence of the three witches of the deep and absorbed their memories. 
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_shammath">The Shammath</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-shammath.png" align="right" height="200" alt="the shammath">
 a shuffling hairy ruglike monster. 
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="bonestitch">Bonestitch</a></b><br>
 a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It possesses unnatural healing powers, but these come at a price. Restoration of previous functionality is not guaranteed or even probable. 
+<br><br><br><br><br><br><br><hr>
 
 ### Catacombs
 <b><a id="the_muwlger">The Muwlger</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-muwlger.png" align="right" height="200" alt="the muwlger">
 Cleans the floors under the raishabar crypts. He keeps a pile of moldy trinkets in his lair.
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_wispell">The Wispell</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-wispell.png" align="right" height="200" alt="the wispell">
 A minor dreg creature. a mischievous trickster who lurks in the upper catacombs. Distrusted by monsters but can be easily manipulated into spreading chaos.
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="cryptcrawler">CryptCrawler</a></b><br>
 Prowls the catacombs in search of living prey
@@ -119,6 +132,7 @@ Even monsters need a break sometimes. It gets real noisy up in the ruins sometim
 <b><a id="the_snikt">The Snikt</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snikt.png" align="right" height="200" alt="the snikt">
 a slinking, creeping dreg creature who spreads despair and melancholy. Used as a spy and messenger by more powerful creatures of the deep. A rival of the Snoot
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_skroach">The Skroach</a></b><br>
 A speedy, wall-crawling monster. Serves as a messenger for the monster council. 
@@ -126,6 +140,7 @@ A speedy, wall-crawling monster. Serves as a messenger for the monster council.
 <b><a id="the_krorkt">The Krorkt</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-krorkt.png" align="right" height="200" alt="the krorkt">
 A fishlike creature who crawls along the walls
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_frangor">The Frangor</a></b><br>
 a smallish but dangerous and foul-tempered monster
@@ -133,12 +148,14 @@ a smallish but dangerous and foul-tempered monster
 <b><a id="the_snoot">The Snoot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snoot.png" align="right" height="200" alt="the snoot">
 a snooping, weaselly monster. Whiny and mean-spirited but easily bullied by stronger monsters into serving as a scout or messenger. A rival of the snikt.
+<br><br><br><br><br><br><br><hr>
 
 ### The Stalactites
 
 <b><a id="the_wusil">The Wusil</a></b><br>
+<img src="https://github.com/SkulkingScavenger/dark-starve/blob/gh-pages/content/the-wusil.png">
 a scholarly monster who lives in a hollowed out stalactite
-
+<br><br><br><br><br><br><br><hr>
 
 ## The Bog of Dregs
 <b><a id="shkaf">Gloomlookerfor Shkaf</a></b><br>
