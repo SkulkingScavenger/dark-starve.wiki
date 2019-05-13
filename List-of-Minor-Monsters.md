@@ -38,6 +38,11 @@ a cruel monster with a friendly mask
 a dull and gluttonous monster
 <br><br><br><br><br><br><br><br><hr>
 
+<b><a id="the_skrelka">The Skrelka</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-megramora.png" align="right" height="200" alt="the megramora">
+a cunning and spiteful monster
+<br><br><br><br><br><br><br><br><hr>
+
 <b><a id="the_guula">The Guula</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-guula.png" align="right" height="200" alt="the guula">
 a monster who lurks in the lower ruins. 
@@ -61,7 +66,7 @@ The second member of the odious <a href="https://github.com/SkulkingScavenger/da
 <b><a id="the_broggin">The Broggin</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-broggin.png" align="right" height="200" alt="the broggin">
 The third member of the notorious <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a>, The broggin is good-natured for a monster, but has a weakness for beer, or at least he thinks he does. He is never without his trusty beer-mug. The broggin is secretly immune to alcohol, but doesn't know this because he's never actually had it. He just loves the old mushroom juice <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack-(character)">Ragshack</a> sells him, which is marketed as beer to customers who lack tastebuds. His role in the trio is to pull the snakkarak back after prey latches onto his luminous tail.
-<br><br><br><hr>
+<hr>
 
 
 ### Sewers
@@ -136,7 +141,7 @@ Even monsters need a break sometimes. It gets real noisy up in the ruins sometim
 <b><a id="the_snikt">The Snikt</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snikt.png" align="right" height="200" alt="the snikt">
 a slinking, creeping dreg creature who spreads despair and melancholy. Used as a spy and messenger by more powerful creatures of the deep. A rival of the Snoot
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_skroach">The Skroach</a></b><br>
 A speedy, wall-crawling monster. Serves as a messenger for the monster council. 
@@ -144,7 +149,7 @@ A speedy, wall-crawling monster. Serves as a messenger for the monster council.
 <b><a id="the_krorkt">The Krorkt</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-krorkt.png" align="right" height="200" alt="the krorkt">
 A fishlike creature who crawls along the walls
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_frangor">The Frangor</a></b><br>
 a smallish but dangerous and foul-tempered monster
@@ -152,12 +157,12 @@ a smallish but dangerous and foul-tempered monster
 <b><a id="the_snoot">The Snoot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snoot.png" align="right" height="200" alt="the snoot">
 a snooping, weaselly monster. Whiny and mean-spirited but easily bullied by stronger monsters into serving as a scout or messenger. A rival of the snikt.
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 ### The Stalactites
 
 <b><a id="the_wusil">The Wusil</a></b><br>
-<img src="https://github.com/SkulkingScavenger/dark-starve/blob/gh-pages/content/the-wusil.png">
+<img src="https://github.com/SkulkingScavenger/dark-starve/blob/gh-pages/content/the-wusil.png" align="right" height="200">
 a scholarly monster who lives in a hollowed out stalactite
 <br><br><br><br><br><br><br><hr>
 
