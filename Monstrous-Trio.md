@@ -1,7 +1,8 @@
-The Broggin, The Snakkarak, The Frombat
- three monsters who flat in the same crypt.
-    The broggin is good-natured for a monster, but has a weakness for beer
-    The snakkarak is sarcastic and persnickety
-    The Frombat is lazy and dull-witted but loud and boisterous
+<b>Members</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_snakkarak">The Snakkarak</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_frombat">The Frombat</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_broggin">The Broggin</a><br>
+Three monsters who flat in the same crypt. Individually too lazy to even try and catch prey, with their powers combined they can almost do the bare minimum to lure in prey. Not to be confused with the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Trio-of-Monsters">Trio of Monsters</a>, their rivals under the bridge across the street.
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Organizations">Back to Organizations Home</a>
