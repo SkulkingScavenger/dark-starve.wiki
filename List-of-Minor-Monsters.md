@@ -168,4 +168,4 @@ A big black worm, Sits around a campfire with a banjo and a can o beans.
 <b><a id="the_blort">The Blort</a></b><br>
 A friendly, sentient skin platform. He doesn’t do much, but he is friendly.
 
-<a href></a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
