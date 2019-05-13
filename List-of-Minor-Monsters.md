@@ -2,16 +2,13 @@
 ### Upper Ruins
 
 <b><a id="the_noktgeist">The Noktgeist</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-noktgeist.png" align="right" width="200" alt="the noktgeist">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-noktgeist.png" width="200" alt="the noktgeist">
 a dangerous squidlike dreg creature. He guards the gap between the stairs-over-abyss.
-<br>
-
 
 ### Lower Ruins
 <b><a id="the_voot">The Voot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-voot.png" align="right" width="200" alt="the voot">
 a carrion bird monster who hunts faded lost in the raishabar sewers.
-<br>
 
 <b><a id="the_krong_and_the_drang">The Krong and the Drang</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-krong.png" align="right" width="200" alt="the krong">
