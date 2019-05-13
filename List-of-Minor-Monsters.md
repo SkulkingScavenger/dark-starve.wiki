@@ -30,7 +30,7 @@ a monster who lurks in the lower ruins.
 <b><a id="the_mollt">The Mollt</a></b><br>
 a three-mouthed ambush monster. He doesn’t talk much, but when he does its about food.
 
-<b><a id="the_monstrous_trio">The Broggin, The Snakkarak, The Frombat**<br>
+<b><a id="the_monstrous_trio">The Broggin, The Snakkarak, The Frombat</a></b><br>
 three monsters who flat in the same crypt.<br>
 The broggin is good-natured for a monster, but has a weakness for beer<br>
 The snakkarak is sarcastic and persnickety<br>
