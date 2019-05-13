@@ -164,7 +164,7 @@ a snooping, weaselly monster. Whiny and mean-spirited but easily bullied by stro
 <b><a id="the_wusil">The Wusil</a></b><br>
 <img src="https://github.com/SkulkingScavenger/dark-starve/blob/gh-pages/content/the-wusil.png" align="right" height="200">
 a scholarly monster who lives in a hollowed out stalactite
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 ## The Bog of Dregs
 <b><a id="shkaf">Gloomlookerfor Shkaf</a></b><br>
