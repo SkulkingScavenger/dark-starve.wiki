@@ -46,7 +46,8 @@
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Lantern-Beasts">Lantern Beasts</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Underfolk">Underfolk</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The Faded">The Faded</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Dregs">Dregs</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Shamblers">Shamblers</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Face-Crawlers">Face Crawlers</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Bloodsuckers">Bloodsuckers</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Gremlins">Gremlins</a></dt>
