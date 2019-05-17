@@ -22,6 +22,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Skagi">Skagi</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ishazar">Ishazar the Sometimes Accurate</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Doctor-Alladocius"><s>Hazrak</s> Dr. Alladocius</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Minor-Zakasi-Characters">Minor Zakasi Characters</a></dt>
 </dl>
 
 <h3>Monsters</h3>
