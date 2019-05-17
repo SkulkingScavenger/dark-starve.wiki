@@ -1,3 +1,3 @@
-In the midst of a vast underground bog lies a mountain of filth. vast maggots squirm and crawl in its depths. From atop its putrid spires, Margotha, The Queen of the Flies sends forth her minions against her arch-rival <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Godwin-the-Spider">Godwin</a>.
+In the midst of a vast underground bog lies a mountain of filth. vast maggots squirm and crawl in its depths. From atop its putrid spires, Margotha, The Mother of Flies sends forth her minions against her arch-rival <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Godwin-the-Spider">Godwin</a>.
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Locations">Back to Locations Home</a>
