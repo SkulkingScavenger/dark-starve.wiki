@@ -1,0 +1,1 @@
+A formless, liquescent horror haunting the lowest level of the Catacombs. Feeds on fear and anxiety
