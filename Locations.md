@@ -4,6 +4,7 @@
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ravensburg-Village">Ravensburg Village</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Sun-Below">The Sun Below</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Deadwood-Forest">Deadwood Forest</a></dt>
+  <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Cavern-of-Rememberance">Cavern of Rememberance</a></dt>
 <br>
 
 <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Raishabar-Ruins"><b>Raishabar Ruins</b></a></dt>
