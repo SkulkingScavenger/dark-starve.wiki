@@ -62,7 +62,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Bloodqueen-Azadera">Bloodqueen Azadera</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Puppet-King-Seeta">Puppet King Seeta</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Graybark-Treelich">Graybark Treelich</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Phaeda">Phaeda</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Margotha">Margotha, Mother of Flies</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Oracle-of-Ice">Oracle of Ice</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Shiabora">Shiabora, the Pale Kraken</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Athraniel">Athraniel</a></dt>
