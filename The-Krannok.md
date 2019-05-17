@@ -1,0 +1,1 @@
+A cautious, dull, defensively minded monster. Guards the western gate. Feeds on hostility and xenophobia.
