@@ -1,0 +1,3 @@
+The Vile Queen, Margotha rules over the Bog of Dregs from her palace Dipteros, the Tower of Filth. Appointed by the Monster Council to gather up the dregs of lost souls, she is sought by those forsaken souls consigned to study the Lore of Dregs. The reign of terror at the hands of Margotha and her legions of stinging flies is contested only by the Spider <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Godwin-the-Spider">Godwin</a>, whose valiant knights sally forth from the Silk Castle to do battle with her innumerable legions.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
