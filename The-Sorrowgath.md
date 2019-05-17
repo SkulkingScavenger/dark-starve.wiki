@@ -1,0 +1,1 @@
+A remorseless predator of great skill. The Sorrowgath feeds on criminality and desperation. The Sorrowgath has rights to the souls of murderers and their victims.
