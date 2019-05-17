@@ -1,3 +1,5 @@
+The Monster Council are the rulers over all the monsters of the oubliette and the souls of those who die within the oubliette. The members of the council are known as Greater Monsters or Arch-monsters, and by constantly feeding upon lost souls become far stronger than their ordinary kin. Most of those on the council are ancient, and some have existed since before the oubliette existed.
+
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Sha'hal">Sha'hal</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Vargath">The Vargath</a></dt>
@@ -8,9 +10,9 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Kandelgor">The Kandelgor</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Mycofear">The Mycofear</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Sharkadda">The Sharkadda</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Kandelgor">The Kandelgor</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Krannok">The Krannok</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Shathothakor">The Shathothakor</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Twelfth-Archmonster">The Twelfth Archmonster</a></dt>
 </dl>
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Back to Characters</a>
