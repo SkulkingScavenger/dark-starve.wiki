@@ -1,7 +1,7 @@
 **Age:** ???<br>
 **Aliases:** That Moose, The Moose, That Stupid Moose, Beanthief, Artankulon the Promised One<br>
 
-Moosie is a moose who has a tic.
+Moosie is <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frenelda-von-Frieberg">Frenelda’s</a> Theoretical Moose. It really likes frenelda. Or it would in theory if it knew who that was and didn’t already work for Dr. Alladocius. Has a tic.
 
 ### Moosie's Descent
 Moosie was born on the surface long ago. During a cold and bitter winter, moosie stumbled across a single living beanstalk that had miraculously survived the frost. Pretty much a dumb animal, moosie ate at the beanstalk but found it difficult to remove. with a mighty pull, the beanstalk was at last uprooted, but in doing so, moosie had removed the last thread of support above a sinkhole into the oubliette. 
