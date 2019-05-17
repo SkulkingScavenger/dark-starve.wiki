@@ -1,5 +1,6 @@
 The Monster Council are the rulers over all the monsters of the oubliette and the souls of those who die within the oubliette. The members of the council are known as Greater Monsters or Arch-monsters, and by constantly feeding upon lost souls become far stronger than their ordinary kin. Most of those on the council are ancient, and some have existed since before the oubliette existed. Although the Greater Monsters are far more powerful than ordinary monsters, they are each bound to a spiritual domain, a particular fault or weakness of the soul. Only against those who fall within their sphere can these creatures exercise their power and authority.
 
+**Members**<br>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Sha'hal">Sha'hal</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Vargath">The Vargath</a></dt>
