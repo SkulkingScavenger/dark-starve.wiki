@@ -10,7 +10,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Wizard-Wintergrass">Wizard Wintergrass</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Tomaldogars">The Tomaldogar Family</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Old-Man">The Old Man</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Johnny">Johnny</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Johnny-Achendorf">Johnny Achendorf</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Minor-Human-Characters">Minor Human Characters</a></dt>
 
 </dl>
