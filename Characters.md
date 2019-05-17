@@ -28,6 +28,7 @@
 <h3>Monsters</h3>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Chlora-and-Phyllip">Chlora and Phyllip</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Three-Bears">The Three Bears</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Gimbley">Gimbley</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frajalis">Frajalis</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Obligatory Carrot Monster">Obligatory Carrot Monster</a></dt>
