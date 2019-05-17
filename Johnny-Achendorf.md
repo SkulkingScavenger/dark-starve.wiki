@@ -1,0 +1,1 @@
+A spirited young lad who polishes the shoes of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ravensburg-Village">Ravensburg</a> gentlefolk. Kind to animals and respects his elders. what a good kid.
