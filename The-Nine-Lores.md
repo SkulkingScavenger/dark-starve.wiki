@@ -34,9 +34,5 @@ The Study of Death, the boundary between soul and body.
 **Patron:** The Hollow Lords<br>
 The study of the Faded, the decay of mind and soul after death.
 
-### <a id="lore_of_dreams">Lore of Dreams (Being)</a>
-**Patron:** The Krikirrik<br>
-The Study of the Black Gates and the origins of monsters
-
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mechanics">Back to Mechanics Home</a>
