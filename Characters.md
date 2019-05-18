@@ -1,6 +1,13 @@
 **People and Monsters and other things that go around doing stuff in the Oubliette**<br>
 
-<h3>People</h3>
+<a href="#people">People</a><br>
+<a href="#zakasi">Zakasi</a><br>
+<a href="#monsters">Monsters</a><br>
+<a href="#races">Races</a><br>
+<a href="#bosses">Bosses</a><br>
+<a href="#other">Other</a><br>
+
+<h3><a id="people">People</a></h3>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Fellowmac-Longlost" id="fellowmac_longlost">Fellowmac Longlost</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frenelda-von-Frieberg" id="frenelda_von_frieberg">Frenelda von Frieberg</a></dt>
@@ -16,7 +23,7 @@
 </dl>
 
 
-<h3>Zakasi</h3>
+<h3><a id="zakasi">Zakasi</a></h3>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack-(character)">Ragshack</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Skagi">Skagi</a></dt>
@@ -24,7 +31,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Minor-Zakasi-Characters">Minor Zakasi Characters</a></dt>
 </dl>
 
-<h3>Monsters</h3>
+<h3><a id="monsters">Monsters</a></h3>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Chlora-and-Phyllip">Chlora and Phyllip</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Three-Bears">The Three Bears</a></dt>
@@ -41,7 +48,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster Council">Monster Council Members</a></dt>
 </dl>
 
-<h3>Oubliette Species</h3>
+<h3><a id="races">Oubliette Races</a></h3>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Lantern-Beasts">Lantern Beasts</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Underfolk">Underfolk</a></dt>
@@ -54,7 +61,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Candlemakers">Candlemakers</a></dt>
 </dl>
 
-<h3>Bosses</h3>
+<h3><a id="bosses">Bosses</a></h3>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Rakwyle">Rakwyle</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ghoul-King-Akat">Ghoul King Akat</a></dt>
@@ -69,7 +76,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Krikirrik">Krikirrik</a></dt>
 </dl>
 
-<h3>Other</h3>
+<h3><a id="other">Other</a></h3>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Moosie">Moosie</a></dt>
 </dl>
