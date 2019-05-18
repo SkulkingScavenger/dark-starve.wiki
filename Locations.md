@@ -17,7 +17,7 @@
 <br>
 
 <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Forest-of-Lights"><b>Forest of Lights</b></a></dt>
-  <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Fungal-Courts">The Fungal Courts</a></dt>
+  <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Fungal-Palace">The Fungal Palace</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Wispways">The Wispways</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Compost-Lands">The Compost-Lands</a></dt>
 <br>
