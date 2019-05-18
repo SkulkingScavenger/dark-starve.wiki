@@ -1,0 +1,7 @@
+The Darkness is the most salient feature of the Oubliette. The simple and obvious effects of being totally underground are of course, a loss of visibility and the inability of green plants to grow. Without sun or moon or stars, navigation and timekeeping are also impossible using traditional methods. These hazards and nuisances have forced the denizens of the Oubliette to compensate in various creative ways.
+
+However, those who have lived long here know that the Darkness of the Oubliette is more than a mere absence of physical light. Even newcomers often acquire the impression that the darkness is somehow alive. It is a hungry, insatiable, but subtle force. It lurks just beyond candlelight, gnawing at the souls of those it touches. The widespread amnesia, dementia, chronic nightmares, and decay of personality noticed in both the living and the dead who have gone long outside the presence of light is not natural. 
+
+The Ultimate Source of the darkness is the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mathranoath">thing in the depths</a>, <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Nightmare-Core">the heart of the Oubliette</a>. The darkness IS the Oubliette, the prison of light and life from which there is no escape. 
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mechanics">Back to Mechanics Home</a>
