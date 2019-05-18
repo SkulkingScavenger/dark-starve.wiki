@@ -1,40 +1,40 @@
-### Lore of Candles (Fire)
+### Lore of Candles (Fire)<a id="lore_of_candles"></a>
 **Patron:** Serket, Lord of Candles<br>
 The Study of heat and light born from the tissues of living things. 
 
-### Lore of Mists (Water)
+### Lore of Mists (Water)<a id="lore_of_mists"></a>
 **Patron:** The Oracle of the Frozen Cathedral<br>
 The Study of the Black Wind and the forces that siphon heat and light away from the world of the living.
 
-### Lore of Depths (Shadow)
+### Lore of Depths (Shadow)<a id="lore_of_depths"></a>
 **Patron:** <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Shigarga">The Shigarga</a><br>
 The Study of the darkness that permeates the oubliette, gathering up the secrets of the deep.
 
-### Lore of Mirrors (Light)
+### Lore of Mirrors (Light)<a id="lore_of_mirrors"></a>
 **Patron:** <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Graybark-Treelich">Graybark Treelich</a><br>
 The Study of light as it exists and persists in the Oubliette and its ability to generate and sustain life. Light acts as a bulwark against the decay induced by the darkness of the Oubliette. 
 
-### Lore of Worms (Earth)
+### Lore of Worms (Earth)<a id="lore_of_worms"></a>
 **Patron:** The Fungal Princess<br>
 The Study of stone and earth and the dark places from which all life springs.
 
-### Lore of Flies (Air)
+### Lore of Flies (Air)<a id="lore_of_flies"></a>
 **Patron:** The Great Butterfly<br>
 The Study of the the Two Benign Winds of the Oubliette, the cycles of heat and cold and the balance of forces within the Oubliette.
 
-### Lore of Blood (Life)
+### Lore of Blood (Life)<a id="lore_of_blood"></a>
 **Patron:** <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Bloodqueen-Azadera">Bloodqueen Azadera</a><br>
 The study of transmission of energy between and within living things.
 
-### Lore of Bone (Death)
+### Lore of Bone (Death)<a id="lore_of_bone"></a>
 **Patron:** The Hollow Lords<br>
 The Study of Death, the boundary between soul and body.
 
-### Lore of Emptiness (Oblivion)
+### Lore of Emptiness (Oblivion)<a id="lore_of_emptiness"></a>
 **Patron:** <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Margotha">Margotha, Mother of Flies</a><br>
 The study of the Faded, the decay of mind and soul after death.
 
-### Lore of Dreams (Being)
+### Lore of Dreams (Being)<a id="lore_of_dreams"></a>
 **Patron:** The Krikirrik<br>
 The Study of the Black Gates and the origins of monsters
 
