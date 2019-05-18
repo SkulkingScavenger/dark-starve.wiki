@@ -1,30 +1,42 @@
 ### Lore of Candles (Fire)
-**Patron:** <br>
+**Patron:** Serket, Lord of Candles<br>
 The Study of heat and light born from the tissues of living things. 
-### Lore of Ice (Water)
-**Patron:** The Oracle of the Lightless Isle<br>
+
+### Lore of Mists (Water)
+**Patron:** The Oracle of the Frozen Cathedral<br>
 The Study of the Black Wind and the forces that siphon heat and light away from the world of the living.
+
 ### Lore of Depths (Shadow)
-**Patron:** Shiabora, the Pale Kraken<br>
+**Patron:** The Shigarga<br>
 The Study of the darkness that permeates the oubliette, gathering up the secrets of the deep.
+
 ### Lore of Mirrors (Light)
 **Patron:** Graybark Treelich<br>
+The Study of light as it exists and persists in the Oubliette and its ability to generate and sustain life. Light acts as a bulwark against the decay induced by the darkness of the Oubliette. 
+
 ### Lore of Worms (Earth)
 **Patron:** The Fungal Princess<br>
 The Study of stone and earth and the dark places from which all life springs.
+
 ### Lore of Flies (Air)
-**Patron:** Margotha<br>
+**Patron:** The Great Butterfly<br>
+The Study of the the Two Benign Winds of the Oubliette, the cycles of heat and cold and the balance of forces within the Oubliette.
+
 ### Lore of Blood (Life)
 **Patron:** Bloodqueen Azadera<br>
 The study of transmission of energy between and within living things.
+
 ### Lore of Bone (Death)
-**Patron:** <br>
-The Study of Death, the inevitable cessation of all material things, and the boundary between soul and body.
+**Patron:** The Hollow Lords<br>
+The Study of Death, the boundary between soul and body.
+
 ### Lore of Emptiness (Oblivion)
-**Patron:** Ghoulking Akat<br>
-The study of the Faded, the decay of 
+**Patron:** Margotha, Mother of Flies<br>
+The study of the Faded, the decay of mind and soul after death.
+
 ### Lore of Dreams (Being)
-**Patron:** Wizard Wintergrass<br>
+**Patron:** The Krikirrik<br>
+The Study of the Black Gates and the origins of monsters
 
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mechanics">Back to Mechanics Home</a>
