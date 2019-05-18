@@ -27,11 +27,11 @@ The Study of the the Two Benign Winds of the Oubliette, the cycles of heat and c
 The study of transmission of energy between and within living things.
 
 ### <a id="lore_of_bone">Lore of Bone (Death)</a>
-**Patron:** The Hollow Lords<br>
+**Patron:** <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Margotha">Margotha, Mother of Flies</a><br>
 The Study of Death, the boundary between soul and body.
 
 ### <a id="lore_of_emptiness">Lore of Emptiness (Oblivion)</a>
-**Patron:** <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Margotha">Margotha, Mother of Flies</a><br>
+**Patron:** The Hollow Lords<br>
 The study of the Faded, the decay of mind and soul after death.
 
 ### <a id="lore_of_dreams">Lore of Dreams (Being)</a>
