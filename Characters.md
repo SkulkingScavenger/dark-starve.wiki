@@ -2,16 +2,16 @@
 
 <h3>People</h3>
 <dl>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Fellowmac-Longlost">Fellowmac Longlost</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frenelda-von-Frieberg">Frenelda von Frieberg</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Essie">Essie</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Nessie">Nessie (Nega-Essie)</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Cali-Braun">Cali Braun</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Wizard-Wintergrass">Wizard Wintergrass</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Doctor-Alladocius"><s>Hazrak</s> Dr. Alladocius</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Old-Man">The Old Man</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Johnny-Achendorf">Johnny Achendorf</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Minor-Human-Characters">Minor Human Characters</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Fellowmac-Longlost" id="fellowmac_longlost">Fellowmac Longlost</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frenelda-von-Frieberg" id="frenelda_von_frieberg">Frenelda von Frieberg</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Essie" id="essie">Essie</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Nessie" id="nessie">Nessie (Nega-Essie)</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Cali-Braun" id="cali_braun">Cali Braun</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Wizard-Wintergrass" id="wizard_wintergrass">Wizard Wintergrass</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Doctor-Alladocius" id="doctor_alladocius"><s>Hazrak</s> Dr. Alladocius</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Old-Man" id="the_old_man">The Old Man</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Johnny-Achendorf" id="johnny_achendorf">Johnny Achendorf</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Minor-Human-Characters" id="minor_humans">Minor Human Characters</a></dt>
 
 </dl>
 
