@@ -4,5 +4,5 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">The Darkness</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ghost-Putrefaction">Ghost Putrefaction</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Sinkholes">Sinkholes</a></dt>
-<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Ten-Lores">The Ten Lores</a></dt>
+<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Nine-Lores">The Nine Lores</a></dt>
 </dl>
