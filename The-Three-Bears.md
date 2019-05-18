@@ -2,7 +2,7 @@ Long ago three bears fell one after the other into the oubliette and became cons
 
 Bear 1: A dreg consumed by its own sorrow and despair. He no longer remembers his own name.
 
-<img src="https://cdn.discordapp.com/attachments/369569549747617793/579185892787486754/unknown.png" align="left" height="200">
+<img src="https://cdn.discordapp.com/attachments/369569549747617793/579185892787486754/unknown.png" align="right" height="200">
 Bear 2: A candlemaker, who's hunger for light and desperation drove him to feed upon the wax of the monstrous mants. Now he roams the tunnels, feeding upon the souls of the departed and converting their essence into wax for its cursed candles.
 <br><br><br><br><br><br>
 
