@@ -1,0 +1,3 @@
+The Oubliette cannot create, only corrupt and destroy. The spiral of decay is fueled by the surface in the form of the so-called Sinkholes. Most often, such portals to the underworld are small, taking only a single unfortunate soul or an isolated building. However, on those rare occasions that the hunger of the Oubliette reaches out in its full power, entire cities and forests have vanished off the face of the earth. 
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mechanics">Back to Mechanics Home</a>
