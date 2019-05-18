@@ -6,7 +6,7 @@ The Study of heat and light born from the tissues of living things.
 **Patron:** The Oracle of the Frozen Cathedral<br>
 The Study of the Black Wind and the forces that siphon heat and light away from the world of the living.
 
-### <a id="lore_of_depths">Lore of Depths (Shadow)</a>
+### <a id="lore_of_depths">Lore of Shadows (Darkness)</a>
 **Patron:** <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Shigarga">The Shigarga</a><br>
 The Study of the darkness that permeates the oubliette, gathering up the secrets of the deep.
 
@@ -30,7 +30,7 @@ The study of transmission of energy between and within living things.
 **Patron:** <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Margotha">Margotha, Mother of Flies</a><br>
 The Study of Death, the boundary between soul and body.
 
-### <a id="lore_of_emptiness">Lore of Emptiness (Oblivion)</a>
+### <a id="lore_of_emptiness">Lore of Emptiness</a>
 **Patron:** The Hollow Lords<br>
 The study of the Faded, the decay of mind and soul after death.
 
