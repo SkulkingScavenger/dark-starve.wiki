@@ -3,7 +3,7 @@ The Five Great Wizards of the Oubliette.
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ghoul-King-Akat">Ghoul King Akat</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Wizard-Wintergrass">Wizard Wintergrass</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Old-Man">The Old Man</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Greenbeard">Greenbeard of Deadwood Forest</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Greenbeard">Greenbeard of Deadwood Forest [deceased]</a></dt>
 </dl>
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
