@@ -1,3 +1,4 @@
-Leader of the shamblers infesting the raishabar ruins. Akat was the wizard responsible for the creation of the shamblers. In an attempt to halt the fading, Akat sought to strengthen the bonds between the body and soul, but merely prevented the faded soul from leaving the body after it ceased to function. Akat feeds by means of the faded. As the souls trapped within the fades decay, Akat consumes the lost essence to prolong his own unnatural existence.
+In the heart of the Raishabar Ruins the mage-king Akat festers within his mouldering palace. Akat was the wizard responsible for the creation of the shamblers. In an attempt to halt the fading, Akat sought to strengthen the bonds between the body and soul, but merely prevented the faded soul from leaving the body after it ceased to function. Akat feeds by means of the faded. As the souls trapped within the fades decay, Akat consumes the lost essence to prolong his own unnatural existence.
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Five-Wizards">Back to The Five Wizards</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters#ghoul_king_akat">Back to Characters Home</a>
