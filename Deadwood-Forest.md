@@ -1,3 +1,5 @@
 Once a mighty jungle, the deadwood forest has been slowly whittled to nothing by <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Graybark-Treelich">Graybark Treelich</a>, consumed as fuel for <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Sun-Below">the Sun Below</a>. It has been periodically replenished by woodlands siphoned down from the surface by Treelich’s sorcerous machinations.
 
+The Deadwood Forest contains the notorious grove of nooses, the lair of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Vaskalisk">The Vaskalisk</a> and (often involuntary) pilgrimage site of many who find life in the Oubliette too much to <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Three-Bears">bear</a>.
+
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Locations">Back to Locations Home</a>
