@@ -1,5 +1,8 @@
+<img src="https://skulkingscavenger.github.io/dark-starve/content/knight-kirith-1.png" alt="knight_kirith.png" align="right" width="200">
 Dreg Knight Kirith was one of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">seven companions</a> of Sadamon surface-seeker, and one of the four who survived, though in facing the trial of the southern gate he became intoxicated by the power of the deep. <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Shigarga">The Shigarga</a> worked upon his intense jealousy of his comrades and although he survived the ordeal, a seed of evil was planted deeply in his soul. 
 When the quest failed dismally and Athraniel was devoured by Mathranoath, Kirith was struck by his own powerlessness and went in search of The Shigarga once more, where he offered his soul in exchange for the power of the the Depths. The deal was accepted and from that time on Kirith remained as a guardian of her lair in the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Black-Lake">Black Lake</a>.
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a><br>
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">Back to the Seven Knights</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">Back to the Seven Knights</a><br>
+
+<img src="https://skulkingscavenger.github.io/dark-starve/content/knight-kirith-0.png" alt="knight_kirith.png" align="right">
