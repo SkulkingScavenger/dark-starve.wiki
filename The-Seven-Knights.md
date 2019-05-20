@@ -6,5 +6,5 @@ The Seven Companions of Athraniel (under the alias "Sadamon Surface-Seeker")
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Kirith">Kirith, Knight of the Deep</a></dt>
 </dl>
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Organizations">Back to Organizations Home</a>
