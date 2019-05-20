@@ -11,5 +11,3 @@ Regulus survived his ordeal but was maddened by grief and by the time he was fou
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Regulus">Back to Characters Home</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">Back to the Seven Knights</a><br>
-
-<img src="https://skulkingscavenger.github.io/dark-starve/content/knight-regulus-1.png" alt="knight_regulus.png" align="right" width="200">
