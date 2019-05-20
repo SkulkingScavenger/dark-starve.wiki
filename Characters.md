@@ -18,6 +18,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Doctor-Alladocius" id="doctor_alladocius"><s>Hazrak</s> Dr. Alladocius</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Old-Man" id="the_old_man">The Old Man</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Johnny-Achendorf" id="johnny_achendorf">Johnny Achendorf</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Greenbeard" id="greenbeard">Greenbeard the <s>Pirate</s> Wizard</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Minor-Human-Characters" id="minor_humans">Minor Human Characters</a></dt>
 
 </dl>
