@@ -2,7 +2,7 @@ A survivor of fallen yahazeer, Gnawfinger wears the traditional uniform of skarz
 
 Gnawfinger wandered the Oubliette alone for many years alone, seeking a mysterious friend of whom he remembered only the existence. During this time he incurred the wrath of certain members of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster-Council">Monster Council</a> for rescuing a ghost claimed by the Sorrowgath. 
 
-Gnawfinger later joined forces with the Lost Knight <a href="">Regulus</a>, who shared a similar quest. During an expedition into the forbidden citadel of candles, they released <a href="The-Megakirrik">The Megakirrik</a> from his prison after he promised to aid their escape. The Megakirrik later turned on the two companions after they joined Athraniel in his quest to destroy the Oubliette. 
+Gnawfinger later joined forces with the Lost Knight <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Regulus">Regulus</a>, who shared a similar quest. During an expedition into the forbidden citadel of candles, they released <a href="The-Megakirrik">The Megakirrik</a> from his prison after he promised to aid their escape. The Megakirrik later turned on the two companions after they joined Athraniel in his quest to destroy the Oubliette. 
 
 Two years later, a mysterious creature offered them an escape from the Oubliette if they would seek out one Sadamon Surface-Seeker and join his quest. Gnawfinger declined, since he had not yet found his lost friend. The creature then offered instead to restore his memories, which he accepted. Gnawfinger and Regulus thus became the fourth and fifth companions. 
 
@@ -10,4 +10,5 @@ The Megakirrik met Gnawfinger at the Black Gates in the form of Regulus, after t
 
 Gnawfinger was one of the four knights who survived the journey to the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Nightmare-Core">Nightmare Core</a> but was slain by <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mathranoath">Mathranoath</a>.
 
-<a href=""></a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">Back to the Seven Knights</a>
