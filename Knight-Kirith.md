@@ -5,4 +5,4 @@ When the quest failed dismally and Athraniel was devoured by Mathranoath, Kirith
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">Back to the Seven Knights</a><br>
 
-<img src="https://skulkingscavenger.github.io/dark-starve/content/knight-kirith-0.png" alt="knight_kirith.png" align="right">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/knight-kirith-0.png" alt="knight_kirith.png" align="right" height="400">
