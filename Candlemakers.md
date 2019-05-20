@@ -1,4 +1,3 @@
-spidery, goblin creatures wandering the ruins of new yahazeer. they harvest oil from the poisonous darkflowers
-Darkflowers - carnivorous, subterranean plants they grow in dark groves, strangling and poisoning all who draw near, besides the candlemakers and the ghostly lantern-beasts
+spidery, goblinish creatures wandering the ruins of new yahazeer. They gather lost souls and convert them into a waxy substance from which they make the long tapering candles they use to light their way through the Oubliette.
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
