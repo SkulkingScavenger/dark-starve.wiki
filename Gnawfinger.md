@@ -10,5 +10,5 @@ The Megakirrik met Gnawfinger at the Black Gates in the form of Regulus, after t
 
 Gnawfinger was one of the four knights who survived the journey to the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Nightmare-Core">Nightmare Core</a> but was slain by <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mathranoath">Mathranoath</a>.
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">Back to the Seven Knights</a>
