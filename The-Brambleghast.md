@@ -1,0 +1,3 @@
+A rare example of a dreg creature not created by one of the Monster Council, The Brambleghast was created by the cursed tree <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Graybark-Treelich">Graybark Treelich</a> for the sole purpose of hunting down and murdering the wizard <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Greenbeard">Greenbeard</a>. 
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
