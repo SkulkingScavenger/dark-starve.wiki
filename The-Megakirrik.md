@@ -1,4 +1,4 @@
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-megakirrik-1.png" alt="the megakirrik">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-megakirrik-0.png" alt="the megakirrik" height="300">
 A secretive, creeping, and cunning monster who feeds on guilt, despair, and deception. The weakest of the council, an Accuser and a Deceiver rather than a destroyer. 
 
 He is friends with The Shigarga and The Vaskalisk. He is the creator of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_snikt">the snikt</a> and <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Puppet-King-Seeta">Puppet King Seeta</a>
@@ -8,7 +8,7 @@ The Megakirrik was born from the deceit and hypocrisy of the men of the first ci
 
 The Megakirrik was thought to have been destroyed after he was thrown into the Black Gates<br>
 
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-megakirrik-2.png" alt="the megakirrik" align="right" width="200">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-megakirrik-2.png" alt="the megakirrik" align="right" width="200"><br><br><br><br><br>
 
 ### Gigakirrik
 The other Greater Monsters were destroyed along with the oubliette. However, When Azathariel used Shiabora to open a path into wormspace, he found the Megakirrik had survived within the dark flame. the megakirrik agreed to help Azathariel in exchange for his freedom. 
@@ -19,4 +19,4 @@ Gigakirrik later betrayed Azathariel and the other principalities and joined for
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster%20Council">Back to Monster Council Members</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster%20Council">Back to Monster Council Members</a><br>
 
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-megakirrik-0.png" alt="the megakirrik">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-megakirrik-1.png" alt="the megakirrik">
