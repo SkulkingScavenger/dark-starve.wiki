@@ -1,5 +1,5 @@
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-megakirrik-0.png" alt="the megakirrik" align="right" height="200">
-A secretive, creeping, and cunning monster who feeds on guilt, despair, and deception. The weakest of the council, an Accuser and a Deceiver rather than a destroyer. 
+A secretive, creeping, and cunning monster who feeds on guilt, despair, and deception. The weakest of the council, an Accuser and a Deceiver rather than a destroyer. His primary power is the ability to alter his appearance<br>
 
 He is friends with The Shigarga and The Vaskalisk. He is the creator of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_snikt">the snikt</a> and <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Puppet-King-Seeta">Puppet King Seeta</a>
 
