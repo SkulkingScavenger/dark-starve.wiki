@@ -1,5 +1,5 @@
 <img src="https://skulkingscavenger.github.io/dark-starve/content/knight-regulus-0.png" alt="knight_regulus.png" align="right" width="200">
-Knight Regulus descended into the oubliette voluntarily after his cowardice and greed led to his brother Rondalus being kidnapped by candlemakers. 
+Knight Regulus descended into the oubliette voluntarily after his cowardice and greed led to his brother Rondalus being kidnapped by <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Candlemakers">candlemakers</a> and dragged below. 
 
 Knight regulus wandered for many years following the trail of his lost brother. During this time he met the zakasi <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Gnawfinger">Gnawfinger</a>, who was engaged in a quest similar to his own. 
 
