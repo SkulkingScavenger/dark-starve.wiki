@@ -1,7 +1,7 @@
 <img src="https://skulkingscavenger.github.io/dark-starve/content/doctor-alladocius-0.png" align="right" width="200" alt="hazirak with glasses">
-**Age:** 62<br>
-**Profession:** <s>Witch</s> Doctor<br>
-**Other Aliases:** Hazirak Khurikashi, Trustworthy Trikarak the Redoubtable<br>
+<b>Age:</b> 62<br>
+<b>Profession:</b> <s>Witch</s> Doctor<br>
+<b>Other Aliases:</b> Hazirak Khurikashi, Trustworthy Trikarak the Redoubtable<br><br>
 
 Dr. Xavier Phineas Alladocius is the wisest doctor who ever lived. Don’t believe me? Just ask him!
 Secretly a zakasi witchdoctor named Hazirak (yes, _that_ hazirak), cleverly disguised (by glasses and fake moustache) as the illustrious totally human medical doctor Xavier P. Alladocius.
