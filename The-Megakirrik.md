@@ -15,7 +15,10 @@ The other Greater Monsters were destroyed along with the oubliette. However, Whe
 Azathariel infused the megakirrik's soul into the husk of Athraniel left over by mathranoath, thus creating gigakirrik, the first of the dark principles.
 
 Gigakirrik later betrayed Azathariel and the other principalities and joined forces with the dark Skirriashi Saragashirrak to create a secret research facility deep in wormspace. Gigakirrik was in turn betrayed by Saragashirrak after the failure of the facility, annihilating him by rerouting a wormhole directly through his demon-core.
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster%20Council">Back to Monster Council Members</a><br>
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster%20Council">Back to Monster Council Members</a><br>
+
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a><br>
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster-Council">Back to Monster Council Members</a><br>
 
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-megakirrik-1.png" alt="the megakirrik">
