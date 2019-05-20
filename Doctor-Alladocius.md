@@ -9,6 +9,7 @@ Secretly a zakasi witchdoctor named Hazirak (yes, _that_ hazirak), cleverly disg
 ### Life on the Surface
 Prior to the fall of yahazeer, Hazirak was the Grand _Zahukiki_ of the Khurikash Clan, in which capacity he served on the council of chieftains. 
 
+### The Descent (The Second Prologue of Dr. Alladocius)
 Prior to the Second Battle of Yahazeer, Witchdoctor Hazirak had treacherously arranged with Dumasha's agents to be granted sanctuary in exchange for tactical information regarding the fortress' defenses. However, vital correspondence containing the requested information was intercepted after hungry khurikash soldiers shot down Hazirak's courier vulture. Although the message in question was accidentally eaten without being noticed, Hazirak panicked and attempted to escape into the lower tunnels. 
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
