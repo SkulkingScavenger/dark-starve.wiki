@@ -7,3 +7,4 @@ The Seven Companions of Athraniel (under the alias "Sadamon Surface-Seeker")
 </dl>
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Organizations">Back to Organizations Home</a>
