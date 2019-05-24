@@ -1,4 +1,4 @@
-Man-Ants of the Oubliette, the Monstrous Mants inhabit the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Hive-Hollows"> where they mine for precious ores and cultivate their mysterious gardens to produce the fancy wax and and honey coveted by other guys. They are renowned for their mastery of metallurgy.
+Man-Ants of the Oubliette, the Monstrous Mants inhabit the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Hive-Hollows">Hive Hollows</a> where they mine for precious ores and cultivate their mysterious gardens to produce the fancy wax and and honey coveted by other guys. They are renowned for their mastery of metallurgy.
 
 They are ruled by democratically elected council-members, each representing one of the mining clans. 
 
