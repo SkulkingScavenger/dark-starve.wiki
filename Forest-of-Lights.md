@@ -1,3 +1,4 @@
+<img src="https://cdn.discordapp.com/attachments/369569549747617793/581380029385015296/unknown.png" align="right" alt="forest_of_lights.png">
 A forest of phosphorescent fungi. light is precious in the oubliette, even without heat. a glowing mushroom loses its glow soon after harvesting, but a live mushroom can be kept alive outside the forest for some time. However, the forest has terrible guardians in the fungal court. these predatory creatures combine traits of plants, fungi, and animals. they guard the glowing mushrooms and fertilize them with dead creatures brought in from elsewhere in the oubliette. the fungal courts play a cruel game in which living creatures are collected and forced to fight each other.
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Locations">Back to Locations Home</a>
