@@ -1,3 +1,5 @@
+<img src="https://cdn.discordapp.com/attachments/369569549747617793/581717087718998016/unknown.png">
+
 A hideous amalgamation of petrified wood and vines lurking in the depths of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Labyrinth-of-Roots">Labyrinth of Roots</a>. The Brambleghast appears to be a mass of reanimated plant matter, but within this thorny shell lurks a core of inky black, the dregs of hundreds of souls whose essence was sacrificed as fuel for <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-The-Sun-Below">The Sun Below</a>.
 
 A rare example of a dreg creature not created by one of the Monster Council, The Brambleghast was created by the cursed tree <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Graybark-Treelich">Graybark Treelich</a> for the sole purpose of hunting down and murdering the wizard <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Greenbeard">Greenbeard</a>. 
