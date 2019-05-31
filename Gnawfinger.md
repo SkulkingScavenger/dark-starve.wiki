@@ -1,7 +1,7 @@
 <img src="https://skulkingscavenger.github.io/dark-starve/content/gnawfinger.png" alt="gnawfinger.png" align="right" width="200">
-A survivor of fallen yahazeer, Gnawfinger wears the traditional uniform of skarzaki mercenaries, yet retains no memories of his life on the surface. He carries with him a contract, signed in zakasi blood in his own handwriting, agreeing to the exchange of his name and memories for an unspecified service. 
+A survivor of fallen yahazeer, Gnawfinger wears the traditional uniform of skarzaki mercenaries, yet retains no memories of his life on the surface. He carries with him a contract, signed "gnawfinger" in zakasi blood in his own handwriting, agreeing to the exchange of his name and memories for an unspecified service. 
 
-Gnawfinger wandered the Oubliette alone for many years alone, seeking a mysterious friend of whom he remembered only the existence. During this time he incurred the wrath of certain members of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster-Council">Monster Council</a> for rescuing a ghost claimed by the Sorrowgath. 
+Gnawfinger wandered the Oubliette alone for many years, seeking a mysterious friend of whom he remembered only the existence. During this time he incurred the wrath of certain members of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster-Council">Monster Council</a> for rescuing a ghost claimed by the Sorrowgath. 
 
 Gnawfinger later joined forces with the Lost Knight <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Regulus">Regulus</a>, who shared a similar quest. During an expedition into the forbidden citadel of candles, they released <a href="The-Megakirrik">The Megakirrik</a> from his prison after he promised to aid their escape. The Megakirrik later turned on the two companions after they joined Athraniel in his quest to destroy the Oubliette. 
 
