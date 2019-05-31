@@ -1,5 +1,5 @@
 <img src="https://skulkingscavenger.github.io/dark-starve/content/gnawfinger.png" alt="gnawfinger.png" align="right" width="200">
-A survivor of fallen yahazeer, Gnawfinger wears the traditional uniform of skarzaki mercenaries, yet retains no memories of his life on the surface. He carries with him a contract, signed "gnawfinger" in zakasi blood in his own handwriting, agreeing to the exchange of his name and memories for an unspecified service. 
+A survivor of fallen yahazeer, Gnawfinger wears the traditional uniform of skarzaki mercenaries, yet retains no memories of his life on the surface. He carries with him a contract, written in his own handwriting but whose signatures had been burned out, agreeing to the exchange of his name and memories "for services rendered". 
 
 Gnawfinger wandered the Oubliette alone for many years, seeking a mysterious friend of whom he remembered only the existence. During this time he incurred the wrath of certain members of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster-Council">Monster Council</a> for rescuing a ghost claimed by the Sorrowgath. 
 
