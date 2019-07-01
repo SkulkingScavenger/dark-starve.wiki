@@ -12,7 +12,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Fellowmac-Longlost" id="fellowmac_longlost">Fellowmac Longlost</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Frenelda-von-Frieberg" id="frenelda_von_frieberg">Frenelda von Frieberg</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Essie" id="essie">Essie</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Nessie" id="nessie">Nessie (Nega-Essie)</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Nessie" id="nessie">Nessie (Nega-Essie?)</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Cali-Braun" id="cali_braun">Cali Braun</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Wizard-Wintergrass" id="wizard_wintergrass">Wizard Wintergrass</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Doctor-Alladocius" id="doctor_alladocius"><s>Hazrak</s> Dr. Alladocius</a></dt>
