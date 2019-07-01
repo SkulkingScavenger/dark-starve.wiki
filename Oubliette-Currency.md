@@ -14,7 +14,7 @@ For many denizens of the oubliette, the rendered fat of dead monsters and animal
 <br>
 
 <b id="wax">Wax</b><br>
-The pale wax produced by the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Mants">monstrous mants</a> is highly sought after for its crisp, clean light, yet it is surrounded by sinister connotations. There are rumors that link this substance to the terrible <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Candlemakers">candlemakers</a>, who use a nearly identical substance to guide them in their eternal wanderings.
+The pale wax produced by the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mants">monstrous mants</a> is highly sought after for its crisp, clean light, yet it is surrounded by sinister connotations. There are rumors that link this substance to the terrible <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Candlemakers">candlemakers</a>, who use a nearly identical substance to guide them in their eternal wanderings.
 <br>
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mechanics">Back to Mechanics Home</a>
