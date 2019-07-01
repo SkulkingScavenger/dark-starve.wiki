@@ -1,4 +1,8 @@
-An old man. An old, old man. In fact, some say, that he was getting up in years. His hair was like a blob of snow and his face was like an ocean of wrinkles reflecting a wrinkly sky. His beard was like a tree that sprouted from his chin, but died and became a gray and fluffy carcass. His eyes were almost completely hidden by the wrinkles of his brow, and his eyebrows completed the work begun by the wrinkles. No one knows how long he had been sitting at the old gate. Other old people felt like babies in his presence. Maybe the great elders of the deep knew how old he was, but you can’t believe anything those guys say so it’s really anyone’s guess. 
+**Age:** too much<br>
+**Profession:** retired<br>
+**First Mentioned in:** _Johnny and the Unspeakable Evil_<br>
+
+An old man. An old, old man. The length of his beard is matched only by his naps. kind of eccentric. 
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Five-Wizards-of-the-Oubliette">Back to The Five Wizards</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
