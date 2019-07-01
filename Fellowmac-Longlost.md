@@ -1,4 +1,3 @@
-**Name:** Fellowmac Longlost<br>
 **Age:** thirty something<br>
 **Profession:** Bookbinder<br>
 **First Mentioned in:** _The Adventures of Fellowmac Longlost_<br>
