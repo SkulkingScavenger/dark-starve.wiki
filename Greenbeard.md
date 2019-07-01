@@ -1,3 +1,7 @@
+**Born:** 990<br>
+**Died:** 1480<br>
+**First Mentioned in:** _Tree Quest_<br>
+
 Greenbeard the Wizard was once the guardian of the Forests of the Oubliette and before his death, the long-time enemy of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Graybark-Treelich">Graybark Treelich</a>. Greenbeard had long been wary of the gnarled old oak, and had often thwarted his malice. However, cautious respect for the ancient tree spirit gave way to outright rivalry after Treelich convinced the men of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ravensburg">ravensburg</a> to cut down and incinerate the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Deadwood-Forest">Deadwood Forest</a>. 
 
 ### Death
