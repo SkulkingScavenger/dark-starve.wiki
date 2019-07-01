@@ -13,7 +13,7 @@ A precious commodity in a world without sunlight, wood can be found preserved in
 For many denizens of the oubliette, the rendered fat of dead monsters and animals serves as a primary source of heat and light. The smell is foul but it is relatively abundant and tallow candles have largely taken the place of coins.
 <br>
 
-<b>Wax</b><br>
+<b id="wax">Wax</b><br>
 The pale wax produced by the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Mants">monstrous mants</a> is highly sought after for its crisp, clean light, yet it is surrounded by sinister connotations. There are rumors that link this substance to the terrible <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Candlemakers">candlemakers</a>, who use a nearly identical substance to guide them in their eternal wanderings.
 <br>
 
