@@ -1,3 +1,3 @@
-Addicted to Gambling, but bad at it. Always poor and in debt. Always trying to trick people into giving it more money. Asks adventurers to bring him treasure, promising rewards. The rewards are worth less than the stuff he asks for, which he pawns. He preys on people who take random quests from strangers without question.
+Addicted to Gambling, but bad at it. Always poor and in debt as a result. Notorious for tricking travelers into giving it more money, particularly those inclined to accept random quests from strangers without question. Haunts the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack(location)">ragshack tavern</a> where he promises rewards to anyone who can bring him the necessary items. These rewards are worth significantly less than the stuff he asks for, which he pawns at a profit.
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
