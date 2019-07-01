@@ -1,5 +1,4 @@
-**Name:** Frenelda von Frieberg<br>
-**Age:** thirty something<br>
+**Age:** 32<br>
 **Profession:** Knight Errant<br>
 **First Mentioned in:** _The Adventures of Fellowmac Longlost_<br>
 
