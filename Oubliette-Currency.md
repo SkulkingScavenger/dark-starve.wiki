@@ -2,7 +2,7 @@ Trade and barter is no less important in The Oubliette than it is on the surface
 <br>
 
 <b>Oil</b><br>
-Oil, either derived from natural petroleum deposits or harvested from certain monsters, is highly prized both for the quality of its light and ease of portability. 
+Lamp oil, whether refined from natural petroleum deposits or harvested from such monsters that produce it, is highly prized for the quality of its light. Its portability and ease of storage has made it the preferred currency of traveling merchants.
 <br> 
 
 <b>Wood</b><br>
