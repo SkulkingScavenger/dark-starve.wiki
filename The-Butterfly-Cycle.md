@@ -1,6 +1,6 @@
 In the true center of the Oubliette is a <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Butterfly-Core">shining core</a>, the home of a single giant butterfly. Mothranoath is the polar opposite of Mathranoath and in fact their names are pure coincidence, why would you even ask that. 
 
-In the absence of sun, stars, or moon, most denizens of the Oubliette look to the great butterfly. Its cycles of fiery death and cold rebirth take the place of seasons, and the regular beating of its wings provide the basis of ordinary timekeeping. the direction faced by the butterfly is used as an indicator of north and south, as the butterfly always faces the north.
+In the absence of sun, stars, or moon, most denizens of the Oubliette look to the great butterfly. Its cycles of fiery death and cold rebirth take the place of seasons, and the regular beating of its wings provide the basis of ordinary timekeeping.
 
 ### The Cycle
 First Phase of the Butterfly Cycle is the **Great Stone Egg**: a perfect sphere of cool stone that siphons heat gently out of the Oubliette to feed the ice-larvae within. 
