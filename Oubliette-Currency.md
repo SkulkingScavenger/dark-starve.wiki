@@ -10,7 +10,7 @@ A precious commodity in a world without sunlight, wood can be found preserved in
 <br>
 
 <b><a id="tallow">Tallow</a></b><br>
-For many denizens of the oubliette, the rendered fat of dead monsters and animals serves as a primary source of heat and light. The smell is foul but it is relatively abundant and tallow candles have largely taken the place of coins.
+For many denizens of the oubliette, the rendered fat of dead monsters and animals serves as a primary source of heat and light. The smell is foul but it is relatively abundant and tallow candles have largely taken the place of coins for common transactions.
 <br>
 
 <b><a id="wax">Wax</a></b><br>
