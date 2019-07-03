@@ -1,7 +1,7 @@
 The air was still in the deadwood forest. In all the wood no leaf stirred and no branch swayed. Through the silent wood walked a cowled figure, bent with age. As he passed, his lantern cast pale light upon the ashen husks of long-dead trees, leaves long turned to dust which lay upon the ground like snow. 
 
-At last the traveler reached the edge of the wood, and looked out upon a barren field. 
-There, beyond the field, there stood a single oak, huge and twisted beyond all proportion. No wind stirred, but as he approached the branches shuddered and creaked. Tiny rays of firelight gleamed suddenly from between black leaves, and for a moment the roof of the cavern seemed a sky of ruby stars. But only for a moment.
+As the traveler reached the edge of the wood, he raised the lantern and peered into the darkness. 
+Before him lay a barren field, and beyond, that there stood darkly in the distance, the shadow of a single oak, huge and twisted beyond all proportion. No wind stirred, but as he approached the branches shuddered and creaked. Tiny rays of firelight gleamed suddenly from between black leaves, and for a moment the roof of the cavern seemed a sky of ruby stars. But only for a moment.
 
 At the foot of the great tree, a mass of gnarled and swollen roots had engulfed a crumbling structure, the roofless skeleton of some long-forgotten temple. Whatever idols had once been venerated here were gone, their shrines usurped by formless knots of pallid roots. 
 The old man ascended the dais and stood within the defiled knave, leaning heavily upon his staff. A few moments passed in silence, and then a voice like a hundred creaking branches broke from the black sky. 
