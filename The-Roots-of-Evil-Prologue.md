@@ -30,20 +30,20 @@ Graybark's voice was as a thunderstorm as he spoke these words, and as they ceas
 
 "By the Last Pure Spring untouched by darkness, and by the True Sun that does not perish, I resist thee, Tree-Lich! Behold, thy malice rebounds upon thee!"
 
-And it was so. For a moment, the bolt of flame seemed to hang in the air like an aurora of fire. Then with a crack like lighting and a rain of golden sparks it struck the great tree. Across the tree's trunk there glowed a great smoking gash whose embers illuminated the darkness in vivid red. With a creak of ancient wood like the roar of a raging sea, the great tree bent and swayed perilously.
+And it was so. For a moment, the bolt of flame seemed to hang in the air like an aurora of fire. Then with a crack like lighting and a rain of golden sparks it struck the tree. Across his trunk there glowed a great smoking gash whose embers illuminated the darkness in vivid red. With a creak of ancient wood like the roar of a raging sea, Graybark bent and swayed perilously.
 
-Greenbeard sank to his knees in exhaustion, his lantern smashed upon the ground. He clung to his staff for support and his mossy beard heaved as he gasped for air. The power of the tree was far greater than he could have guessed. He could not survive a second such assault. Knowing this, he drew on the last of his strength and stumbled away from the cursed grove before Treelich could recover.
+Greenbeard sank heavily to his knees, his lantern smashed upon the ground. He clung to his staff for support and his mossy beard heaved as he gasped for air. The power of the tree was far greater than he could have guessed. He would not survive a second such assault. Knowing this, he drew on the last of his strength and stumbled away from that accursed grove before Treelich could recover.
 
 ….
 
 Black sap boiled in the tree's wound until at last the embers grew black and ceased to smoke. 
 
-Graybark Treelich rose up once more and his black leaves feasted on the light of the Sun Below. Having thus recovered he turned his attention to the injury he had received. 
+Graybark Treelich rose up once more and his black leaves feasted on the light of the Sun Below. Having recovered his composure he regarded the injury he had received. 
 
-As he regarded the wound he was filled with seething wrath. Taking the dregs of a thousand souls and the still-smouldering bark of wound in another he fashioned a hideous effigy. Having done so, he uttered a baleful curse against the wizard Greenbeard. 
+The memory of its infliction filled him with seething wrath. Taking the dregs of a thousand souls and the still-smouldering bark of the wound, he fashioned a hideous effigy of ash and darkness. 
 
 "A curse upon thee, Wizard of the Last Spring and of the First Forest. My hatred and vengeance I shall set upon you as a hound, to pursue thee wherever ye may hide until the end of time. By these dregs of mortal hope and by the wound you have given me, I curse thee! May you never live to see the true sun!" 
 
-And so saying he poured out his power and malice into the corrupted wood, which writhed and burned in his branches. "Bark of my Bark, Sap of my Sap, Brambleghast I name thee, and unto thee I bestow my hatred for he who hath injured me, and with it my contempt for all beings of flesh and blood. Go forth and wreak my vengeance!"
+So saying he poured out his power and malice into the corrupted ashes, which writhed and burned in his branches. "Bark of my Bark, Sap of my Sap, Brambleghast I name thee, and unto thee I bestow my hatred for he who hath injured me, and with it my contempt for all beings of flesh and blood. Go forth and wreak my vengeance!"
 
-The Brambleghast rose upon legs of thorny vines and galloped into the darkness of the Labyrinth of Roots.
+The Brambleghast rose upon limbs of thorn and vine and galloped into the darkness of the Labyrinth of Roots.
