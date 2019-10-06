@@ -2,4 +2,6 @@ Man-Ants of the Oubliette, the Monstrous Mants inhabit <a href="https://github.c
 
 They are ruled by democratically elected council-members, each representing one of the mining clans. 
 
+Dignity Vision: by putting their fingers up to their eyes to form a dignityscope they can detect how much dignity an individual has amassed and the state of it. 
+
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
