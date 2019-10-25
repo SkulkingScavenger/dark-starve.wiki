@@ -4,6 +4,6 @@ A hideous amalgamation of petrified wood and vines lurking in the depths of the 
 
 A rare example of a dreg creature not created by one of the Monster Council, The Brambleghast was created by the cursed tree <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Graybark-Treelich">Graybark Treelich</a> for the sole purpose of hunting down and murdering the wizard <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Greenbeard">Greenbeard</a>. 
 
-The Brambleghast's form was made from The iron-strong bark and sap of the wound sustained by Greenbeard and from dregs distilled from human sacrifices offered to Treelich by the men of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ravensburg">Ravensburg</a>. Graybark fortified the wooden shell with powerful enchantments, granting the creature resistance to all manner of wizardry.
+The Brambleghast's form was made from The iron-strong bark and sap of the wound inflicted by Greenbeard and from dregs distilled from human sacrifices offered to Treelich by the men of <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ravensburg">Ravensburg</a>. Graybark fortified the wooden shell with powerful enchantments, granting the creature resistance to all manner of wizardry.
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters#the_brambleghast">Back to Characters Home</a>
