@@ -19,10 +19,11 @@ to search until the winter snow<br>
 lays white upon his body cold <br>
 or bring him back within the fold”<br>
 <br>
-when seven months the twain had sought <br>
+when seven days the twain had sought <br>
 and seemed all hopes had been for naught<br>
 the second bear through sunken eyes <br>
 caught hold of clues to bro's demise<br>
+<br>
 his checkered scarf grown black with mold <br>
 he wrenched from forest's thorny hold<br>
 "he passed this way I know for sure <br>
