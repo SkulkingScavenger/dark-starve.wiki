@@ -1,59 +1,59 @@
-Once long ago there were 3 bears
-And in their home they had 3 chairs
-They lived content within the wood
-Their porridge skills were pretty good
-And so the years passed pleasantly
-Until a sudden tragedy
-
-Upon that fateful autumn day
-The eldest brother lost his way
-When thrice his porridge got too old
-His vacant chair left hard and cold
-The two for missing brother feared
-To miss his meals was pretty weird
-
-The second eldest with the third
-Upon the subject had a word
-“we must into the forest go 
-to search until the winter snow
-lays white upon his body cold 
-or bring him back within the fold”
-
-when seven months the twain had sought 
-and seemed all hopes had been for naught
-the second bear through sunken eyes 
-caught hold of clues to bro's demise
-his checkered scarf grown black with mold 
-he wrenched from forest's thorny hold
-"he passed this way I know for sure 
-a while more we must endure"
-so saying went the the brother pair 
-to seek once more their missing bear
-
-And there beneath the twisted bole 
-of gnarled tree they spied the hole
-3 bears by width and 3 by breadth 
-they scarcely dared to guess its depth
-into that black and yawning maw 
-the second peered within and saw
-no sign of curve or floor or end 
-nor any choice but to descend
-
-with trusty rope and lantern bright 
-bear two soon disappeared from sight
-for just one day will bear three wait 
-two brothers lost is loss too great
-
-and so upon the break of day 
-the final brother makes his way
-he leaves behind an empty lair 
-where each lost brother kept his chair
-and now before that mocking pit 
-his rope tied fast, his lantern lit
-
-he does not curse nor dare to hope 
-with hollow heart he takes the rope
-and braced against the dusty walls 
-descends into the twilight halls
-death would have been a kinder fate 
-to brothers lost, and found too late
+Once long ago there were 3 bears<br>
+And in their home they had 3 chairs<br>
+They lived content within the wood<br>
+Their porridge skills were pretty good<br>
+And so the years passed pleasantly<br>
+Until a sudden tragedy<br>
+<br>
+Upon that fateful autumn day<br>
+The eldest brother lost his way<br>
+When thrice his porridge got too old<br>
+His vacant chair left hard and cold<br>
+The two for missing brother feared<br>
+To miss his meals was pretty weird<br>
+<br>
+The second eldest with the third<br>
+Upon the subject had a word<br>
+“we must into the forest go <br>
+to search until the winter snow<br>
+lays white upon his body cold <br>
+or bring him back within the fold”<br>
+<br>
+when seven months the twain had sought <br>
+and seemed all hopes had been for naught<br>
+the second bear through sunken eyes <br>
+caught hold of clues to bro's demise<br>
+his checkered scarf grown black with mold <br>
+he wrenched from forest's thorny hold<br>
+"he passed this way I know for sure <br>
+a while more we must endure"<br>
+so saying went the the brother pair <br>
+to seek once more their missing bear<br>
+<br>
+And there beneath the twisted bole <br>
+of gnarled tree they spied the hole<br>
+3 bears by width and 3 by breadth <br>
+they scarcely dared to guess its depth<br>
+into that black and yawning maw <br>
+the second peered within and saw<br>
+no sign of curve or floor or end <br>
+nor any choice but to descend<br>
+<br>
+with trusty rope and lantern bright <br>
+bear two soon disappeared from sight<br>
+for just one day will bear three wait <br>
+two brothers lost is loss too great<br>
+<br>
+and so upon the break of day <br>
+the final brother makes his way<br>
+he leaves behind an empty lair <br>
+where each lost brother kept his chair<br>
+and now before that mocking pit <br>
+his rope tied fast, his lantern lit<br>
+<br>
+he does not curse nor dare to hope <br>
+with hollow heart he takes the rope<br>
+and braced against the dusty walls <br>
+descends into the twilight halls<br>
+death would have been a kinder fate <br>
+to brothers lost, and found too late<br>
