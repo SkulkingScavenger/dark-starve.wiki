@@ -1,4 +1,4 @@
-Long ago three bears fell one after the other into the oubliette and became consumed by the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">darkness</a>. Now they wander the depths, each blindly seeking the others for all eternity.
+Long ago three bears <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Tale-of-the-Three-Bears">fell</a> one after the other into the oubliette and became consumed by the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">darkness</a>. Now they wander the depths, each blindly seeking the others for all eternity.
 
 Bear 1: A <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Soul-Putrefaction#dreg_creatures">dreg creature</a> consumed by its own sorrow and despair. He no longer remembers his own name.
 
