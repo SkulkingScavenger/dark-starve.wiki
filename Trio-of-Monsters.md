@@ -3,6 +3,6 @@ Three monsters who share living arrangements under a bridge in the <a href="http
 <b>Members</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_gestha">The Gestha</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_megramora">The Megramora</a><br>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_shrelka">The Shrelka</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_skrel">The Skrel</a><br>
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Organizations">Back to Organizations Home</a>
