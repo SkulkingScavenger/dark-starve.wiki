@@ -3,3 +3,7 @@
 
 <b>The Roots of Evil</b><br>
 &nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Roots-of-Evil-Prologue">Prologue</a>
+
+
+<b>Other Tales</b><br>
+&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Tale-of-the-Three-Bears">Goldilocks and the Three Bears</a>
