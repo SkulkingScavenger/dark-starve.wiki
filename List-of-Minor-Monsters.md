@@ -38,8 +38,8 @@ a cruel monster with a friendly mask
 a dull and gluttonous monster
 <br><br><br><br><br><br><br><br><hr>
 
-<b><a id="the_skrelka">The Skrelka</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-skrelka.png" align="right" height="200" alt="">
+<b><a id="the_skrel">The Skrel</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-skrel.png" align="right" height="200" alt="">
 a cunning and spiteful monster
 <br><br><br><br><br><br><br><br><hr>
 
