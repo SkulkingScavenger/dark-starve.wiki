@@ -145,6 +145,7 @@ a slinking, creeping dreg creature who spreads despair and melancholy. Used as a
 
 <b><a id="the_skroach">The Skroach</a></b><br>
 A speedy, wall-crawling monster. Serves as a messenger for the monster council. 
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_krorkt">The Krorkt</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-krorkt.png" align="right" height="200" alt="the krorkt">
@@ -153,6 +154,7 @@ A fishlike creature who crawls along the walls
 
 <b><a id="the_frangor">The Frangor</a></b><br>
 a smallish but dangerous and foul-tempered monster
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_snoot">The Snoot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snoot.png" align="right" height="200" alt="the snoot">
