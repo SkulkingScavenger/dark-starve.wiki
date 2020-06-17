@@ -28,21 +28,6 @@ hanging strangler monster. Grasps the ceiling with its three stubby legs and dan
 A sluglike guardian worm who lairs at the entrance to the old ruins
 <br><br><br><br><br><br><br><br><hr>
 
-<b><a id="the_gestha">The Gestha</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-gestha.png" align="right" height="200" alt="the gestha">
-a cruel monster with a friendly mask
-<br><br><br><br><br><br><br><br><hr>
-
-<b><a id="the_megramora">The Megramora</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-megramora.png" align="right" height="200" alt="the megramora">
-a dull and gluttonous monster
-<br><br><br><br><br><br><br><br><hr>
-
-<b><a id="the_skrel">The Skrel</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-skrel.png" align="right" height="200" alt="">
-a cunning and spiteful monster
-<br><br><br><br><br><br><br><br><hr>
-
 <b><a id="the_guula">The Guula</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-guula.png" align="right" height="200" alt="the guula">
 a monster who lurks in the lower ruins. 
@@ -68,6 +53,20 @@ The second member of the odious <a href="https://github.com/SkulkingScavenger/da
 The third member of the notorious <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a>, The broggin is good-natured for a monster, but has a weakness for beer, or at least he thinks he does. He is never without his trusty beer-mug. The broggin is secretly immune to alcohol, but doesn't know this because he's never actually had it. He just loves the old mushroom juice <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack-(character)">Ragshack</a> sells him, which is marketed as beer to customers who lack tastebuds. His role in the trio is to pull the snakkarak back after prey latches onto his luminous tail.
 <hr>
 
+<b><a id="the_gestha">The Gestha</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-gestha.png" align="right" height="200" alt="the gestha">
+a cruel monster with a friendly mask. The first member of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Trio-of-Monsters">Trio of Monsters</a>, her job is to lure prey by imitating human speech.
+<br><br><br><br><br><br><br><br><hr>
+
+<b><a id="the_megramora">The Megramora</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-megramora.png" align="right" height="200" alt="the megramora">
+A dull and gluttonous monster. The second member of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Trio-of-Monsters">Trio of Monsters</a>, her job is to lay puddles of sticky slime around for the gestha to lure people into.
+<br><br><br><br><br><br><br><br><hr>
+
+<b><a id="the_skrel">The Skrel</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-skrel.png" align="right" height="200" alt="">
+a cunning and ravenous monster. The third member of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Trio-of-Monsters">Trio of Monsters</a>, her job is to incapacitate prey caught by megramorra with her foul musk.
+<br><br><br><br><br><br><br><br><hr>
 
 ### Sewers
 <b><a id="timmy">The Wretch (Timmy)</a></b><br>
