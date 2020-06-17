@@ -56,4 +56,4 @@ with hollow heart he takes the rope<br>
 and braced against the dusty walls <br>
 descends into the twilight halls<br>
 death would have been a kinder fate <br>
-to brothers lost, and found too late<br>
+to brothers lost, and <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/the-Three-Bears">found too late</a><br>
