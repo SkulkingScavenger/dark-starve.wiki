@@ -101,39 +101,52 @@ A minor dreg creature. a mischievous trickster who lurks in the upper catacombs.
 
 <b><a id="cryptcrawler">CryptCrawler</a></b><br>
 Prowls the catacombs in search of living prey
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_bonekeeper">The Bonekeeper</a></b><br>
 The Bonekeeper is an old dreg creature formed from the lost souls of catacombs ghosts. He seeks to preserve the bodies interred within its hallowed grounds and protects the ghosts trapped within from those who would consume their essence. The arch-nemesis of marrowmuncher.
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_marrowmuncher">The Marrowmuncher</a></b><br>
 A greedy Bone-eating monster who prowls the catacombs in search of delicious bones. The bonekeeper usually chases him off, but every now and again, marrowmuncher gets the better of the fight and snags a bone or two. 
+<br><br><br><br><br><br><hr>
 
 <b><a id="actually_scary">Actually Scary Monster</a></b><br>
 This monster has inhabited the depths of the catacombs since before the fall of Raishabar. Not even the bonekeeper knows where it came from. It hides among the corpses and slips between the bones like a fish through water. 
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_eldest">The Oldest Ghost</a></b><br>
 Ghosts trapped in the oubliette are not immune to the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">darkness</a>. Their memories, the last anchor to their former humanity, is slowly leached away until all that are left are the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Soul-Putrefaction">dregs</a> of the soul that pool at the lowest levels of the oubliette. A few stave off the inevitable by clinging to the light and warmth of their fellow humans, while others find succor in the light of The Bonekeeper’s lantern. A rare few survive by the pure strength of their malice and will. Such a creature is the Eldest, a creature of the catacombs so ancient and twisted as to be unrecognizable. It has forgotten its name, its family, its life. Everything except its hatred for its murderers, even though the reason for this hatred is long lost to it. Lost to a feral madness and the pain of the fading, the Eldest has become little more than a relentless and uncontrollable force, poisoning the catacombs with its malign influence. To sustain its existence, it has begun to cannibalize other ghosts, staving off the final decay and strengthening its own power of manifestation. Its ancient crypt is shunned by the other denizens of the catacombs, for The Eldest’s power increases with proximity, so that the very senses betray their owners. Outside his domain, the Eldest is restricted to the realm of dreams, visiting horrific nightmares upon those foolish enough to seek rest in the catacombs.
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_second_eldest">The Second Oldest Ghost</a></b><br>
 Among the ghosts who have lived long in the oubliette, the Eldest is most feared, but the second Eldest, a being whose cantankerous and curmudgeony ways were outrageous even in life, is also kind of feared, because it’s really annoying to be trying to get a little sleep and have the old bugger show up in your dreams trying to heckle you and stuff. But what can you do? Everyone keeps hoping the Eldest will devour the second eldest, but unfortunately they seem to be friends or something and work together to make everyone else miserable. It is believed that the second oldest feeds upon the vexation of youngsters, and pretty much everyone is a youngster compared to him now. The center of his power is an old rocking chair down in the catacombs, which legend has it, he was sitting in when he died (he yelled at a kid so long he suffocated, because he wouldn’t get off his lawn. That's why he wants revenge on disrespectful youngsters).
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_bonegrinders">The Bonegrinders (Spooky Ghosts)</a></b><br>
 A skeleton and a ghost just trying to make a living. They dwell on the corners of catacomb halls. The skeleton grinds on his accordion and the ghost does a spooky dance. Be sure to leave a tip, because they’re saving up for a vacation to the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Forest-of-Lights">Forest of Lights</a>
+<br><br><br><br><br><br><hr>
 
 <b><a id="crypt_guardians">The Crypt Guardians (Scary Ghosts)</a></b><br>
 Long ago in ancient Raishabar, there was a legendary king. So great was the loyalty of his knights, that many vowed to guard his tomb, in life, and beyond. Though the king and his city have long been forgotten, the knights still carry on their eternal vigil. They are really scary now, so you better not desecrate that guys tomb or else they’ll get you.
+<br><br><br><br><br><br><hr>
 
 <b><a id="bug_trio">Decapitator, Fingerbiter and Pennypincher</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/bug-trio.png" height="200" align="right" alt="bug trio">
 A trio of bugs, hard on their luck. Lost in a deep underground vault with no leaves or berries or any other organic matter really, they worked hard to make ends meet. Finally, they came up with a strategy of adaptive evolution to help them survive in a landscape with nothing but gold and jewels. By cleverly looking just like valuable stuff, they wait for greedy grave robbers to come pick them up, and then they get them.
+<br><br><br><br><br><br><hr>
 
 <b><a id="barry">Barry, the Very Scary (dead) Baby</a></b><br>
 Barry is a creature of pure malice. It crawls through the bone-strewn tunnels and vents of the catacombs seeking human prey. No one can kill it because what kind of monster kills a baby. His favored tactic is to drop from the ceiling and gnaw out the heart of its prey with its one, razor-sharp tooth. Legend has it that barry was abandoned by his parents when they discovered that he was hideously deformed and left to die in the catacombs. He did die, just as planned, but not as thoroughly as the parents had hoped. As the darkness consumed his baby flesh, it transformed and twisted it into a very scary thing: An Evil Baby. While barry appears to be a normal, disfigured baby on the outside, on the inside is a churning, seething, glob of human dregs merely using the dead baby’s skin as a macabre puppet. His approach can be detected by his trademark noise: the Soft Whimper of a Suffering Baby™
+<br><br><br><br><br><br><hr>
 
 <b><a id="scary_dolls">Scary Dolls</a></b><br>
 Nothing is scarier than baby dolls. They’re so creepy, why do babies like them? These dolls are even scarier, because not only do they look like disfigured human effigies, but they want to kill you. The Raishabar People traditionally gave blessed dolls to children, believing that they would serve as homes for benevolent spirits. After the children’s plague of '45, many of these dolls were buried with their owners in the catacombs, in the hopes that the spirits would guide them in the afterlife. However, in the centuries that passed, most of the children’s ghosts have long faded away, and the guardian spirits have become corrupted by proximity to the corrosive <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">darkness</a>. Mobilizing their shells of straw and porcelain they haunt the corridors of the catacombs, casualties of the relentless madness of this dark realm.
+<br><br><br><br><br><br><hr>
 
 <b><a id="tobacconator">Tobacconator</a></b><br>
 Even monsters need a break sometimes. It gets real noisy up in the ruins sometimes, especially towards the end of the week. Fortunately, more sophisticated persons can find refuge in the Old Catacomb Smoking House, run by the notorious Tobacconator. Just don’t try to steal his tobacco. The suspicious number of murders committed in the Billiard Room with a Lead Pipe were never conclusively connected with him, but everyone knows that there’s only one monster in the catacombs that uses a pipe as a weapon.
+<br><br><br><br><br><br><hr>
 
 ### Other
 
