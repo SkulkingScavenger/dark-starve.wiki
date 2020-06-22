@@ -159,6 +159,7 @@ A minor dreg creature. a mischievous trickster who lurks in the upper catacombs.
 <br><br><br><br><br><br><br><hr>
 
 <b><a id="cryptcrawler">CryptCrawler</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/crypt-crawler.png" height="200" align="right" alt="the crypt crawler">
 Prowls the catacombs in search of living prey
 <br><br><br><br><br><br><hr>
 
@@ -167,6 +168,7 @@ The Bonekeeper is an old dreg creature formed from the lost souls of catacombs g
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_marrowmuncher">The Marrowmuncher</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-marow-muncher.png" height="200" align="right" alt="the marrow muncher">
 A greedy Bone-eating monster who prowls the catacombs in search of delicious bones. The bonekeeper usually chases him off, but every now and again, marrowmuncher gets the better of the fight and snags a bone or two. 
 <br><br><br><br><br><br><hr>
 
@@ -217,6 +219,7 @@ a slinking, creeping dreg creature who spreads despair and melancholy. Used as a
 <br><br><br><br><br><br><br><hr>
 
 <b><a id="the_skroach">The Skroach</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-skroach.png" height="200" align="right" alt="the skroach">
 A speedy, wall-crawling monster. Serves as a messenger for the monster council. 
 <br><br><br><br><br><br><hr>
 
@@ -226,7 +229,8 @@ A fishlike creature who crawls along the walls
 <br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_frangor">The Frangor</a></b><br>
-a smallish but dangerous and foul-tempered monster
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-frangor.png" height="200" align="right" alt="the frangor">
+A smallish but dangerous and foul-tempered monster.
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_snoot">The Snoot</a></b><br>
