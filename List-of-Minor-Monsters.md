@@ -65,7 +65,7 @@ A charming but ravenous monster in league with grimnas
 
 <b><a id="the_voot">The Voot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-voot.png" align="right" height="200" alt="the voot">
-a carrion bird monster who hunts faded lost in the raishabar sewers.
+a carrion bird monster who hunts ghosts lost in the raishabar sewers.
 <br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_krong_and_the_drang">The Krong and the Drang</a></b><br>
@@ -111,7 +111,9 @@ The second member of the odious <a href="https://github.com/SkulkingScavenger/da
 
 <b><a id="the_broggin">The Broggin</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-broggin.png" align="right" height="200" alt="the broggin">
-The third member of the notorious <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a>, The broggin is good-natured for a monster, but has a weakness for beer, or at least he thinks he does. He is never without his trusty beer-mug. The broggin is secretly immune to alcohol, but doesn't know this because he's never actually had it. He just loves the old mushroom juice <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack-(character)">Ragshack</a> sells him, which is marketed as beer to customers who lack tastebuds. His role in the trio is to pull the snakkarak back after prey latches onto his luminous tail.
+The third member of the notorious <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a>, The broggin is good-natured for a monster. He has a weakness for beer, or at least he thinks he does. In any event, he is never without his trusty beer-mug. The broggin is secretly immune to alcohol, but doesn't know this because he's never actually had it. He just loves the expired mushroom juice <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack-(character)">Ragshack</a> pawns off on him, which is unscrupulously marketed as beer to customers who lack tastebuds.
+<br><br>
+His role in the trio is to pull the snakkarak back after prey latches onto his luminous tail.
 <hr>
 
 <b><a id="the_gestha">The Gestha</a></b><br>
@@ -126,7 +128,7 @@ A dull and gluttonous monster. The second member of the <a href="https://github.
 
 <b><a id="the_skrel">The Skrel</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-skrel.png" align="right" height="200" alt="">
-a cunning and ravenous monster. The third member of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Trio-of-Monsters">Trio of Monsters</a>, her job is to incapacitate prey caught by megramorra with her foul musk.
+a cunning and ravenous monster. The third member of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Trio-of-Monsters">Trio of Monsters</a>, her job is to incapacitate prey with her foul musk, after they have become stuck in the megramorra's slime.
 <br><br><br><br><br><br><br><br><hr>
 
 ### Sewers<a id="sewers"></a>
@@ -139,7 +141,7 @@ an amalgamation of limbs with a cheerful outlook.
 
 <b><a id="the_babakkat">The Babakkat</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-babakkat.png" align="right" height="200" alt="the babakkat">
-a maggotlike witch monster. It believes that it once was human and seeks a means of restoring its humanity. In reality, it was a fade-eating worm who devoured the essence of the three witches of the deep and absorbed their memories. 
+a maggotlike witch monster. It believes that it once was human and seeks a means of restoring its humanity. In reality, it was a ghost-eating worm who devoured the essence of the three witches of the deep and absorbed their memories. 
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_shammath">The Shammath</a></b><br>
@@ -172,7 +174,7 @@ Prowls the catacombs in search of living prey
 
 <b><a id="the_bonekeeper">The Bonekeeper</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-bonekeeper.png" align="right" height="200" alt="the bone keeper">
-The Bonekeeper is an old dreg creature formed from the lost souls of catacombs ghosts. He seeks to preserve the bodies interred within its hallowed grounds and protects the ghosts trapped within from those who would consume their essence. The arch-nemesis of marrowmuncher. Always carries his staff of marrow-muncher-smacking.
+The Bonekeeper is an old dreg creature formed from the lost souls of catacombs ghosts. He seeks to preserve the bodies interred within its hallowed grounds and protects the ghosts trapped within from those who would consume their essence. The arch-nemesis of marrowmuncher. Always carries his lantern and a staff of marrow-muncher-smacking.
 <br><br><br><hr>
 
 <b><a id="the_marrowmuncher">The Marrowmuncher</a></b><br>
@@ -211,11 +213,12 @@ A trio of bugs, hard on their luck. Lost in a deep underground vault with no lea
 <br><br><br><hr>
 
 <b><a id="barry">Barry, the Very Scary (dead) Baby</a></b><br>
-Barry is a creature of pure malice. It crawls through the bone-strewn tunnels and vents of the catacombs seeking human prey. No one can kill it because what kind of monster kills a baby. His favored tactic is to drop from the ceiling and gnaw out the heart of its prey with its one, razor-sharp tooth. Legend has it that barry was abandoned by his parents when they discovered that he was hideously deformed and left to die in the catacombs. He did die, just as planned, but not as thoroughly as the parents had hoped. As the darkness consumed his baby flesh, it transformed and twisted it into a very scary thing: An Evil Baby. While barry appears to be a normal, disfigured baby on the outside, on the inside is a churning, seething, glob of human dregs merely using the dead baby’s skin as a macabre puppet.
+One of the freakiest monsters in the catacombs. It crawls through the bone-strewn tunnels and vents of the catacombs seeking human prey. No one can kill it because what kind of monster kills a baby? His favored tactic is to drop from the ceiling and gnaw out the heart of its prey with its one, razor-sharp tooth. Legend has it that barry was abandoned by his parents when they discovered that he was hideously deformed and left to die in the catacombs. He did die, just as planned, but not as thoroughly as the parents had hoped. <br><br>
+Barry is actually a dreg creature using a human carcass it found like a sick hermit crab.
 <br><br><br><br><br><br><hr>
 
 <b><a id="scary_dolls">Scary Dolls</a></b><br>
-Nothing is scarier than baby dolls. They’re so creepy, why do babies like them? These dolls are even scarier, because not only do they look like disfigured human effigies, but they want to kill you. The Raishabar People traditionally gave blessed dolls to children, believing that they would serve as homes for benevolent spirits. After the children’s plague of '45, many of these dolls were buried with their owners in the catacombs, in the hopes that the spirits would guide them in the afterlife. However, in the centuries that passed, most of the children’s ghosts have long faded away, and the guardian spirits have become corrupted by proximity to the corrosive <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">darkness</a>. Mobilizing their shells of straw and porcelain they haunt the corridors of the catacombs, casualties of the relentless madness of this dark realm.
+Nothing is scarier than baby dolls. They’re so creepy, why do babies like them? These dolls are even scarier, because they want to kill you. An ancient people traditionally gave blessed dolls to children, believing that they would serve as homes for benevolent spirits. After the children’s plague of '45, many of these dolls were buried with their owners in the catacombs, in the hopes that the spirits would guide them in the afterlife. However, in the centuries that passed, most of the children’s ghosts have long faded away, and the guardian spirits have become corrupted by proximity to the corrosive <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">darkness</a>. Mobilizing their shells of straw and porcelain they haunt the corridors of the catacombs, casualties of the relentless madness of the oubliette.
 <br><br><br><br><br><br><hr>
 
 <b><a id="tobacconator">Tobacconator</a></b><br>
