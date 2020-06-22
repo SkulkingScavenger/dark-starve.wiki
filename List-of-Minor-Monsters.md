@@ -158,7 +158,7 @@ a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It 
 <hr><br>
 
 <b><a id="the_muwlger">The Muwlger</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-muwlger.png" align="right" height="200" alt="the muwlger">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-muwlger-2.png" align="right" height="200" alt="the muwlger">
 Cleans the floors under the raishabar crypts. He keeps a pile of moldy trinkets in his lair.
 <br><br><br><br><br><br><br><hr>
 
