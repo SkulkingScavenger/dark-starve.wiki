@@ -221,7 +221,7 @@ a slinking, creeping dreg creature who spreads despair and melancholy. Used as a
 <b><a id="the_skroach">The Skroach</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-skroach.png" height="200" align="right" alt="the skroach">
 A speedy, wall-crawling monster. Serves as a messenger for the monster council. 
-<br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_krorkt">The Krorkt</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-krorkt.png" align="right" height="200" alt="the krorkt">
@@ -231,7 +231,7 @@ A fishlike creature who crawls along the walls
 <b><a id="the_frangor">The Frangor</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-frangor.png" height="200" align="right" alt="the frangor">
 A smallish but dangerous and foul-tempered monster.
-<br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_snoot">The Snoot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snoot.png" align="right" height="200" alt="the snoot">
@@ -251,8 +251,10 @@ a scholarly monster who lives in a hollowed out stalactite
 
 <b><a id="shkaf">Gloomlookerfor Shkaf</a></b><br>
 A big black worm, Sits around a campfire with a banjo and a can o beans. 
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_blort">The Blort</a></b><br>
 A friendly, sentient skin platform. He doesn’t do much, but he is friendly.
+<br><br><br><br><br><br><br><br><hr>
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
