@@ -242,7 +242,7 @@ a snooping, weaselly monster. Whiny and mean-spirited but easily bullied by stro
 a scholarly monster who lives in a hollowed out stalactite
 <br><br><br><br><br><br><br><br><hr>
 
-## The Bog of Dregs<a id="bog_of_dregs"></a>
+### The Bog of Dregs<a id="bog_of_dregs"></a>
 <hr><br>
 
 <b><a id="shkaf">Gloomlookerfor Shkaf</a></b><br>
