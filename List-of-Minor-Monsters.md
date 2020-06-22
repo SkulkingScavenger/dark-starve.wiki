@@ -44,7 +44,7 @@
 
 <b><a id="the_snarlock">The Snarlock</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snarlock.png" height="200" align="right" alt="the snarlock">A shrewd and scheming monster in league with grimnas.
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_skralsh">The Skralsh</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-skralsh.png" height="200" align="right" alt="the skralsh">A melancholic beast of prey who works for grimnas.
@@ -168,7 +168,7 @@ The Bonekeeper is an old dreg creature formed from the lost souls of catacombs g
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_marrowmuncher">The Marrowmuncher</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-marow-muncher.png" height="200" align="right" alt="the marrow muncher">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-marrow-muncher.png" height="200" align="right" alt="the marrow muncher">
 A greedy Bone-eating monster who prowls the catacombs in search of delicious bones. The bonekeeper usually chases him off, but every now and again, marrowmuncher gets the better of the fight and snags a bone or two. 
 <br><br><br><br><br><br><hr>
 
