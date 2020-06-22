@@ -80,7 +80,7 @@ hanging strangler monster. Grasps the ceiling with its three stubby legs and dan
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_weestil">The Weestil</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-weestil.png" align="right" height="200" alt="the weestil">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-weestil-2.png" align="right" height="200" alt="the weestil">
 A sluglike guardian worm who lairs at the entrance to the old ruins
 <br><br><br><br><br><br><br><br><hr>
 
