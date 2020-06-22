@@ -4,6 +4,8 @@
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#lower_ruins">Lower Ruins</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#sewers">Sewers</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#catacombs">Catacombs</a><br>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#other">Other</a><br>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#bog_of_dregs">Bog of Dregs</a><br>
 
 ### Upper Ruins<a id="upper_ruins"></a>
 <hr>
@@ -238,7 +240,9 @@ a snooping, weaselly monster. Whiny and mean-spirited but easily bullied by stro
 a scholarly monster who lives in a hollowed out stalactite
 <br><br><br><br><br><br><br><br><hr>
 
-## The Bog of Dregs
+## The Bog of Dregs<a id="bog_of_dregs"></a>
+<hr><br>
+
 <b><a id="shkaf">Gloomlookerfor Shkaf</a></b><br>
 A big black worm, Sits around a campfire with a banjo and a can o beans. 
 
