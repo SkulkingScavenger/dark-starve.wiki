@@ -45,7 +45,7 @@
 
 <b><a id="the_skralsh">The Skralsh</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-skralsh.png" height="200" align="right" alt="the skralsh">A melancholic beast of prey who works for grimnas.
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_rolg">The Rolg</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-rolg.png" height="200" align="right" alt="the rolg">A shady monster who wanders the ruins peddling cheap trinkets in dark alleys.
@@ -136,6 +136,7 @@ a shuffling hairy ruglike monster.
 <br><br><br><br><br><br><br><br><hr>
 
 <b><a id="bonestitch">Bonestitch</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/bonestitch.png" align="right" height="200" alt="bonestitch">
 a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It possesses unnatural healing powers, but these come at a price. Restoration of previous functionality is not guaranteed or even probable. 
 <br><br><br><br><br><br><br><hr>
 
@@ -201,7 +202,9 @@ Nothing is scarier than baby dolls. They’re so creepy, why do babies like them
 Even monsters need a break sometimes. It gets real noisy up in the ruins sometimes, especially towards the end of the week. Fortunately, more sophisticated persons can find refuge in the Old Catacomb Smoking House, run by the notorious Tobacconator. Just don’t try to steal his tobacco. The suspicious number of murders committed in the Billiard Room with a Lead Pipe were never conclusively connected with him, but everyone knows that there’s only one monster in the catacombs that uses a pipe as a weapon.
 <br><br><br><br><br><br><hr>
 
-### Other
+### Other<a id="other"></a>
+<hr>
+<br>
 
 <b><a id="the_snikt">The Snikt</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snikt.png" align="right" height="200" alt="the snikt">
@@ -226,7 +229,9 @@ a smallish but dangerous and foul-tempered monster
 a snooping, weaselly monster. Whiny and mean-spirited but easily bullied by stronger monsters into serving as a scout or messenger. A rival of the snikt.
 <br><br><br><br><br><br><hr>
 
-### The Stalactites
+### The Stalactites<a id="other"></a>
+<hr>
+<br>
 
 <b><a id="the_wusil">The Wusil</a></b><br>
 <img src="https://github.com/SkulkingScavenger/dark-starve/blob/gh-pages/content/the-wusil.png" align="right" height="200">
