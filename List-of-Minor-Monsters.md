@@ -92,6 +92,11 @@ a monster who lurks in the lower ruins.
 a three-mouthed ambush monster. He doesn’t talk much, but when he does its about food.
 <br><br><br><br><br><br><br><br><hr>
 
+<b><a id="the_fibble">The Fibble</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-fibble.png" align="right" height="200" alt="the fibble">
+A timid monster who would prefer to just be ignored, if possible.
+<br><br><br><br><br><br><br><br><hr>
+
 <b><a id="the_snakkarak">The Snakkarak</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snakkarak.png" align="right" height="200" alt="the Snakkarak">
 The first member of the infamous <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a>, the snakkarak is grumpy, sarcastic and persnickety. His job is to dangle the luminous node at the tip of his tail in order to lure passers-by.
