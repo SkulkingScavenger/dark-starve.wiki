@@ -161,7 +161,7 @@ A minor dreg creature. a mischievous trickster who lurks in the upper catacombs.
 <b><a id="cryptcrawler">CryptCrawler</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/crypt-crawler.png" height="200" align="right" alt="the crypt crawler">
 Prowls the catacombs in search of living prey
-<br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_bonekeeper">The Bonekeeper</a></b><br>
 The Bonekeeper is an old dreg creature formed from the lost souls of catacombs ghosts. He seeks to preserve the bodies interred within its hallowed grounds and protects the ghosts trapped within from those who would consume their essence. The arch-nemesis of marrowmuncher.
@@ -231,7 +231,7 @@ A fishlike creature who crawls along the walls
 <b><a id="the_frangor">The Frangor</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-frangor.png" height="200" align="right" alt="the frangor">
 A smallish but dangerous and foul-tempered monster.
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_snoot">The Snoot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snoot.png" align="right" height="200" alt="the snoot">
