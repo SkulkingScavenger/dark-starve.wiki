@@ -6,8 +6,8 @@
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#other">Other</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_stalactites">The Stalactites</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#bog_of_dregs">Bog of Dregs</a><br>
-
 <hr>
+
 ### Upper Ruins<a id="upper_ruins"></a>
 <hr>
 
