@@ -41,7 +41,7 @@
 <b><a id="the_gront">The Gront</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gront.png" height="200" align="right" alt="the gront">
 A melancholic beast of prey who works for grimnas.
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_snarlock">The Snarlock</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snarlock.png" height="200" align="right" alt="the snarlock">A shrewd and scheming monster in league with grimnas.
@@ -172,8 +172,8 @@ Prowls the catacombs in search of living prey
 
 <b><a id="the_bonekeeper">The Bonekeeper</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-bonekeeper.png" align="right" height="200" alt="the bone keeper">
-The Bonekeeper is an old dreg creature formed from the lost souls of catacombs ghosts. He seeks to preserve the bodies interred within its hallowed grounds and protects the ghosts trapped within from those who would consume their essence. The arch-nemesis of marrowmuncher.
-<br><br><br><br><br><br><hr>
+The Bonekeeper is an old dreg creature formed from the lost souls of catacombs ghosts. He seeks to preserve the bodies interred within its hallowed grounds and protects the ghosts trapped within from those who would consume their essence. The arch-nemesis of marrowmuncher. Always carries his staff of marrow-muncher-smacking.
+<br><br><br><hr>
 
 <b><a id="the_marrowmuncher">The Marrowmuncher</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-marrow-muncher.png" height="200" align="right" alt="the marrow muncher">
@@ -191,11 +191,11 @@ Ghosts trapped in the oubliette are not immune to the <a href="https://github.co
 <b><a id="the_second_eldest">The Second Oldest Ghost</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-second-oldest.png" align="right" height="200" alt="the second oldest ghost">
 Among the ghosts who have lived long in the oubliette, the Eldest is most feared, but the second Eldest, a being whose cantankerous and curmudgeony ways were outrageous even in life, is also kind of feared, because it’s really annoying to be trying to get a little sleep and have the old bugger show up in your dreams trying to heckle you and stuff. But what can you do? Everyone keeps hoping the Eldest will devour the second eldest, but unfortunately they seem to be friends or something and work together to make everyone else miserable. It is believed that the second oldest feeds upon the vexation of youngsters, and pretty much everyone is a youngster compared to him now. The center of his power is an old rocking chair down in the catacombs, which legend has it, he was sitting in when he died (he yelled at a kid so long he suffocated, because he wouldn’t get off his lawn. That's why he wants revenge on disrespectful youngsters).
-<br><br><br><br><br><br><hr>
+<hr>
 
 <b><a id="the_bonegrinders">The Bonegrinders (Spooky Ghosts)</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-bone-grinders.png" align="right" height="200" alt="the bonegrinders">
-A skeleton and a ghost just trying to make a living. They dwell on the corners of catacomb halls. The skeleton grinds on his accordion and the ghost does a spooky dance. Be sure to leave a tip, because they’re saving up for a vacation to the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Forest-of-Lights">Forest of Lights</a>
+A skeleton and a ghost just trying to make a living (or a dead I guess). They dwell on the corners of catacomb halls. The skeleton grinds on his accordion and the ghost does a spooky dance. Be sure to leave a tip, because they’re saving up for a vacation to the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Forest-of-Lights">Forest of Lights</a>
 <br><br><br><br><br><br><hr>
 
 <b><a id="crypt_guardians">The Crypt Guardians (Scary Ghosts)</a></b><br>
