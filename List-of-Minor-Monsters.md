@@ -6,6 +6,52 @@
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-noktgeist.png" height="200" align="right" alt="the noktgeist">a dangerous squidlike dreg creature. He guards the gap between the stairs-over-abyss.
 <br><br><br><br><br><br><br><hr>
 
+<b><a id="the_morvius">The Morvius</a></b><br>
+
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-morvius.png" height="200" align="right" alt="the Morvius">A lurking stone demon who prowls the battlements of the old castle. He is notoriously ruthless and cunning in both battle and diplomacy.
+<br><br><br><br><br><br><br><hr>
+
+<b><a id="the_salahar">The Salahar</a></b><br>
+
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-salahar.png" height="200" align="right" alt="the salahar">A smug and enigmatic demon spirit who lairs within the ruined towers. He is charming and witty, and seldom loses his composure even in the worst circumstances. An ancient ally of The Morvius.
+<br><br><br><br><br><br><br><hr>
+
+<b><a id="the_alagog">The Alagog</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-alagog.png" height="200" align="right" alt="the alagog">A fierce but noble beast of the upper ruins, a defender of those lost in the ruins and an adversary of the crueler monsters.
+<br><br><br><br><br><br><br><hr>
+
+<b><a id="the_kiarja">The Kiarja</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-kiarja.png" height="200" align="right" alt="the kiarja">The stern guardian spirit of the upper ruins. The kiarja is relentless in the defense of her territory, but is not otherwise agressive. She is fiercely loyal to her friends, especially The Alagog.
+<br><br><br><br><br><br><br><hr>
+
+<b><a id="the_smosh">The Smosh</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-smosh.png" height="200" align="right" alt="the smosh">A wise and peaceable monster who lairs within the ruined stronghold.
+<br><br><br><br><br><br><br><hr>
+
+<b><a id="the_gront">The Gront</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-gront.png" height="200" align="right" alt="the gront">A charming but ravenous monster in league with grimnas
+<br><br><br><br><br><br><br><hr>
+
+<b><a id="the_gront">The Gront</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-gront.png" height="200" align="right" alt="the gront">A charming but ravenous monster in league with grimnas.
+<br><br><br><br><br><br><br><hr>
+
+<b><a id="the_snarlock">The Snarlock</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-snarlock.png" height="200" align="right" alt="the snarlock">A shrewd and scheming monster in league with grimnas.
+<br><br><br><br><br><br><br><hr>
+
+<b><a id="the_skralsh">The Skralsh</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-skralsh.png" height="200" align="right" alt="the skralsh">A melancholic beast of prey who works for grimnas.
+<br><br><br><br><br><br><br><hr>
+
+<b><a id="the_rolg">The Rolg</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-rolg.png" height="200" align="right" alt="the rolg">A shady monster who wanders the ruins peddling cheap trinkets in dark alleys.
+<br><br><br><br><br><br><br><hr>
+
+<b><a id="the_chleens">The Chleens</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-chleens.png" height="200" align="right" alt="the chleens">A pair of gossipy monsters nestled in opposite towers of a ruined gatehouse, from which they heckle passersby and insult each other.
+<br><br><br><br><br><br><br><hr>
+
 ### Lower Ruins
 <b><a id="the_voot">The Voot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-voot.png" align="right" height="200" alt="the voot">
