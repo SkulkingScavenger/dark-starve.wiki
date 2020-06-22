@@ -192,7 +192,8 @@ Ghosts trapped in the oubliette are not immune to the <a href="https://github.co
 
 <b><a id="the_second_eldest">The Second Oldest Ghost</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-second-oldest.png" align="right" height="200" alt="the second oldest ghost">
-Among the ghosts who have lived long in the oubliette, the Eldest is most feared, but the second Eldest, a being whose cantankerous and curmudgeony ways were outrageous even in life, is also kind of feared, because it’s really annoying to be trying to get a little sleep and have the old bugger show up in your dreams trying to heckle you and stuff. But what can you do? Everyone keeps hoping the Eldest will devour the second eldest, but unfortunately they seem to be friends or something and work together to make everyone else miserable. It is believed that the second oldest feeds upon the vexation of youngsters, and pretty much everyone is a youngster compared to him now. The center of his power is an old rocking chair down in the catacombs, which legend has it, he was sitting in when he died (he yelled at a kid so long he suffocated, because he wouldn’t get off his lawn. That's why he wants revenge on disrespectful youngsters).
+Among the ghosts who have lived long in the oubliette, the Eldest is most feared, but the second Eldest, a being whose cantankerous and curmudgeony ways were outrageous even in life, is also kind of feared, because it’s really annoying to be trying to get a little sleep and have the old bugger show up in your dreams trying to heckle you and stuff. But what can you do?<br>
+Everyone keeps hoping the Eldest will devour the second eldest, but unfortunately they seem to be friends or something and work together to make everyone else miserable. It is believed that the second oldest feeds upon the vexation of youngsters, and pretty much everyone is a youngster compared to him now. The center of his power is an old rocking chair down in the catacombs, which legend has it, he was sitting in when he died (he yelled at a kid so long he suffocated, because he wouldn’t get off his lawn. That's why he wants revenge on disrespectful youngsters).
 <br>
 His most nefarious tactic is to abuse his ghostly power and go invisible and sock you in the back when you aren't ready, even through a wall, and then walk away without any explanation. He does this at random out of pure malice.
 <hr>
@@ -200,22 +201,22 @@ His most nefarious tactic is to abuse his ghostly power and go invisible and soc
 <b><a id="the_bonegrinders">The Bonegrinders (Spooky Ghosts)</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-bone-grinders.png" align="right" height="200" alt="the bonegrinders">
 A skeleton and a ghost just trying to make a living (or a dead I guess). They dwell on the corners of catacomb halls. The skeleton grinds on his accordion and the ghost does a spooky dance. Be sure to leave a tip, because they’re saving up for a vacation to the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Forest-of-Lights">Forest of Lights</a>
-<br><br><br><br><br><br><hr>
+<br><br><br><br><br><hr>
 
 <b><a id="crypt_guardians">The Crypt Guardians (Scary Ghosts)</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-crypt-guardians.png" align="right" height="200" alt="the crypt guardians">
 Long ago in ancient Raishabar, there was a legendary king. So great was the loyalty of his knights, that many vowed to guard his tomb, in life, and beyond. Though the king and his city have long been forgotten, the knights still carry on their eternal vigil. They are really scary now, so you better not desecrate that guys tomb or else they’ll get you.
-<br><br><br><br><br><br><hr>
+<br><br><br><br><hr>
 
 <b><a id="bug_trio">Decapitator, Fingerbiter and Pennypincher</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/bug-trio.png" height="200" align="right" alt="bug trio">
 A trio of bugs, hard on their luck. Lost in a deep underground vault with no leaves or berries or any other organic matter really, they worked hard to make ends meet. Finally, they came up with a strategy of adaptive evolution to help them survive in a landscape with nothing but gold and jewels. By cleverly looking just like valuable stuff, they wait for greedy grave robbers to come pick them up, and then they get them.
-<br><br><br><hr>
+<br><br><hr>
 
 <b><a id="barry">Barry, the Very Scary (dead) Baby</a></b><br>
 One of the freakiest monsters in the catacombs. It crawls through the bone-strewn tunnels and vents of the catacombs seeking human prey. No one can kill it because what kind of monster kills a baby? His favored tactic is to drop from the ceiling and gnaw out the heart of its prey with its one, razor-sharp tooth. Legend has it that barry was abandoned by his parents when they discovered that he was hideously deformed and left to die in the catacombs. He did die, just as planned, but not as thoroughly as the parents had hoped. <br><br>
 Barry is actually a dreg creature using a human carcass it found like a sick hermit crab.
-<br><br><br><br><br><br><hr>
+<hr>
 
 <b><a id="scary_dolls">Scary Dolls</a></b><br>
 Nothing is scarier than baby dolls. They’re so creepy, why do babies like them? These dolls are even scarier, because they want to kill you. An ancient people traditionally gave blessed dolls to children, believing that they would serve as homes for benevolent spirits. After the children’s plague of '45, many of these dolls were buried with their owners in the catacombs, in the hopes that the spirits would guide them in the afterlife. However, in the centuries that passed, most of the children’s ghosts have long faded away, and the guardian spirits have become corrupted by proximity to the corrosive <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">darkness</a>. Mobilizing their shells of straw and porcelain they haunt the corridors of the catacombs, casualties of the relentless madness of the oubliette.
