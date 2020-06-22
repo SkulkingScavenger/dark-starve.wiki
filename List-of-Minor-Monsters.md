@@ -211,7 +211,7 @@ Long ago in ancient Raishabar, there was a legendary king. So great was the loya
 <b><a id="bug_trio">Decapitator, Fingerbiter and Pennypincher</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/bug-trio.png" height="200" align="right" alt="bug trio">
 A trio of bugs, hard on their luck. Lost in a deep underground vault with no leaves or berries or any other organic matter really, they worked hard to make ends meet. Finally, they came up with a strategy of adaptive evolution to help them survive in a landscape with nothing but gold and jewels. By cleverly looking just like valuable stuff, they wait for greedy grave robbers to come pick them up, and then they get them.
-<br><br><hr>
+<br><br><br><hr>
 
 <b><a id="barry">Barry, the Very Scary (dead) Baby</a></b><br>
 One of the freakiest monsters in the catacombs. It crawls through the bone-strewn tunnels and vents of the catacombs seeking human prey. No one can kill it because what kind of monster kills a baby? His favored tactic is to drop from the ceiling and gnaw out the heart of its prey with its one, razor-sharp tooth. Legend has it that barry was abandoned by his parents when they discovered that he was hideously deformed and left to die in the catacombs. He did die, just as planned, but not as thoroughly as the parents had hoped. <br><br>
@@ -220,7 +220,7 @@ Barry is actually a dreg creature using a human carcass it found like a sick her
 
 <b><a id="scary_dolls">Scary Dolls</a></b><br>
 Nothing is scarier than baby dolls. They’re so creepy, why do babies like them? These dolls are even scarier, because they want to kill you. An ancient people traditionally gave blessed dolls to children, believing that they would serve as homes for benevolent spirits. After the children’s plague of '45, many of these dolls were buried with their owners in the catacombs, in the hopes that the spirits would guide them in the afterlife. However, in the centuries that passed, most of the children’s ghosts have long faded away, and the guardian spirits have become corrupted by proximity to the corrosive <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">darkness</a>. Mobilizing their shells of straw and porcelain they haunt the corridors of the catacombs, casualties of the relentless madness of the oubliette.
-<br><br><br><br><br><br><hr>
+<hr>
 
 <b><a id="tobacconator">Tobacconator</a></b><br>
 Even monsters need a break sometimes. It gets real noisy up in the ruins sometimes, especially towards the end of the week. Fortunately, more sophisticated persons can find refuge in the Old Catacomb Smoking House, run by the notorious Tobacconator. Just don’t try to steal his tobacco. The suspicious number of murders committed in the Billiard Room with a Lead Pipe were never conclusively connected with him, but everyone knows that there’s only one monster in the catacombs that uses a pipe as a weapon.
