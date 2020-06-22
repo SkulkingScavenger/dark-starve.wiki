@@ -206,7 +206,7 @@ Even monsters need a break sometimes. It gets real noisy up in the ruins sometim
 <b><a id="the_snikt">The Snikt</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snikt.png" align="right" height="200" alt="the snikt">
 a slinking, creeping dreg creature who spreads despair and melancholy. Used as a spy and messenger by more powerful creatures of the deep. A rival of the Snoot
-<br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_skroach">The Skroach</a></b><br>
 A speedy, wall-crawling monster. Serves as a messenger for the monster council. 
