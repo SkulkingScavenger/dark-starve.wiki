@@ -143,7 +143,7 @@ a shuffling hairy ruglike monster.
 <b><a id="bonestitch">Bonestitch</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/bonestitch.png" align="right" height="200" alt="bonestitch">
 a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It possesses unnatural healing powers, but these come at a price. Restoration of previous functionality is not guaranteed or even probable. 
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><hr>
 
 ### Catacombs<a id="catacombs"></a>
 <hr><br>
@@ -195,7 +195,7 @@ Long ago in ancient Raishabar, there was a legendary king. So great was the loya
 <b><a id="bug_trio">Decapitator, Fingerbiter and Pennypincher</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/bug-trio.png" height="200" align="right" alt="bug trio">
 A trio of bugs, hard on their luck. Lost in a deep underground vault with no leaves or berries or any other organic matter really, they worked hard to make ends meet. Finally, they came up with a strategy of adaptive evolution to help them survive in a landscape with nothing but gold and jewels. By cleverly looking just like valuable stuff, they wait for greedy grave robbers to come pick them up, and then they get them.
-<br><br><br><br><br><br><hr>
+<br><br><br><br><hr>
 
 <b><a id="barry">Barry, the Very Scary (dead) Baby</a></b><br>
 Barry is a creature of pure malice. It crawls through the bone-strewn tunnels and vents of the catacombs seeking human prey. No one can kill it because what kind of monster kills a baby. His favored tactic is to drop from the ceiling and gnaw out the heart of its prey with its one, razor-sharp tooth. Legend has it that barry was abandoned by his parents when they discovered that he was hideously deformed and left to die in the catacombs. He did die, just as planned, but not as thoroughly as the parents had hoped. As the darkness consumed his baby flesh, it transformed and twisted it into a very scary thing: An Evil Baby. While barry appears to be a normal, disfigured baby on the outside, on the inside is a churning, seething, glob of human dregs merely using the dead baby’s skin as a macabre puppet. His approach can be detected by his trademark noise: the Soft Whimper of a Suffering Baby™
