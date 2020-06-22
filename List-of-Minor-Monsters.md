@@ -1,11 +1,12 @@
 ## Raishabar Ruins Monsters
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#upper_ruins">Upper Ruins</a>
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#lower_ruins">Lower Ruins</a>
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#sewers">Sewers</a>
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#catacombs">Catacombs</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#upper_ruins">Upper Ruins</a><br>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#lower_ruins">Lower Ruins</a><br>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#sewers">Sewers</a><br>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#catacombs">Catacombs</a><br>
 
 ### Upper Ruins<a id="upper_ruins"></a>
+<hr>
 
 <b><a id="the_noktgeist">The Noktgeist</a></b><br>
 
@@ -36,10 +37,6 @@
 
 <b><a id="the_gront">The Gront</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gront.png" height="200" align="right" alt="the gront">A charming but ravenous monster in league with grimnas
-<br><br><br><br><br><br><br><hr>
-
-<b><a id="the_gront">The Gront</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-gront.png" height="200" align="right" alt="the gront">A charming but ravenous monster in league with grimnas.
 <br><br><br><br><br><br><br><hr>
 
 <b><a id="the_snarlock">The Snarlock</a></b><br>
@@ -120,7 +117,9 @@ A dull and gluttonous monster. The second member of the <a href="https://github.
 a cunning and ravenous monster. The third member of the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Trio-of-Monsters">Trio of Monsters</a>, her job is to incapacitate prey caught by megramorra with her foul musk.
 <br><br><br><br><br><br><br><br><hr>
 
-### Sewers
+### Sewers<a id="sewers"></a>
+<hr><br>
+
 <b><a id="timmy">The Wretch (Timmy)</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/timmy.png" align="right" height="200" alt="tiny tim">
 an amalgamation of limbs with a cheerful outlook.
@@ -140,7 +139,9 @@ a shuffling hairy ruglike monster.
 a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It possesses unnatural healing powers, but these come at a price. Restoration of previous functionality is not guaranteed or even probable. 
 <br><br><br><br><br><br><br><hr>
 
-### Catacombs
+### Catacombs<a id="catacombs"></a>
+<hr><br>
+
 <b><a id="the_muwlger">The Muwlger</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-muwlger.png" align="right" height="200" alt="the muwlger">
 Cleans the floors under the raishabar crypts. He keeps a pile of moldy trinkets in his lair.
