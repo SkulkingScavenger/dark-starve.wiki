@@ -39,7 +39,8 @@
 <br><br><br><br><br><br><br><hr>
 
 <b><a id="the_gront">The Gront</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-gront.png" height="200" align="right" alt="the gront">A charming but ravenous monster in league with grimnas
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-gront.png" height="200" align="right" alt="the gront">
+A melancholic beast of prey who works for grimnas.
 <br><br><br><br><br><br><br><hr>
 
 <b><a id="the_snarlock">The Snarlock</a></b><br>
@@ -47,7 +48,8 @@
 <br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_skralsh">The Skralsh</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-skralsh.png" height="200" align="right" alt="the skralsh">A melancholic beast of prey who works for grimnas.
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-skralsh.png" height="200" align="right" alt="the skralsh">
+A charming but ravenous monster in league with grimnas
 <br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_rolg">The Rolg</a></b><br>
