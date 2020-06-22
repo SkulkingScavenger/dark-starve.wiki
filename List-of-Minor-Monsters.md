@@ -191,6 +191,8 @@ Ghosts trapped in the oubliette are not immune to the <a href="https://github.co
 <b><a id="the_second_eldest">The Second Oldest Ghost</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-second-oldest.png" align="right" height="200" alt="the second oldest ghost">
 Among the ghosts who have lived long in the oubliette, the Eldest is most feared, but the second Eldest, a being whose cantankerous and curmudgeony ways were outrageous even in life, is also kind of feared, because it’s really annoying to be trying to get a little sleep and have the old bugger show up in your dreams trying to heckle you and stuff. But what can you do? Everyone keeps hoping the Eldest will devour the second eldest, but unfortunately they seem to be friends or something and work together to make everyone else miserable. It is believed that the second oldest feeds upon the vexation of youngsters, and pretty much everyone is a youngster compared to him now. The center of his power is an old rocking chair down in the catacombs, which legend has it, he was sitting in when he died (he yelled at a kid so long he suffocated, because he wouldn’t get off his lawn. That's why he wants revenge on disrespectful youngsters).
+<br>
+His most nefarious tactic is to abuse his ghostly power and go invisible and sock you in the back when you aren't ready, even through a wall, and then walk away without any explanation. He does this at random out of pure malice.
 <hr>
 
 <b><a id="the_bonegrinders">The Bonegrinders (Spooky Ghosts)</a></b><br>
