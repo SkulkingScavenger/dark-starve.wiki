@@ -1,12 +1,13 @@
-## Raishabar Ruins Monsters
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#upper_ruins">Upper Ruins</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#lower_ruins">Lower Ruins</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#sewers">Sewers</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#catacombs">Catacombs</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#other">Other</a><br>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#the_stalactites">The Stalactites</a><br>
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#bog_of_dregs">Bog of Dregs</a><br>
 
+<hr>
 ### Upper Ruins<a id="upper_ruins"></a>
 <hr>
 
@@ -58,6 +59,8 @@
 <br><br><br><br><br><br><br><hr>
 
 ### Lower Ruins<a id="lower_ruins"></a>
+<hr><br>
+
 <b><a id="the_voot">The Voot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-voot.png" align="right" height="200" alt="the voot">
 a carrion bird monster who hunts faded lost in the raishabar sewers.
@@ -72,7 +75,7 @@ a pair of monsters guarding one of the entrances to the catacombs, locked in an 
 <b><a id="the_gabalus">The Gabalus</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gabalus.png" align="right" height="200" alt="the gabalus">
 hanging strangler monster. Grasps the ceiling with its three stubby legs and dangles its long prehensile nose down to catch prey. After strangling prey, it burrows its nose into the flesh and slurps nutrients like a straw. 
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_weestil">The Weestil</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-weestil.png" align="right" height="200" alt="the weestil">
@@ -231,9 +234,8 @@ a smallish but dangerous and foul-tempered monster
 a snooping, weaselly monster. Whiny and mean-spirited but easily bullied by stronger monsters into serving as a scout or messenger. A rival of the snikt.
 <br><br><br><br><br><br><hr>
 
-### The Stalactites<a id="other"></a>
-<hr>
-<br>
+### The Stalactites<a id="the_stalactites"></a>
+<hr><br>
 
 <b><a id="the_wusil">The Wusil</a></b><br>
 <img src="https://github.com/SkulkingScavenger/dark-starve/blob/gh-pages/content/the-wusil.png" align="right" height="200">
