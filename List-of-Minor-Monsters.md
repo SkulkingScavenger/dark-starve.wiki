@@ -1,5 +1,11 @@
 ## Raishabar Ruins Monsters
-### Upper Ruins
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#upper_ruins">Upper Ruins</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#lower_ruins">Lower Ruins</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#sewers">Sewers</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters#catacombs">Catacombs</a>
+
+### Upper Ruins<a id="upper_ruins"></a>
 
 <b><a id="the_noktgeist">The Noktgeist</a></b><br>
 
@@ -52,7 +58,7 @@
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-chleens.png" height="200" align="right" alt="the chleens">A pair of gossipy monsters nestled in opposite towers of a ruined gatehouse, from which they heckle passersby and insult each other.
 <br><br><br><br><br><br><br><hr>
 
-### Lower Ruins
+### Lower Ruins<a id="lower_ruins"></a>
 <b><a id="the_voot">The Voot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-voot.png" align="right" height="200" alt="the voot">
 a carrion bird monster who hunts faded lost in the raishabar sewers.
