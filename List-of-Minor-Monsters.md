@@ -217,17 +217,17 @@ His most nefarious tactic is to abuse his ghostly power and go invisible and soc
 <b><a id="the_bonegrinders">The Bonegrinders (Spooky Ghosts)</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-bone-grinders.png" align="right" height="200" alt="the bonegrinders">
 A skeleton and a ghost just trying to make a living (or a dead I guess). They dwell on the corners of catacomb halls. The skeleton grinds on his accordion and the ghost does a spooky dance. Be sure to leave a tip, because they’re saving up for a vacation to the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Forest-of-Lights">Forest of Lights</a>
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 <b><a id="crypt_guardians">The Crypt Guardians (Scary Ghosts)</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-crypt-guardians.png" align="right" height="200" alt="the crypt guardians">
 Long ago in ancient Raishabar, there was a legendary king. So great was the loyalty of his knights, that many vowed to guard his tomb, in life, and beyond. Though the king and his city have long been forgotten, the knights still carry on their eternal vigil. They are really scary now, so you better not desecrate that guys tomb or else they’ll get you.
-<br><br><br><br><hr>
+<br><br><br><br><br><hr>
 
 <b><a id="bug_trio">Decapitator, Fingerbiter and Pennypincher</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/bug-trio.png" height="200" align="right" alt="bug trio">
 A trio of bugs, hard on their luck. Lost in a deep underground vault with no leaves or berries or any other organic matter really, they worked hard to make ends meet. Finally, they came up with a strategy of adaptive evolution to help them survive in a landscape with nothing but gold and jewels. By cleverly looking just like valuable stuff, they wait for greedy grave robbers to come pick them up, and then they get them.
-<br><br><br><hr>
+<br><br><br><br><hr>
 
 <b><a id="barry">Barry, the Very Scary (dead) Baby</a></b><br>
 One of the freakiest monsters in the catacombs. It crawls through the bone-strewn tunnels and vents of the catacombs seeking human prey. No one can kill it because what kind of monster kills a baby? His favored tactic is to drop from the ceiling and gnaw out the heart of its prey with its one, razor-sharp tooth. Legend has it that barry was abandoned by his parents when they discovered that he was hideously deformed and left to die in the catacombs. He did die, just as planned, but not as thoroughly as the parents had hoped. <br><br>
