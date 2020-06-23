@@ -191,7 +191,7 @@ Prowls the catacombs in search of living prey
 <b><a id="the_bonekeeper">The Bonekeeper</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-bonekeeper.png" align="right" height="200" alt="the bone keeper">
 The Bonekeeper is an old dreg creature formed from the lost souls of catacombs ghosts. He seeks to preserve the bodies interred within its hallowed grounds and protects the ghosts trapped within from those who would consume their essence. The arch-nemesis of marrowmuncher. Always carries his lantern and a staff of marrow-muncher-smacking.
-<br><br><br><br><hr>
+<br><br><br><br><br><hr>
 
 <b><a id="the_marrowmuncher">The Marrowmuncher</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-marrow-muncher.png" height="200" align="right" alt="the marrow muncher">
