@@ -99,6 +99,22 @@ a three-mouthed ambush monster. He doesn’t talk much, but when he does its abo
 A timid monster who would prefer to just be ignored, if possible.
 <br><br><br><br><br><br><br><br><hr>
 
+<b><a id="the_broosh">The Broosh</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-broosh.png" align="right" height="200" alt="the broosh">
+A scuttling light-bearing monster who lures passersby into the lairs of bigger monsters and feasts on the scraps.
+<br><br><br><br><br><br><br><br><hr>
+
+
+<b><a id="the_charngag">The Charngag</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-charngag.png" align="right" height="200" alt="the charngag">
+A howling monster who lurks in a ruined library. arch enemy of the voot.
+<br><br><br><br><br><br><br><br><hr>
+
+<b><a id="the_vrogg">The Vrogg</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vrogg.png" align="right" height="200" alt="the vrogg">
+An obnoxious monster whose long tongue causes hallucinations whenever it hits.
+<br><br><br><br><br><br><br><br><hr>
+
 <b><a id="the_snakkarak">The Snakkarak</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snakkarak.png" align="right" height="200" alt="the Snakkarak">
 The first member of the infamous <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrous-Trio">Monstrous Trio</a>, the snakkarak is grumpy, sarcastic and persnickety. His job is to dangle the luminous node at the tip of his tail in order to lure passers-by.
