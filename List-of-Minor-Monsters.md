@@ -36,7 +36,7 @@
 
 <b><a id="the_smosh">The Smosh</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-smosh.png" height="200" align="right" alt="the smosh">A wise and peaceable monster who lairs within the ruined stronghold.
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_gront">The Gront</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gront.png" height="200" align="right" alt="the gront">
@@ -54,7 +54,7 @@ A charming but ravenous monster in league with grimnas
 
 <b><a id="the_rolg">The Rolg</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-rolg.png" height="200" align="right" alt="the rolg">A shady monster who wanders the ruins peddling cheap trinkets in dark alleys.
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_chleens">The Chleens</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-chleens.png" height="200" align="right" alt="the chleens">A pair of gossipy monsters nestled in opposite towers of a ruined gatehouse, from which they heckle passersby and insult each other.
@@ -72,7 +72,7 @@ a carrion bird monster who hunts ghosts lost in the raishabar sewers.
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-krong.png" align="right" height="200" alt="the krong">
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-drang.png" align="right" height="200" alt="the drang">
 a pair of monsters guarding one of the entrances to the catacombs, locked in an eternal game of chess. The krong is a slender crustacean-like creature. The Drang is a beefy guy
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_gabalus">The Gabalus</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gabalus.png" align="right" height="200" alt="the gabalus">
