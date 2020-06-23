@@ -14,7 +14,7 @@
 <b><a id="the_noktgeist">The Noktgeist</a></b><br>
 
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-noktgeist.png" height="200" align="right" alt="the noktgeist">a dangerous squidlike dreg creature. He guards the gap between the stairs-over-abyss.
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_morvius">The Morvius</a></b><br>
 
@@ -168,7 +168,7 @@ a shuffling hairy ruglike monster.
 <b><a id="bonestitch">Bonestitch</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/bonestitch.png" align="right" height="200" alt="bonestitch">
 a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It possesses unnatural healing powers, but these come at a price. Restoration of previous functionality is not guaranteed or even probable. 
-<br><br><br><br><hr>
+<br><br><br><br><br><hr>
 
 ### Catacombs<a id="catacombs"></a>
 <hr><br>
@@ -186,12 +186,12 @@ A minor dreg creature. a mischievous trickster who lurks in the upper catacombs.
 <b><a id="cryptcrawler">CryptCrawler</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/crypt-crawler.png" height="200" align="right" alt="the crypt crawler">
 Prowls the catacombs in search of living prey
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_bonekeeper">The Bonekeeper</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-bonekeeper.png" align="right" height="200" alt="the bone keeper">
 The Bonekeeper is an old dreg creature formed from the lost souls of catacombs ghosts. He seeks to preserve the bodies interred within its hallowed grounds and protects the ghosts trapped within from those who would consume their essence. The arch-nemesis of marrowmuncher. Always carries his lantern and a staff of marrow-muncher-smacking.
-<br><br><br><hr>
+<br><br><br><br><hr>
 
 <b><a id="the_marrowmuncher">The Marrowmuncher</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-marrow-muncher.png" height="200" align="right" alt="the marrow muncher">
@@ -254,7 +254,7 @@ a slinking, creeping dreg creature who spreads despair and melancholy. Used as a
 <b><a id="the_skroach">The Skroach</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-skroach.png" height="200" align="right" alt="the skroach">
 A speedy, wall-crawling monster. Serves as a messenger for the monster council. 
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_krorkt">The Krorkt</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-krorkt.png" align="right" height="200" alt="the krorkt">
@@ -269,7 +269,7 @@ A smallish but dangerous and foul-tempered monster.
 <b><a id="the_snoot">The Snoot</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-snoot.png" align="right" height="200" alt="the snoot">
 a snooping, weaselly monster. Whiny and mean-spirited but easily bullied by stronger monsters into serving as a scout or messenger. A rival of the snikt.
-<br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 ### The Stalactites<a id="the_stalactites"></a>
 <hr><br>
