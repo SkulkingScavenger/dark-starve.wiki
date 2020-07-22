@@ -6,7 +6,7 @@ The Monster Council are the rulers over all the monsters of the oubliette and th
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Vargath">The Vargath</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Sorrowgath">The Sorrowgath</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Megakirrik">The Megakirrik</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Shigarga">The Shigarga</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Shigarga">The Sashiraga</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Vaskalisk">The Vaskalisk</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Kandelgor">The Kandelgor</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Mycofear">The Mycofear</a></dt>
