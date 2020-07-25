@@ -35,7 +35,7 @@
 <br><br><br><br><br><br><br><hr>
 
 <b><a id="the_smosh">The Smosh</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-smosh.png" height="200" align="right" alt="the smosh">A wise and peaceable monster who lairs within the ruined stronghold.
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-smosh.png" height="200" align="right" alt="the smosh">A wise and peaceable monster who lairs within the ruined stronghold. The Morvius, Salahar, Alagog, and Kiarja report to him. Mainly they bring him prisoners, but as the smosh is kind of a softie, he usually just tells them to let them go.
 <br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_gront">The Gront</a></b><br>
