@@ -186,7 +186,7 @@ This lurking creature rummages through the filth of the sewers looking for bones
 <br><br><br><br><br><hr>
 
 <b><a id="the_greedle">The Greedle</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-greedle.png" align="right" alt="the greedle">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-greedlea.png" align="right" alt="the greedle">
 This foul smelling ambush monster is no great threat on his own, and typically works alongside stronger demons
 <br><br><br><br><br><hr>
 
