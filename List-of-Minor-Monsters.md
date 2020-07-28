@@ -173,7 +173,7 @@ a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It 
 <b><a id="the_vermit">The Vermit</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" alt="the vermit">
 a lowly worm monster
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_grooba">The Grooba</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-grooba.png" align="right" height="200" alt="the grooba">
@@ -183,7 +183,7 @@ a bizarre creature who serves stronger monsters as a guard. It hangs from ceilin
 <b><a id="the_stagnabart">The Stagnabart</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-stagnabart.png" align="right" height="200" alt="the stagnabart">
 This lurking creature rummages through the filth of the sewers looking for bones
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_greedle">The Greedle</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-greedle.png" align="right" alt="the greedle">
@@ -246,7 +246,7 @@ A small parasitic demon that poses little threat unless it can get under an enem
 <b><a id="the_glug">The Glug</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-glug.png" align="right" height="200" alt="the glug">
 An disgusting and frightening monster, the glug is usually found resting at the bottom of filthy waterways, waiting for prey.
-<br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_sluke">The Sluke</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-sluke.png" align="right" alt="the sluke">
@@ -256,7 +256,7 @@ This cantankerous bottomfeeder dwells among the refuse of the sewers and reacts 
 <b><a id="the_rishrag">The Rishrag</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-rishrag.png" align="right" height="200" alt="the rishrug">
 A spiteful and sadistic demon
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_rikkisnik">The Rikkisnik</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-rikkisnik.png" align="right" alt="the rikkisnik">
