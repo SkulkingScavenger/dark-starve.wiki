@@ -171,7 +171,7 @@ a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It 
 <br><br><br><br><br><hr>
 
 <b><a id="the_vermit">The Vermit</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" alt="the vermit">
 a lowly worm monster
 <br><br><br><br><br><hr>
 
@@ -235,7 +235,7 @@ A fast and vicious water devil found in puddles and ponds. Weaker than the slaza
 <b><a id="the_shlenk">The Shlenk</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-shlenk.png" align="right" height="200" alt="the shlenk">
 A slinking rat monster with a biting tail and a bloodsucking proboscis. 
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 
 <b><a id="the_shlirm">The Shlirm</a></b><br>
@@ -246,17 +246,17 @@ A small parasitic demon that poses little threat unless it can get under an enem
 <b><a id="the_glug">The Glug</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-glug.png" align="right" height="200" alt="the glug">
 An disgusting and frightening monster, the glug is usually found resting at the bottom of filthy waterways, waiting for prey.
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_sluke">The Sluke</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-sluke.png" align="right" height="200" alt="the sluke">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-sluke.png" align="right" alt="the sluke">
 This cantankerous bottomfeeder dwells among the refuse of the sewers and reacts angrily if it is accidentally disturbed. Its barbed tendrils are vectors for disease and it has a venomous bite.
 <br><br><br><br><br><hr>
 
 <b><a id="the_rishrag">The Rishrag</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-rishrag.png" align="right" height="200" alt="the rishrug">
 A spiteful and sadistic demon
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_rikkisnik">The Rikkisnik</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-rikkisnik.png" align="right" alt="the rikkisnik">
