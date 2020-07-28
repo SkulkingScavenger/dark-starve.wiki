@@ -178,7 +178,7 @@ a lowly worm monster
 <b><a id="the_grooba">The Grooba</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-grooba.png" align="right" height="200" alt="the grooba">
 a bizarre creature who serves stronger monsters as a guard. It hangs from ceilings and vomits gobs of acid onto trespassers.
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_stagnabart">The Stagnabart</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-stagnabart.png" align="right" height="200" alt="the stagnabart">
