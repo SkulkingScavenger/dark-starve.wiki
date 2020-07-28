@@ -161,7 +161,7 @@ a maggotlike witch monster. It believes that it once was human and seeks a means
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_shammath">The Shammath</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-shammath.png" align="right" height="200" alt="the shammath">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-shammath-2.png" align="right" height="200" alt="the shammath">
 a shuffling hairy ruglike monster. 
 <br><br><br><br><br><br><br><br><hr>
 
@@ -195,77 +195,77 @@ This foul smelling ambush monster is no great threat on his own, and typically w
 An amphibious sewer dweller, the zoglin is timid and has been bullied into service by the slazahag, who he serves unquestioningly. The zoglin helps his master by luring prey into the water and constructing traps. Though not explicitly paid, the zoglin is allowed to forage off his master's scraps.
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Gleech</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_gleech">The Gleech</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-gleech.png" align="right" height="200" alt="the gleech">
 A gluttonous eater of refuse and carrion, the greedy gleech prefers to bully and intimidate monsters weaker than itself into doing the real work. It is terrified of the slazahag however, who it has run afoul of before, to its great misfortune.
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Stinkle</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_stinkle">The Stinkle</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-stinkle.png" align="right" height="200" alt="the stinkle">
 An odious lesser sewer demon, the stinkle is small and cowardly, refusing to fight except when the odds are in its favor. It is tricky and delights in trickery, traps, and ambush. Though cowardly faced with stronger opponents, the stinkle gleefully bullies those unlucky few weaker than itself.
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Pussle</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_pussle">The Pussle</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-pussle.png" align="right" height="200" alt="the pussle">
 A foul smelling but friendly slime demon who dwells amid the refuse in stinkwater, where it frolics and splashes. It is happy to help passersby as well as stronger demons
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Groast</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_groast">The Groast</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-groast.png" align="right" height="200" alt="the groast">
 This ghost is the worst
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Gorkoth</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_gorkoth">The Gorkoth</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-gorkoth.png" align="right" height="200" alt="the gorkoth">
 A hulking but cowardly demon bullied and enslaved by the dissiva into guarding her lair and acting as a decoy. The gorkoth resents his poor treatment but is allowed to feast on whatever scraps are left over after his gluttonous master has fed.
 <br><br><br><br><br><hr>
 
 
-<b><a id="the_vermit">The Slagmire</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_slagmire">The Slagmire</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-slagmire.png" align="right" height="200" alt="the slagmire">
 A slimy ambush predator who lurks below the surface
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Hagagast</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_hagagast">The Hagagast</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-hagagast.png" align="right" height="200" alt="the hagagast">
 A fast and vicious water devil found in puddles and ponds. Weaker than the slazahag, but stealthier. He resents the slazahag's superiority, though he has little choice but to accept his authority. He holds the zoglin in contempt as a pushover, and takes out his inferiority complex on him whenever they have to work together
 <br><br><br><br><br><hr>
 
 
-<b><a id="the_vermit">The Shlenk</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_shlenk">The Shlenk</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-shlenk.png" align="right" height="200" alt="the shlenk">
 A slinking rat monster with a biting tail and a bloodsucking proboscis. 
 <br><br><br><br><br><hr>
 
 
-<b><a id="the_vermit">The Shlirm</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_shlirm">The Shlirm</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-shlirm.png" align="right" height="200" alt="the shlirm">
 A small parasitic demon that poses little threat unless it can get under an enemies skin. If it does however, it will make itself at home and become a nuisance.
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Glug</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_glug">The Glug</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-glug.png" align="right" height="200" alt="the glug">
 An disgusting and frightening monster, the glug is usually found resting at the bottom of filthy waterways, waiting for prey.
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Sluke</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_sluke">The Sluke</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-sluke.png" align="right" height="200" alt="the sluke">
 This cantankerous bottomfeeder dwells among the refuse of the sewers and reacts angrily if it is accidentally disturbed. Its barbed tendrils are vectors for disease and it has a venomous bite.
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Rishrag</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_rishrag">The Rishrag</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-rishrag.png" align="right" height="200" alt="the rishrag">
 A spiteful and sadistic demon
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Rikkersnikky</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
+<b><a id="the_rikkisnik">The Rikkisnik</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-rikkisnik.png" align="right" height="200" alt="the rikkisnik">
 This vile demon is condemned to serve its thankless masters as a menial slave and frontline fighter, thanks to a cursed pocketwatch that it received as punishment for past insubordination
 <br><br><br><br><br><hr>
 
-<b><a id="the_vermit">The Glurgill</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" height="200" alt="the vermit">
-A vicious demon who lurks in filthy waters
+<b><a id="the_glurgill">The Glurgill</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-glurgill.png" align="right" height="200" alt="the glurgill">
+A vicious demon who lurks in filthy waters.
 <br><br><br><br><br><hr>
 
 ### Catacombs<a id="catacombs"></a>
