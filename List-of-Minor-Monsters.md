@@ -235,7 +235,7 @@ A fast and vicious water devil found in puddles and ponds. Weaker than the slaza
 <b><a id="the_shlenk">The Shlenk</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-shlenk.png" align="right" height="200" alt="the shlenk">
 A slinking rat monster with a biting tail and a bloodsucking proboscis. 
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 
 <b><a id="the_shlirm">The Shlirm</a></b><br>
@@ -254,7 +254,7 @@ This cantankerous bottomfeeder dwells among the refuse of the sewers and reacts 
 <br><br><br><br><br><hr>
 
 <b><a id="the_rishrag">The Rishrag</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-rishrag.png" align="right" height="200" alt="the rishrag">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-rishrag.png" align="right" height="200" alt="the rishrug">
 A spiteful and sadistic demon
 <br><br><br><br><br><hr>
 
@@ -266,7 +266,7 @@ This vile demon is condemned to serve its thankless masters as a menial slave an
 <b><a id="the_glurgill">The Glurgill</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-glurgill.png" align="right" height="200" alt="the glurgill">
 A vicious demon who lurks in filthy waters.
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 ### Catacombs<a id="catacombs"></a>
 <hr><br>
