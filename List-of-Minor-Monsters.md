@@ -206,7 +206,7 @@ An odious lesser sewer demon, the stinkle is small and cowardly, refusing to fig
 <br><br><br><br><br><hr>
 
 <b><a id="the_pussle">The Pussle</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-pussle.png" align="right" height="200" alt="the pussle">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-pussle.png" align="right" height="100" alt="the pussle">
 A foul smelling but friendly slime demon who dwells amid the refuse in stinkwater, where it frolics and splashes. It is happy to help passersby as well as stronger demons
 <br><br><br><br><br><hr>
 
@@ -239,7 +239,7 @@ A slinking rat monster with a biting tail and a bloodsucking proboscis.
 
 
 <b><a id="the_shlirm">The Shlirm</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-shlirm.png" align="right" height="200" alt="the shlirm">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-shlirm.png" align="right" height="100" alt="the shlirm">
 A small parasitic demon that poses little threat unless it can get under an enemies skin. If it does however, it will make itself at home and become a nuisance.
 <br><br><br><br><br><hr>
 
@@ -259,7 +259,7 @@ A spiteful and sadistic demon
 <br><br><br><br><br><hr>
 
 <b><a id="the_rikkisnik">The Rikkisnik</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-rikkisnik.png" align="right" height="200" alt="the rikkisnik">
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-rikkisnik.png" align="right" alt="the rikkisnik">
 This vile demon is condemned to serve its thankless masters as a menial slave and frontline fighter, thanks to a cursed pocketwatch that it received as punishment for past insubordination
 <br><br><br><br><br><hr>
 
