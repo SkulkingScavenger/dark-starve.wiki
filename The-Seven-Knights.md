@@ -1,6 +1,6 @@
 The Seven Companions of Athraniel (under the alias "Sadamon Surface-Seeker")
 <dl>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Arcturus">Arcturus the Noble</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Arcturus">Anselm the Noble</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Alric">Alric the Grim</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Regulus">Regulus the Steadfast</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Kirith">Sorin the Wise</a></dt>
