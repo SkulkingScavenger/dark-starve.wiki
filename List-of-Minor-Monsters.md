@@ -258,12 +258,12 @@ A foul smelling but friendly slime monster who dwells amid the refuse in stinkwa
 <b><a id="the_ghrosst">The Ghrosst</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-ghrosst.png" align="right" height="200" alt="the ghrosst">
 This ghost is the worst
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_gorkoth">The Gorkoth</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gorkoth.png" align="right" height="200" alt="the gorkoth">
 A hulking but cowardly demon bullied and enslaved by the dissiva into guarding her lair and acting as a decoy. The gorkoth resents his poor treatment but is allowed to feast on whatever scraps are left over after his gluttonous master has fed.
-<br><br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 
 <b><a id="the_slagmire">The Slagmire</a></b><br>
