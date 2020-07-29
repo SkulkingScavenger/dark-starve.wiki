@@ -162,7 +162,7 @@ a maggotlike witch monster. It believes that it once was human and seeks a means
 
 <b><a id="the_shammath">The Shammath</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-shammath-2.png" align="right" height="200" alt="the shammath">
-a shuffling hairy ruglike monster. 
+a shuffling hairy ruglike monster. The Shammath prowls the sewer passages, feeding on refuse that it finds, thus keeping the area slightly cleaner. The shammath is inoffensive, though its size can be intimidating to those who come across it suddenly in the dark.
 <br><br><br><br><br><br><br><br><hr>
 
 <b><a id="bonestitch">Bonestitch</a></b><br>
@@ -170,9 +170,54 @@ a shuffling hairy ruglike monster.
 a monster lurking under the ruins of Raishabaruun, in the old sewer systems. It possesses unnatural healing powers, but these come at a price. Exact restoration of previous functionality is not guaranteed or even probable. 
 <br><br><br><br><br><hr>
 
+<b><a id="the_dissiva">The Dissiva</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-dissiva.png" align="right" alt="the dissiva">
+A cruel illusionist who disguises her vile form with magic in order to lure mortals into range of her deadly breath. A newcomer from the dungeons, she sees herself as superior to the local inhabitants and is not shy about saying so. This has led to friction as the dissiva often attempts to hog resources
+<br><br><br><br><br><br><hr>
+
+<b><a id="the_morga">The Morga</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-morga.png" align="right" alt="the morga">
+The beast of a hundred mouths, The gluttonous morga controls one of the central caverns, where her slavering orifices rise above the bones that litter her domain. Newcomers are not aware that they are fighting a single monster.
+<br><br><br><br><br><br><hr>
+
+<b><a id="the_skanga">The Skanga</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-skanga.png" align="right" alt="the skanga">
+The skanga is a vigorous hunter. She is often annoyed by the slazahag and his minions who often try to pass through her territory unobserved, and they in turn resent her blockade.
+<br><br><br><br><br><br><hr>
+
+<b><a id="the_shigarga">The Shigarga</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-shigarga.png" align="right" alt="the shigarga">
+A solitary devil of envy and revenge, The Shigarga lives in the north, beyond the thrangle abyss. She has no real friends and is avoided for her cannibalistic tendencies, but her great strength and powerful magic grant her disproportionate influence in local politics.
+<br><br><br><br><br><br><hr>
+
+<b><a id="the_sangrath">The Sangrath</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-sangrath.png" align="right" alt="the sangrath">
+A remorseless ratlike predator with symbiotic fleas
+<br><br><br><br><br><br><hr>
+
+<b><a id="the_slazahag">The Slazahag</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-slazahag.png" align="right" alt="the slazahag">
+The slazahag guards the River Feculence and its tributaries. He is a vicious predator, and brooks no opposition. Within the rivers and lakes, he is unmatched among sewer monsters, but has developed a rivalry with the amphibious skanga and shigarga who contest the marshier wetlands and streams.
+<br><br><br><br><br><br><hr>
+
+<b><a id="the_festerghast">The Festerghast</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-festerghast.png" align="right" alt="the festerghast">
+A creeping horror who stalks the deep tunnels. it dangles its long barbed fingers like fish hooks to snatch stragglers unawares and injecting a special poison that causes them to ignore the festerghast and his actions as if he was not there. The festerghast does not always kill his prey, feeding only on faces, and after doing so he discards the rest of the body. 
+<br><br><br><br><br><br><hr>
+
+<b><a id="the_kreptik">The Kreptik</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-kreptik.png" align="right" alt="the kreptik">
+A crawling bug monster with toxic artillery. The kreptic can launch volley's of steel-melting slime from its tail at great range, as well as disperse dense clouds of toxic spores from under its ventral frills, giving it time to escape if attacked by infantry. 
+<br><br><br><br><br><br><hr>
+
+<b><a id="the_sliska">The Sliska</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-sliska.png" align="right" alt="the sliska">
+A demon of spite and shame
+<br><br><br><br><br><br><hr>
+
 <b><a id="the_vermit">The Vermit</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" alt="the vermit">
-a lowly worm monster
+a stealthy worm monster
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_grooba">The Grooba</a></b><br>
