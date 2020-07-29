@@ -5,7 +5,7 @@ The Seven Companions of Athraniel (under the alias "Sadamon Surface-Seeker")
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Regulus">Regulus the Steadfast</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Kirith">Sorin the Wise</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Kevin">Kevin the Gentle</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Friedrich">Friedrich the True</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Dietrich">Dietrich the True</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Wilhelm">Wilhelm the Valiant</a></dt>
 </dl>
 
