@@ -1,4 +1,4 @@
-Sir Arcturus the Forsaken was last survivor of the battle of the flood. He held the bridge alone, waiting for the relief that would never come. At last, having done all he could, he succumbed to his injuries and was buried within the Chapel of the Oathsworn by his brother, who had reached the bridge too late to do more.
+Sir Anselm the Forsaken was last survivor of the battle of the flood. He held the bridge alone, waiting for the relief that would never come. At last, having done all he could, he succumbed to his injuries.
 
 The victory, so dearly bought, proved meaningless. Sir Arcturus has been recalled once more to wage eternal war against the darkness whose triumph he had died to prevent.
 
