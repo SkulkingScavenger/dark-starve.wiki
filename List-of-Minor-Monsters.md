@@ -252,11 +252,11 @@ An odious lesser sewer demon, the stinkle is small and cowardly, refusing to fig
 
 <b><a id="the_pussle">The Pussle</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-pussle.png" align="right" height="100" alt="the pussle">
-A foul smelling but friendly slime demon who dwells amid the refuse in stinkwater, where it frolics and splashes. It is happy to help passersby as well as stronger demons
+A foul smelling but friendly slime monster who dwells amid the refuse in stinkwater, where it frolics and splashes. It is happy to help passersby as well as stronger monsters
 <br><br><br><br><br><hr>
 
-<b><a id="the_groast">The Groast</a></b><br>
-<img src="https://skulkingscavenger.github.io/dark-starve/content/the-groast.png" align="right" height="200" alt="the groast">
+<b><a id="the_ghrosst">The Ghrosst</a></b><br>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/the-ghrosst.png" align="right" height="200" alt="the ghrosst">
 This ghost is the worst
 <br><br><br><br><br><hr>
 
