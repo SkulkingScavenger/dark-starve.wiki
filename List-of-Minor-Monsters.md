@@ -228,7 +228,7 @@ a bizarre creature who serves stronger monsters as a guard. It hangs from ceilin
 <b><a id="the_stagnabart">The Stagnabart</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-stagnabart.png" align="right" height="200" alt="the stagnabart">
 This lurking creature rummages through the filth of the sewers looking for bones
-<br><br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_greedle">The Greedle</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-greedle.png" align="right" alt="the greedle">
@@ -243,7 +243,7 @@ An amphibious sewer dweller, the zoglin is timid and has been bullied into servi
 <b><a id="the_gleech">The Gleech</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gleech.png" align="right" height="200" alt="the gleech">
 A gluttonous eater of refuse and carrion, the greedy gleech prefers to bully and intimidate monsters weaker than itself into doing the real work. It is terrified of the slazahag however, who it has run afoul of before, to its great misfortune.
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><hr>
 
 <b><a id="the_stinkle">The Stinkle</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-stinkle.png" align="right" height="200" alt="the stinkle">
@@ -263,13 +263,13 @@ This ghost is the worst
 <b><a id="the_gorkoth">The Gorkoth</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-gorkoth.png" align="right" height="200" alt="the gorkoth">
 A hulking but cowardly demon bullied and enslaved by the dissiva into guarding her lair and acting as a decoy. The gorkoth resents his poor treatment but is allowed to feast on whatever scraps are left over after his gluttonous master has fed.
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 
 <b><a id="the_slagmire">The Slagmire</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-slagmire.png" align="right" height="200" alt="the slagmire">
 A slimy ambush predator who lurks below the surface
-<br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_hagagast">The Hagagast</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-hagagast.png" align="right" height="200" alt="the hagagast">
