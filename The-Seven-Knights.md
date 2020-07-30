@@ -1,4 +1,4 @@
-The Seven Companions of Athraniel (under the alias "Sadamon Surface-Seeker")
+In exchange for redemption, these Seven Knights swore an oath never to rest until the seven gates were sealed and Korhazar was safe. Victorious, they lay within the chapel until the <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">darkness</a> was released and the oath upon the pale altar brought them forth once more.
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Regulus">Regulus the Steadfast</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Knight-Wilhelm">Wilhelm the Valiant</a></dt>
