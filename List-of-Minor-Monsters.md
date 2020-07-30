@@ -193,7 +193,7 @@ A solitary devil of envy and revenge, The Shigarga lives in a secluded cave to t
 <b><a id="the_sangrath">The Sangrath</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-sangrath.png" height="200" align="right" alt="the sangrath">
 A remorseless ratlike predator with symbiotic fleas which he controls using the bell on his tail. 
-<br><br><br><br><br><br><hr>
+<br><br><br><br><br><br><br><hr>
 
 <b><a id="the_slazahag">The Slazahag</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-slazahag.png" height="200" align="right" alt="the slazahag">
@@ -208,8 +208,9 @@ A creeping horror who stalks the deep tunnels. it dangles its long barbed finger
 <b><a id="the_kreptik">The Kreptik</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-kreptik.png" height="200" align="right" alt="the kreptik">
 A crawling bug monster with toxic artillery. The kreptic can launch volley's of steel-melting slime from its tail at great range, as well as disperse dense clouds of toxic spores from under its ventral frills, giving him time to escape if attacked by infantry but is otherwise vulnerable to close quarters attacks. Despite this weakness, The Kreptik is indispensable in any siege, whether on attack or defense, and if properly supported he can turn the tide of battle single-handedly.
+
 As the Shiragazira's only siege monster, the kreptik feels obligated to honor requests for backup, but finds the whole thing distasteful and generally prefers to be left alone. In his spare time he tends his extensive gardens of toxic fungi.
-<br><br><br><br><br><br><hr>
+<br><br><br><hr>
 
 <b><a id="the_sliska">The Sliska</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-sliska.png" height="200" align="right" alt="the sliska">
