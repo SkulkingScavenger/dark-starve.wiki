@@ -19,8 +19,8 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Old-Man" id="the_old_man">The Old Man</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Johnny-Achendorf" id="johnny_achendorf">Johnny Achendorf</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Greenbeard" id="greenbeard">Greenbeard the <s>Pirate</s> Wizard</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">Knights of the Chapel</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Minor-Human-Characters" id="minor_humans">Minor Human Characters</a></dt>
-
 </dl>
 
 
@@ -46,7 +46,6 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Gluttonous-Bog">The Gluttonous Bog</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Brambleghast">The Brambleghast</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters">List of Minor Monsters</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Seven-Knights">The Seven Knights</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster Council">Monster Council Members</a></dt>
 </dl>
 
