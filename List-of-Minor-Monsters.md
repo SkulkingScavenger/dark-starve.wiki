@@ -182,17 +182,17 @@ The beast of a hundred mouths, The gluttonous morga controls one of the central 
 
 <b><a id="the_skanga">The Skanga</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-skanga.png" height="200" align="right" alt="the skanga">
-The skanga is a vigorous hunter. She is often annoyed by the slazahag and his minions who often try to pass through her territory unobserved, and they in turn resent her blockade.
+The skanga is a vigorous hunter. She is often annoyed by the slazahag and his minions who occassionally try to pass through her territory unannounced and unobserved, and they in turn resent her blockade and tolls.
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_shigarga">The Shigarga</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-shigarga.png" height="200" align="right" alt="the shigarga">
-A solitary devil of envy and revenge, The Shigarga lives in the north, beyond the thrangle abyss. She has no real friends and is avoided for her cannibalistic tendencies, but her great strength and powerful magic grant her disproportionate influence in local politics.
+A solitary devil of envy and revenge, The Shigarga lives in a secluded cave to the north, beyond the thrangle abyss. She has no real friends and is avoided for her cannibalistic tendencies, but her great strength and powerful magic grant her disproportionate influence in local politics.
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_sangrath">The Sangrath</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-sangrath.png" height="200" align="right" alt="the sangrath">
-A remorseless ratlike predator with symbiotic fleas
+A remorseless ratlike predator with symbiotic fleas which he controls using the bell on his tail. 
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_slazahag">The Slazahag</a></b><br>
@@ -207,17 +207,18 @@ A creeping horror who stalks the deep tunnels. it dangles its long barbed finger
 
 <b><a id="the_kreptik">The Kreptik</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-kreptik.png" height="200" align="right" alt="the kreptik">
-A crawling bug monster with toxic artillery. The kreptic can launch volley's of steel-melting slime from its tail at great range, as well as disperse dense clouds of toxic spores from under its ventral frills, giving it time to escape if attacked by infantry. 
+A crawling bug monster with toxic artillery. The kreptic can launch volley's of steel-melting slime from its tail at great range, as well as disperse dense clouds of toxic spores from under its ventral frills, giving him time to escape if attacked by infantry but is otherwise vulnerable to close quarters attacks. Despite this weakness, The Kreptik is indispensable in any siege, whether on attack or defense, and if properly supported he can turn the tide of battle single-handedly.
+As the Shiragazira's only siege monster, the kreptik feels obligated to honor requests for backup, but finds the whole thing distasteful and generally prefers to be left alone. In his spare time he tends his extensive gardens of toxic fungi.
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_sliska">The Sliska</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-sliska.png" height="200" align="right" alt="the sliska">
-A demon of spite and shame
+A demon of shame and degeneration, The Sliska is tasked with defending the the overland passages in the east. She is a dangerous enemy in melee, but has trouble keeping morale high among her conscripted troops, who unanimously hate her attitude, among other things.
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_vermit">The Vermit</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-vermit.png" align="right" alt="the vermit">
-a stealthy worm monster
+a stealthy worm monster. the barbs on its mouth tentacles inject a peculiar poison that causes the victim to believe they have been transformed into a fish.
 <br><br><br><br><br><br><hr>
 
 <b><a id="the_grooba">The Grooba</a></b><br>
@@ -268,12 +269,12 @@ A hulking but cowardly demon bullied and enslaved by the dissiva into guarding h
 
 <b><a id="the_slagmire">The Slagmire</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-slagmire.png" align="right" height="200" alt="the slagmire">
-A slimy ambush predator who lurks below the surface
+A slimy ambush predator who lurks below the surface of various lakes and ponds.
 <br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_hagagast">The Hagagast</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-hagagast.png" align="right" height="200" alt="the hagagast">
-A fast and vicious water devil found in puddles and ponds. Weaker than the slazahag, but stealthier. He resents the slazahag's superiority, though he has little choice but to accept his authority. He holds the zoglin in contempt as a pushover, and takes out his inferiority complex on him whenever they have to work together
+A fast and vicious water devil found in puddles and ponds. Weaker than the slazahag, but stealthier. He resents the slazahag's superiority, though he has little choice but to accept his authority. He holds the zoglin in contempt as a pushover, and takes out his inferiority complex on him whenever they have to work together. The glurgill fares a little better as he has been known to snap when pushed too far, but still rightly fears the hagagast.
 <br><br><br><br><br><hr>
 
 
@@ -300,17 +301,17 @@ This cantankerous bottomfeeder dwells among the refuse of the sewers and reacts 
 
 <b><a id="the_rishrag">The Rishrag</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-rishrag.png" align="right" height="200" alt="the rishrug">
-A spiteful and sadistic demon
+A spiteful and sadistic demon, the rishrag is often on the receiving end of bullying from the stronger monsters, and makes sure to pass the mistreatment down the chain of command. 
 <br><br><br><br><br><br><br><br><hr>
 
 <b><a id="the_rikkisnik">The Rikkisnik</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-rikkisnik.png" align="right" alt="the rikkisnik">
-This vile demon is condemned to serve its thankless masters as a menial slave and frontline fighter, thanks to a cursed pocketwatch that it received as punishment for past insubordination
+This vile demon is condemned to serve its thankless masters as a menial slave and frontline fighter, thanks to a cursed pocketwatch that he received as punishment for past insubordination. He eagerly awaits an opportunity for revenge, but in the meantime he can do little but bide his time until his seven-year sentence is complete.
 <br><br><br><br><br><hr>
 
 <b><a id="the_glurgill">The Glurgill</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-glurgill.png" align="right" height="200" alt="the glurgill">
-A vicious demon who lurks in filthy waters.
+A vicious demon who lurks in filthy waters. The glurgill often accompanies the zoglin and the rikkisnik on marshland expeditions.
 <br><br><br><br><br><br><br><br><hr>
 
 ### Catacombs<a id="catacombs"></a>
