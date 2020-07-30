@@ -286,12 +286,12 @@ A slinking rat monster with a biting tail and a bloodsucking proboscis.
 
 <b><a id="the_shlirm">The Shlirm</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-shlirm.png" align="right" height="100" alt="the shlirm">
-A small parasitic demon that poses little threat unless it can get under an enemies skin. If it does however, it will make itself at home and become a nuisance.
+A small parasitic demon that poses little threat unless it can get under an enemies skin. If it does however, it will make itself at home and become a nuisance, mocking the host's mannerisms and humming catchy songs.
 <br><br><br><br><br><hr>
 
 <b><a id="the_glug">The Glug</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-glug.png" align="right" height="200" alt="the glug">
-An disgusting and frightening monster, the glug is usually found resting at the bottom of filthy waterways, waiting for prey.
+A disgusting and frightening monster, the glug is usually found resting at the bottom of filthy waterways, waiting for prey.
 <br><br><br><br><br><br><br><hr>
 
 <b><a id="the_sluke">The Sluke</a></b><br>
