@@ -307,7 +307,7 @@ A spiteful and sadistic demon, the rishrag is often on the receiving end of bull
 
 <b><a id="the_rikkisnik">The Rikkisnik</a></b><br>
 <img src="https://skulkingscavenger.github.io/dark-starve/content/the-rikkisnik.png" align="right" alt="the rikkisnik">
-This vile demon is condemned to serve its thankless masters as a menial slave and frontline fighter, thanks to a cursed pocketwatch that he received as punishment for past insubordination. He eagerly awaits an opportunity for revenge, but in the meantime he can do little but bide his time until his seven-year sentence is complete.
+This vile demon is condemned to serve its thankless masters as a menial slave and frontline fighter, but harbors a burning ambition to rise above his lowly status. His insubordinate attitude and constant scheming have earned him many harsh reprisals and distanced him from his peers.
 <br><br><br><br><br><hr>
 
 <b><a id="the_glurgill">The Glurgill</a></b><br>
