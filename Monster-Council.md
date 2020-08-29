@@ -1,6 +1,6 @@
 The Archmonsters are the leaders of the monstrosities. They sit at the apex of a tangled and shifting pyramid of force and intimidation that has arisen out of the Black Lake, but the archmonsters stand aloof from their squabbling inferiors, for they alone are heirs to the shackled voice and know its use. 
 
-As a caste the Archmonsters are in theory united against outsiders who would compete for the coveted dregs that forms the basis of monstrosity culture and the subordinate castes who would cheat them of their tribute, yet internal rivalry is fierce even when it is not open. Many are as ancient as the oubliette
+As a caste the Archmonsters are in theory united against outsiders who would compete for the coveted dregs that forms the basis of monstrosity culture and the subordinate castes who would cheat them of their tribute, yet internal rivalry is fierce even when it is not open. Many are as ancient as the oubliette, with grudges older still.
 
 **Members**<br>
 <dl>
