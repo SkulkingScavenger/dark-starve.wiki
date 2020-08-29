@@ -46,7 +46,7 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Gluttonous-Bog">The Gluttonous Bog</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Brambleghast">The Brambleghast</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/List-of-Minor-Monsters">List of Minor Monsters</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster Council">Monster Council Members</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster Council">List of Archmonsters</a></dt>
 </dl>
 
 <h3><a id="races">Oubliette Races</a></h3>
