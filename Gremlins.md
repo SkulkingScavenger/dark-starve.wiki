@@ -1,3 +1,5 @@
-From time to time, an entire species is brought into being malformed. The Gremlins do not tell the reasons for their imprisonment to outsiders, but they have learned to thrive within the darkness.
+From time to time, an entire species is cast into the oubliette. The Gremlins do not tell the reasons for their imprisonment to outsiders, but they have learned to thrive within the darkness.
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
+Clever and ruthless, the gremlins are possessed of an iron will to survive at any cost. Their single-mindedness may seem mad, but if so, it has inoculated them against the maddening nature of the place.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Races">Back to Races Home</a>
