@@ -1,4 +1,6 @@
-The Monster Council are the rulers over all the monsters of the oubliette and the souls of those who die within the oubliette. The members of the council are known as Greater Monsters or Arch-monsters, and by constantly feeding upon lost souls become far stronger than their ordinary kin. Most of those on the council are ancient, and some have existed since before the oubliette existed. Although the Greater Monsters are far more powerful than ordinary monsters, they are each bound to a spiritual domain, a particular fault or weakness of the soul. Only against those who fall within their sphere can these creatures exercise their power and authority.
+The Archmonsters are the leaders of the monstrosities. They sit at the apex of a tangled and shifting pyramid of force and intimidation that has arisen out of the Black Lake, but the archmonsters stand aloof from their squabbling inferiors, for they alone are heirs to the shackled voice and know its use. 
+
+As a caste the Archmonsters are in theory united against outsiders who would compete for the coveted dregs that forms the basis of monstrosity culture and the subordinate castes who would cheat them of their tribute, yet internal rivalry is fierce even when it is not open. Many are as ancient as the oubliette
 
 **Members**<br>
 <dl>
