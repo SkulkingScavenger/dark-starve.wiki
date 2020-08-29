@@ -7,6 +7,6 @@
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Face-Crawlers">Face Crawlers</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Bloodsuckers">Bloodsuckers</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Gremlins">Gremlins</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Candlemakers">Wax-hearts</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Wax-hearts">Wax-hearts</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrosities">Monstrosities</a></dt>
 </dl>
