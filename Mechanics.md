@@ -1,6 +1,7 @@
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Black-Wind">The Black Wind</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Butterfly-Cycle">The Butterfly Cycle</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Dregs">Dregs</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Oubliette-Currency">Oubliette Currency</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Darkness">The Darkness</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Soul-Putrefaction">Soul Putrefaction</a></dt>
