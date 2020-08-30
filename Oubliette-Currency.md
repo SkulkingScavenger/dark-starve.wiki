@@ -2,7 +2,7 @@ Trade and barter is no less important in The Oubliette than it is in the outside
 <br>
 
 <b>Dregs</b><br>
-<i>Main article: <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Dregs"></a></i><br>
+<i>Main article: <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Dregs">Dregs</a></i><br>
 Dregs are a scarce but precious resource to almost every population in the oubliette and one of the few readily available items sought by monsters
 <br> 
 
