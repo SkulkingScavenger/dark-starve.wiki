@@ -3,6 +3,7 @@ Gangly skeletal humanoids with needle-like proboscis for siphoning blood. While 
 
 Because the Bloodsuckers only feed on blood rather than meat, they are seen as more benign than, say, skracks, and many humans willingly pay the bloodtithe required to live in the villages near <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Bloodlake-Castle">Bloodlake Castle</a>, where they enjoy the protection of their sanguinovorous overlords.
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Castes">Back to Castes Home</a>
 
 <img src="https://skulkingscavenger.github.io/dark-starve/content/bloodsucker-1.png" align="right" width="200">
