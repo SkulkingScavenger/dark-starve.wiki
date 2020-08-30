@@ -6,3 +6,5 @@ Many of these creatures have been rotting here since the formation of the oublie
 The children of the word are as immortal as the song that gives them existence, but they are sustained by the precious dregs from which they are born. A monstrosity that has been "slain" can be reconstituted by the grey muse who serves as its patron, but these archmonsters are generally reluctant to waste such precious resources on subordinates. foolish death is harshly punished and monstrosities who become a net drain typically face distillation. As dissipation and reconstitution tend to weaken the monstrosity, this can often become a vicious cycle.
 
 Monster society is vicious and darwinian. larger monstrosities feed on and exploit those weaker than themselves, with the weakest and smallest forced to draw sustenance from the mindless shades.
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Races">Back to Races Home</a>
