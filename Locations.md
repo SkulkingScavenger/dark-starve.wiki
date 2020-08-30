@@ -24,7 +24,7 @@
 <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Dominion-of-Chains"><b>The Dominion of Chains</b></a></dt>
 <br>
 
-<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Raishabar-Catacombs"><b>The Dominion of Rot</b></a></dt>
+<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Raishabar-Catacombs"><b>The Dominion of Tombs</b></a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Morgue">The Morgue</a></dt>
 <br>
 
@@ -36,7 +36,6 @@
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Giants-Courtyard">Giants Courtyard</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Yahazeer-Ruins">Yahazeer Ruins</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Citadel-of-Candles">Citadel of Candles</a></dt>
-  <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Hive-Hollows">The Hive Hollows</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Temple-of-the-False-Sun">Temple of the False Sun</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Hivehold">The Hivehold</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Jumble">The-Jumble</a></dt>
