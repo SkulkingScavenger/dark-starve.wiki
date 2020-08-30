@@ -2,4 +2,5 @@ Nothing escapes the oubliette. Spent souls cannot be reabsorbed into the aether.
 
 The shamblers are a form of The Faded created by the Wizard <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ghoul-King-Akat">Akat</a> during his attempts to forestall the transition of sentient ghosts into dregs. His experiments were never quite successful, and the faded created during the experiments are little better than corporeal dregs.
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Characters">Back to Characters Home</a>
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Castes">Back to Castes Home</a>
