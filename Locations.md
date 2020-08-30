@@ -24,7 +24,7 @@
 <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Dominion-of-Chains"><b>The Dominion of Chains</b></a></dt>
 <br>
 
-<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Raishabar-Catacombs"><b>The Dominion of Bones</b></a></dt>
+<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Raishabar-Catacombs"><b>The Dominion of Rot</b></a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Morgue">The Morgue</a></dt>
 <br>
 
@@ -43,7 +43,7 @@
 <br>
 
 
-<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Dominion-of-Rags"><b>The Dominion of Rags</b></a></dt>
+<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Dominion-of-Rags"><b>The Dominion of Dregs</b></a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Silk-Castle">The Silk Castle</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Dipteros">Dipteros, Tower of filth</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Bottomless-Holes">The Bottomless Holes</a></dt>
