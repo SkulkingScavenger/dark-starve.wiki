@@ -2,7 +2,6 @@
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Faceless">The Faceless</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Seshek">Candlemakers</a></dt>
-  <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Dregs">Dregs</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Shamblers">Shamblers</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Bloodsuckers">Bloodsuckers</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Gremlins">Gremlins</a></dt>
