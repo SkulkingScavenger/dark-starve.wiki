@@ -12,10 +12,9 @@
 <br>
 
 <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Raishabar-Ruins"><b>Dominion of Dust</b></a></dt>
-  <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster-Neighborhood">Monster Neighborhood (Lower Ruins)</a></dt>
+  <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster-Neighborhood">Monster Neighborhood</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Maze-of-Stairs">The Maze of Stairs</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack(location)">Ragshack Tavern</a></dt>
-  <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Upper Raishabar Ruins">Upper Ruins</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Hangman’s-Hill">The Gallows</a></dt>
 <br>
 
