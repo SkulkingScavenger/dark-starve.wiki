@@ -5,4 +5,5 @@ Shades resemble ghosts, but this is superficial. In reality, shades are merely t
 
 Light dissipates them in seconds, causing them to recoil. Shades will not pass through a lit area, though they may, for instances, pass over the top of a circle of candles if the inside is dark. A shade cut off from its source simply evaporates into mist, eventually settling as corpsewax. 
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Races">Back to Races Home</a>
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Castes">Back to Castes Home</a>
