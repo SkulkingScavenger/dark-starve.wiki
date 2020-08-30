@@ -7,4 +7,5 @@ Clever and ruthless, the gremlins are possessed of an iron will to survive at an
 
 Physically, gremlins are smaller than men, with long arms and short legs well adapted to tunnel life. They have long, doglike faces devoid of skin or flesh and emaciated bodies with hairless ratlike tails. They have long powerful fingers, inky black and tipped with claws like razors. They are natural scavengers, feeding on the flesh of man and monstrosity alike in any state of decay without discrimination or fear of illness. 
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Races">Back to Races Home</a>
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Castes">Back to Castes Home</a>
