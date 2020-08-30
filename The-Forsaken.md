@@ -5,4 +5,4 @@ It is easier to forget.
 
 Forgotten, Rejected, Scorned, and Forsaken, these wretches were each forgotten and abandoned by their creators. Most have forgotten themselves as well, as they waste away within the darkness beneath the tower.
 
-<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Races">Back to Races Home</a>
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Castes">Back to Castes Home</a>
