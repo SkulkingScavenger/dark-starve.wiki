@@ -11,7 +11,7 @@
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Compost-Lands">The Compost-Lands</a></dt>
 <br>
 
-<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Raishabar-Ruins"><b>Dominion of Dust</b></a></dt>
+<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Dominion-of-Dust"><b>Dominion of Dust</b></a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monster-Neighborhood">Monster Neighborhood</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Maze-of-Stairs">The Maze of Stairs</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Ragshack(location)">Ragshack Tavern</a></dt>
