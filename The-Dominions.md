@@ -5,3 +5,5 @@ The Grey Muses, the keepers of the voice, have exacerbated this through delibera
 At present, the Oubliette is divided into nine self-contained spheres known as Dominions. While paths within a dominion tend to move about freely, it is quite rare for them to shift into a new dominion. The doorways between dominions are often well-guarded or well-hidden, and the paths are often long and difficult. Those who know something of the lore of roads may find these obstacles less daunting but for many, it is not a journey to be made lightly.
 
 These Dominions are not always identical with the jurisdictions of the Archmonsters, though every archmonster covets the advantages of bringing such a union about. The Shiragazira and Grimnas have both obtained strangleholds on the Dominions of Dregs and Dust respectively
+
+<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Mechanics">Back to Mechanics Home</a>
