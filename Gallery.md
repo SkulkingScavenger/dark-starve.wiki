@@ -16,7 +16,7 @@ Go look at the actual pages if you want to see specific stuff. This is just for 
 ### Dominion of Dust
 ![Cathedral Cellar](https://skulkingscavenger.github.io/dark-starve/content/old-city-0.png)
 ![Cathedral Cellar](https://skulkingscavenger.github.io/dark-starve/content/upper-raishabar-ruins.png)
-![Cathedral Cellar](https://skulkingscavenger.github.io/dark-starve/content/the-megakirrik-1.png)
 
 ### Dominion of Ash
+![Cathedral Cellar](https://skulkingscavenger.github.io/dark-starve/content/the-megakirrik-1.png)
 ![Witness of Judgments](https://skulkingscavenger.github.io/dark-starve/content/witness-of-judgments.png)
