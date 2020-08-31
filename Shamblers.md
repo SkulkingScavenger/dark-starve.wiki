@@ -4,3 +4,4 @@ The shamblers are a form of The Faded created by the Wizard <a href="https://git
 
 
 <a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Castes">Back to Castes Home</a>
+<img src="https://skulkingscavenger.github.io/dark-starve/content/shamblers.png" alt="faceless soldier" align="right">
