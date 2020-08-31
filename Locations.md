@@ -42,7 +42,7 @@
 <br>
 
 
-<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Dominion-of-Rags"><b>The Dominion of Dregs</b></a></dt>
+<dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Dominion-of-Dregs"><b>The Dominion of Dregs</b></a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Silk-Castle">The Silk Castle</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Dipteros">Dipteros, Tower of filth</a></dt>
   <dt>&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Bottomless-Holes">The Bottomless Holes</a></dt>
