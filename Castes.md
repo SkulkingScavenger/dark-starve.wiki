@@ -1,5 +1,6 @@
 <h3><a id="races">Oubliette Castes</a></h3>
 <dl>
+  <dt><span href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrosities">The Sovereigns</span></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Monstrosities">The Monstrosities</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/The-Forsaken">The Forsaken</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/dark-starve/wiki/Shades">The Shades</a></dt>
