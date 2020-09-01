@@ -1,5 +1,5 @@
 <img src="https://skulkingscavenger.github.io/dark-starve/content/gnawfinger.png" alt="gnawfinger.png" align="right" width="200">
-From time to time, an entire species is cast into the oubliette. Most do not last long, but the gremlins have not only survived, but thrive within this realm of darkness and ruin.<br>
+From time to time, an entire species is cast into the oubliette, the very memory of its existence expunged from the realms of the song. Most do not last long, but the gremlins have not only survived, but thrive within this realm of darkness and ruin.<br>
 
 The Gremlins do not tell the reasons for their imprisonment to outsiders, but they nurse a deep and abiding vengeance against one they name only "the calumniator".<br>
 
